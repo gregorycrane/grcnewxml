@@ -21,7 +21,7 @@
     </fileDesc>
     <encodingDesc>
       <p>The HathiTrust computer-extracted text is retained as an OCR draft. Page headers and running page numbers are omitted. Obvious OCR splits in speaker labels and three impossible printed line anchors are normalized; translation wording is otherwise unchanged.</p>
-      <p>Perseus reference-card milestones are transferred through corresponding dramatic turns in the reviewed Donner Trachiniae alignment, with relative placement inside the same matched turn. Edition-local verse numbers are not used for alignment.</p>
+      <p>Perseus reference-card milestones are placed from exact dramatic-turn correspondences to the perseus-grc2 Trachiniae edition, with relative placement inside a matched turn only when that turn spans a card boundary. Edition-local verse numbers are not used for alignment.</p>
       <refsDecl n="CTS">
         <citeStructure match="/tei:TEI/tei:text/tei:body/tei:div[@type='translation']//tei:milestone[@unit='card']" use="@n" unit="card">
           <citeData property="urn" use="concat('urn:cts:greekLit:tlg0011.tlg001.weclewski1875-pol1:', @n)"/>
@@ -41,96 +41,71 @@
     </revisionDesc>
   </teiHeader>
   <text xml:lang="pol">
-    <body xml:base="urn:cts:greekLit:tlg0011.tlg001.weclewski1875-pol1">
+    <body xml:base="urn:cts:greekLit:tlg0011.tlg001.weclewski1875-pol1" n="urn:cts:greekLit:tlg0011.tlg001.weclewski1875-pol1" xml:lang="pol">
       <div type="translation" n="urn:cts:greekLit:tlg0011.tlg001.weclewski1875-pol1" xml:lang="pol">
-        <pb n="89" facs="https://hdl.handle.net/2027/hvd.hn2wbv?urlappend=%3Bseq=125"/>
-        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1-48">
-          <speaker>Chór</speaker>
-          <lg>
-            <l>II.</l>
-            <l>DZIEWICE TRACHIŃSKIE.</l>
-            <pb n="90" facs="https://hdl.handle.net/2027/hvd.hn2wbv?urlappend=%3Bseq=126"/>
-            <l>OSOBY.</l>
-            <l>DEIANEJRA, żona Heraklesa.</l>
-          </lg>
-        </sp>
-        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1-48">
-          <speaker>Służebnica</speaker>
-          <lg>
-            <l>HYLOS, syn Deianejry i Heraklesa.</l>
-            <l>CHÓR dziewic trachińskich.</l>
-          </lg>
-        </sp>
-        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1-48">
-          <speaker>HERAKLES</speaker>
-          <lg>
-            <l>Branki, towarzysze Heraklesa: nieme osoby.</l>
-            <l>Rzecz dzieje się przed pałacem króla Ceyksa w Trachis po wschodzie słońca.</l>
-            <pb n="91" facs="https://hdl.handle.net/2027/hvd.hn2wbv?urlappend=%3Bseq=127"/>
-          </lg>
-          <stage>(Wstęp czyli prolog od w. 1-91)</stage>
-        </sp>
+        <pb n="91" facs="https://hdl.handle.net/2027/hvd.hn2wbv?urlappend=%3Bseq=127"/>
+        <stage>(Wstęp czyli prolog od w. 1-91)</stage>
         <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1-48">
           <speaker>Deianejra</speaker>
+          <milestone unit="card" n="1" corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1-48"/>
           <stage>(wychodzi z pałacu wraz z służebnica)</stage>
           <lg>
-            <milestone unit="card" n="1" corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1-48"/>
-            <l>Sędziwe śmiertelników przysłowie powiada:</l>
-            <l>„Czy fortuna zawidzi ludziom, czy też sprzyja,</l>
-            <l>Nie zbadasz, póki życia dni nie dokonają."</l>
-            <l>Ja przecie, nim do ciemnic zstąpiłam Hadesu,</l>
-            <l>*</l>
-            <l>Wiem, że mnie prześladuje los smutny i przykry.</l>
-            <l>Bo jeszcze w domu ojca Ojneja w Pleuronie *</l>
-            <l>Bawiąc, tak przykréj doli jako narzeczona</l>
-            <l>Zażyłam, jakiėj żadna z Etolek zapewne.</l>
-            <l>Tam potok Acheloos za mną się ubiegał,</l>
-            <l>W trzech kształtach nalegając na ojca prośbami;</l>
-            <l>Z istnego wprzód buchaja w postać zwitą smoka</l>
-            <l>Z pstrokatą siercią, wreszcie przedzierzgnął się w męża</l>
-            <l>Z buchaja łbem, a z gęsto porośniętej brody</l>
-            <l>Czystego zdroju wody lały się potokiem. *</l>
-            <l>Takiego oczekując w domu zalotnika,</l>
-            <l>Pragnęłam śmierci raczej nieboga kobieta,</l>
-            <l>Niżby mię czekać miała tak straszna łożnica.</l>
-            <l>Nareszcie dusza moja się rozweseliła:</l>
-            <l>Syn Alkmeny i Zeusa zacny się nagodził, *</l>
-            <l>-</l>
-            <l>Co z owym walkę stoczył i mnie wyswobadza.</l>
-            <l>Wżdy nie opiszę boju - nie wiem też nic wcale</l>
-            <l>Niech skreśli, kto bez trwogi siedział przy rozprawie. *</l>
-            <l>Jam niema, drząca w sercu na tę myśl truchlała,</l>
-            <l>By kiedy mi uroda mak nie przymnożyła!</l>
-            <l>Pomyślny koniec zdarzył walce Zeus, stróż boju,</l>
-            <l>Nuż w istocie pomyślny. Od kiedy małżonką</l>
-            <l>Herakles mnie zwie, wciąż się frasuje o męża</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1">Sędziwe śmiertelników przysłowie powiada:</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:2">„Czy fortuna zawidzi ludziom, czy też sprzyja,</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:3">Nie zbadasz, póki życia dni nie dokonają."</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:4">Ja przecie, nim do ciemnic zstąpiłam Hadesu,</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:5">*</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:6">Wiem, że mnie prześladuje los smutny i przykry.</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:7">Bo jeszcze w domu ojca Ojneja w Pleuronie *</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:8">Bawiąc, tak przykréj doli jako narzeczona</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:9">Zażyłam, jakiėj żadna z Etolek zapewne.</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:10">Tam potok Acheloos za mną się ubiegał,</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:11">W trzech kształtach nalegając na ojca prośbami;</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:12">Z istnego wprzód buchaja w postać zwitą smoka</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:13">Z pstrokatą siercią, wreszcie przedzierzgnął się w męża</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:14">Z buchaja łbem, a z gęsto porośniętej brody</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:15">Czystego zdroju wody lały się potokiem. *</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:16">Takiego oczekując w domu zalotnika,</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:17">Pragnęłam śmierci raczej nieboga kobieta,</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:18">Niżby mię czekać miała tak straszna łożnica.</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:19">Nareszcie dusza moja się rozweseliła:</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:20">Syn Alkmeny i Zeusa zacny się nagodził, *</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:21">-</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:22">Co z owym walkę stoczył i mnie wyswobadza.</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:23">Wżdy nie opiszę boju - nie wiem też nic wcale</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:24">Niech skreśli, kto bez trwogi siedział przy rozprawie. *</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:25">Jam niema, drząca w sercu na tę myśl truchlała,</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:26">By kiedy mi uroda mak nie przymnożyła!</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:27">Pomyślny koniec zdarzył walce Zeus, stróż boju,</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:28">Nuż w istocie pomyślny. Od kiedy małżonką</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:29">Herakles mnie zwie, wciąż się frasuje o męża</l>
             <pb n="92" facs="https://hdl.handle.net/2027/hvd.hn2wbv?urlappend=%3Bseq=128"/>
-            <l>I podsycam strach strachein. Bo noc zsyła troskę</l>
-            <l>Przejętą i następnej nocy przekazuje. *</l>
-            <l>I mamy wprawdzie dziatki; wżdy on je ogląda</l>
-            <l>Czasami tylko, niby kmieć odległe łany,</l>
-            <l>Raz gdy sprząta, raz drugi gdy rolę obsiewa.</l>
-            <l>Taki los wciąż małżonka do domu i z domu</l>
-            <l>Prowadził, a odrabiał on komuś pańszczyznę!</l>
-            <l>Téraz zaś gdy zwycięsko wyszedł z walk tych znoju,</l>
-            <l>Najcięższe właśnie troski obsiadają serce.</l>
-            <l>Bo gdy pozbawił życia dzielnego Ifita, *</l>
-            <l>My tu w Trachinie oto wygnani siedzimy</l>
-            <l>U przyjaciela;* nikt zaś, gdzie on pobiegł, nie wie;</l>
-            <l>Mnie tylko żalu więcej po sobie przyczynił.</l>
-            <l>Wiem prawie, że go jakieś spotkało nieszczęście;</l>
-            <l>Bo w gościnie nie krótko bawi; nie, piętnasty</l>
-            <l>Miesiąc mija, jak żadnéj o nim nie ma wieści;</l>
-            <l>Zaiste uciążliwa dola go tam trzyma.</l>
-            <l>Ot tę tabliczkę dał mi wychodząc; ażeby</l>
-            <l>Klęsk nie ściągnęła na mnie, często błagam bogów.</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:30">I podsycam strach strachein. Bo noc zsyła troskę</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:31">Przejętą i następnej nocy przekazuje. *</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:32">I mamy wprawdzie dziatki; wżdy on je ogląda</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:33">Czasami tylko, niby kmieć odległe łany,</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:34">Raz gdy sprząta, raz drugi gdy rolę obsiewa.</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:35">Taki los wciąż małżonka do domu i z domu</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:36">Prowadził, a odrabiał on komuś pańszczyznę!</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:37">Téraz zaś gdy zwycięsko wyszedł z walk tych znoju,</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:38">Najcięższe właśnie troski obsiadają serce.</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:39">Bo gdy pozbawił życia dzielnego Ifita, *</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:40">My tu w Trachinie oto wygnani siedzimy</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:41">U przyjaciela;* nikt zaś, gdzie on pobiegł, nie wie;</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:42">Mnie tylko żalu więcej po sobie przyczynił.</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:43">Wiem prawie, że go jakieś spotkało nieszczęście;</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:44">Bo w gościnie nie krótko bawi; nie, piętnasty</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:45">Miesiąc mija, jak żadnéj o nim nie ma wieści;</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:46">Zaiste uciążliwa dola go tam trzyma.</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:47">Ot tę tabliczkę dał mi wychodząc; ażeby</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:48">Klęsk nie ściągnęła na mnie, często błagam bogów.</l>
           </lg>
         </sp>
-        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1-60">
+        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:49-60">
           <speaker>Służebnica</speaker>
+          <milestone unit="card" n="49" corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:49-60"/>
           <lg>
             <l>Deianejro! pani! często już dostrzegłam,</l>
-            <milestone unit="card" n="49" corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:49-60"/>
             <l>Jak śród jęków gorące łzy z ócz twych płynęły</l>
           </lg>
           <lg>
@@ -148,69 +123,69 @@
           </lg>
           <stage>(Hylos nadchodzi.)</stage>
         </sp>
-        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:49-78">
+        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:61-63">
           <speaker>Deianejra</speaker>
+          <milestone unit="card" n="61" corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:61-78"/>
           <lg>
-            <milestone unit="card" n="61" corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:61-78"/>
-            <l>Synu drogi! z ust ludzi podłéj nawet doli</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:61">Synu drogi! z ust ludzi podłéj nawet doli</l>
             <pb n="93" facs="https://hdl.handle.net/2027/hvd.hn2wbv?urlappend=%3Bseq=129"/>
           </lg>
           <lg>
-            <l>Usłyszysz zdrową radę. Oto ta kobieta,</l>
-            <l>Acz służy, z zacném do mnie ozwała się słowem.</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:62">Usłyszysz zdrową radę. Oto ta kobieta,</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:63">Acz służy, z zacném do mnie ozwała się słowem.</l>
           </lg>
         </sp>
-        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:61-78">
+        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:64">
           <speaker>Hylos</speaker>
           <lg>
-            <l>Z jakiém? mów, matko, jeźli usłyszeć je mogę.</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:64">Z jakiém? mów, matko, jeźli usłyszeć je mogę.</l>
           </lg>
         </sp>
-        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:61-78">
+        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:65-66">
           <speaker>Deianejra</speaker>
           <lg>
-            <l>Że hańbą się okryjesz, jeśli nie wyśledzisz,</l>
-            <l>Gdzie od tak dawna rodzic bawi na wędrówce.</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:65">Że hańbą się okryjesz, jeśli nie wyśledzisz,</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:66">Gdzie od tak dawna rodzic bawi na wędrówce.</l>
           </lg>
         </sp>
-        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:61-78">
+        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:67">
           <speaker>Hylos</speaker>
           <lg>
-            <l>Toć wiem, jeźli powieści zaufać wypada.</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:67">Toć wiem, jeźli powieści zaufać wypada.</l>
           </lg>
         </sp>
-        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:61-78">
+        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:68">
           <speaker>Deianejra</speaker>
           <lg>
-            <l>I gdzież według pogłoski rodzic osiadł w świecie?</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:68">I gdzież według pogłoski rodzic osiadł w świecie?</l>
           </lg>
         </sp>
-        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:61-78">
+        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:69-70">
           <speaker>Hylos</speaker>
           <lg>
-            <l>W órkę łońskiego roku, jak głoszą, na długo</l>
-            <l>On przystał do lidyjskiej niewiasty na służbę. *</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:69">W órkę łońskiego roku, jak głoszą, na długo</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:70">On przystał do lidyjskiej niewiasty na służbę. *</l>
           </lg>
         </sp>
-        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:61-78">
+        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:71">
           <speaker>Deianejra</speaker>
           <lg>
-            <l>O wszystkiem się dowiemy, nuż tę przeżył dolę.</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:71">O wszystkiem się dowiemy, nuż tę przeżył dolę.</l>
           </lg>
         </sp>
-        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:61-78">
+        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:72">
           <speaker>Hylos</speaker>
           <lg>
-            <l>Wszelako już, tak mówią, stamtąd uwolniony.</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:72">Wszelako już, tak mówią, stamtąd uwolniony.</l>
           </lg>
         </sp>
-        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:61-78">
+        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:73">
           <speaker>Deianejra</speaker>
           <lg>
-            <l>Kędyż przebywa teraz żyw albo umarły?</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:73">Kędyż przebywa teraz żyw albo umarły?</l>
           </lg>
         </sp>
-        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:61-78">
+        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:74-77">
           <speaker>Hylos</speaker>
           <lg>
             <l>Podobno wtargnął z wojskiem do eubojskiéj ziemi,</l>
@@ -220,17 +195,17 @@
             <l>Wyroki mi, zawisłe nad ową krainą? *</l>
           </lg>
         </sp>
-        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:61-78">
+        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:78">
           <speaker>Hylos</speaker>
           <lg>
-            <l>Jakie, matko? Słów twoich wcale nie rozumiem.</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:78">Jakie, matko? Słów twoich wcale nie rozumiem.</l>
             <pb n="94" facs="https://hdl.handle.net/2027/hvd.hn2wbv?urlappend=%3Bseq=130"/>
           </lg>
         </sp>
-        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:61-93">
+        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:79-85">
           <speaker>Deianejra</speaker>
+          <milestone unit="card" n="79" corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:79-93"/>
           <lg>
-            <milestone unit="card" n="79" corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:79-93"/>
             <l>Albo z żywota końcem tam na zawsze spocznie,</l>
           </lg>
           <lg>
@@ -241,31 +216,31 @@
             <l>A upad do upadku wespół nas przywiedzie.</l>
           </lg>
         </sp>
-        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:79-93">
+        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:86-91">
           <speaker>Hylos</speaker>
           <lg>
-            <l>Natychmiast pójdę, matko! Gdybym był wyroki</l>
-            <l>Znał boskie, już oddawna stałbym przy rodzicu;</l>
-            <l>Toć szczęście, co dotychczas sprzyjało wciąż ojcu,</l>
-            <l>Wzbraniało nam się trwożyć i lękać zbytecznie.</l>
-            <l>Teraz zaś, skoro to wiem, dołożę starania</l>
-            <l>Usilnie, żeby prawdy dojść szczeréj w tém wszystkiém.</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:86">Natychmiast pójdę, matko! Gdybym był wyroki</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:87">Znał boskie, już oddawna stałbym przy rodzicu;</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:88">Toć szczęście, co dotychczas sprzyjało wciąż ojcu,</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:89">Wzbraniało nam się trwożyć i lękać zbytecznie.</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:90">Teraz zaś, skoro to wiem, dołożę starania</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:91">Usilnie, żeby prawdy dojść szczeréj w tém wszystkiém.</l>
           </lg>
         </sp>
-        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:79-93">
+        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:92-93">
           <speaker>Deianejra</speaker>
           <lg>
-            <l>Bież synu; bo ten nawet, co późno przybywa,</l>
-            <l>Zysk ma z wieści, że komuś dobrze się powodzi.</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:92">Bież synu; bo ten nawet, co późno przybywa,</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:93">Zysk ma z wieści, że komuś dobrze się powodzi.</l>
           </lg>
           <stage>(Strofa 1.)</stage>
           <stage>(Hylos oddala się.)</stage>
           <stage>(Parodos od w. 92-129)</stage>
         </sp>
-        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:79-140">
+        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:94-140">
           <speaker>Chór</speaker>
+          <milestone unit="card" n="94" corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:94-101"/>
           <lg>
-            <milestone unit="card" n="94" corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:94-101"/>
             <l>Tego, co gwiazdami tkana</l>
           </lg>
           <lg>
@@ -274,11 +249,11 @@
             <l>Znów, Heljosa, Heliosa, *</l>
             <l>Boga światła słowy temi</l>
             <l>Blagam: Kędyż syn przesiada,</l>
-            <milestone unit="card" n="103" corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:103-111"/>
             <l>Syn Alkmeny, na téj ziemi,</l>
           </lg>
           <lg>
             <l>Boże ogniem gorejący?</l>
+            <milestone unit="card" n="103" corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:103-111"/>
             <l>Czy po głębiach mórz się pławi,</l>
             <l>Żali w jednéj z ziem dwóch bawi, *</l>
             <l>Mów! tyś wzrokiem przodujący.</l>
@@ -291,10 +266,10 @@
           </lg>
           <stage>(Strofa 2.)</stage>
           <lg>
-            <milestone unit="card" n="112" corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:112-121"/>
             <l>Widzę, by ptaszkę niebogą.</l>
             <l>Choć łez wysechł zdrój w źrenicy,</l>
             <l>Rzęsa przecie we łzach tonie</l>
+            <milestone unit="card" n="112" corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:112-121"/>
             <l>Wciąż dręczonéj tęgą srogą.</l>
             <l>Na małżonka w obcej stronie</l>
             <l>Pomną dręczy obraz trwogi,</l>
@@ -303,8 +278,8 @@
           <lg>
             <l>Więdnąc czeka, aż zagarnie</l>
             <l>Ją nieszczęsną los złowrogi!</l>
-            <milestone unit="card" n="122" corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:122-131"/>
             <l>Jak na szerokiém morzu fale nieprzebrane,</l>
+            <milestone unit="card" n="122" corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:122-131"/>
             <l>Notosem lub Borrasem ustawicznie gnane,</l>
             <l>To naprzód się wspinają, to w tył tłumnie toczą,</l>
             <l>Tak mnożą się i Kadma wnuka trudy tłoczą,</l>
@@ -315,9 +290,9 @@
           <lg>
             <l>*</l>
             <l>Z czcią cię karcąc przeciwną radę ci przynoszę:</l>
+            <milestone unit="card" n="132" corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:132-140"/>
             <l>W dni szczęśliwsze nadziei nie trać, pani, proszę;</l>
             <l>I wszechwładny Kronida nie miał mocy tyle,</l>
-            <milestone unit="card" n="132" corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:132-140"/>
             <l>Śmiertelnym zatruć bólem wszystkie życia chwile.</l>
             <l>W koło rozkosz do wszystkich i strapienie dąży,</l>
             <l>Jak po niebie gościńcem jednym Arktos krąży. *</l>
@@ -333,10 +308,10 @@
           </lg>
           <stage>(Pierwsze Epejsodion, od w. 130-209)</stage>
         </sp>
-        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:132-179">
+        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:141-177">
           <speaker>Deianejra</speaker>
+          <milestone unit="card" n="141" corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:141-179"/>
           <lg>
-            <milestone unit="card" n="141" corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:141-179"/>
             <l>Słysząc, jak słusznie wnoszę, że ból mi dojmuje,</l>
             <l>Przybiegłaś; lecz jak duszę trawi i pożera,</l>
             <l>Nie doświadzaj! Trosk takich nieświadomaś teraz.</l>
@@ -377,200 +352,200 @@
             <l>Że stracić mogę z wszystkich najlepszego męża.</l>
           </lg>
         </sp>
-        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:141-179">
+        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:178-179">
           <speaker>Przodownica chóru</speaker>
           <lg>
-            <l>Stłum niedobre przeczucia. Uwieńczony, widzę,</l>
-            <l>Mąż jakiś bieży ku nam; może cię pocieszy.</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:178">Stłum niedobre przeczucia. Uwieńczony, widzę,</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:179">Mąż jakiś bieży ku nam; może cię pocieszy.</l>
           </lg>
         </sp>
-        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:141-204">
+        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:180-183">
           <speaker>Goniec</speaker>
+          <milestone unit="card" n="180" corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:180-204"/>
           <stage>(nadchodzi)</stage>
           <lg>
-            <milestone unit="card" n="180" corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:180-204"/>
-            <l>Deianejro! pani! pierwszy cię uwolnię</l>
-            <l>Od obawy, bo żyje, wiedz, syn Alkmenowy,</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:180">Deianejro! pani! pierwszy cię uwolnię</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:181">Od obawy, bo żyje, wiedz, syn Alkmenowy,</l>
             <pb n="97" facs="https://hdl.handle.net/2027/hvd.hn2wbv?urlappend=%3Bseq=133"/>
-            <l>I zwycięzcą z wyprawy wraca do swéj ziemi,</l>
-            <l>Niosąc pierwiastki łupów dla rodzinnych bogów.</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:182">I zwycięzcą z wyprawy wraca do swéj ziemi,</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:183">Niosąc pierwiastki łupów dla rodzinnych bogów.</l>
           </lg>
         </sp>
-        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:180-204">
+        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:184">
           <speaker>Deianejra</speaker>
           <lg>
-            <l>Jakie to mi przynosisz, starcze, wiadomości?</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:184">Jakie to mi przynosisz, starcze, wiadomości?</l>
           </lg>
         </sp>
-        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:180-204">
+        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:185-186">
           <speaker>Goniec</speaker>
           <lg>
-            <l>Że wielbiony małżonek twój niebawem w domu</l>
-            <l>Z siły zwycięskiéj pocztem tu przed tobą stanie.</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:185">Że wielbiony małżonek twój niebawem w domu</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:186">Z siły zwycięskiéj pocztem tu przed tobą stanie.</l>
           </lg>
         </sp>
-        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:180-204">
+        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:187">
           <speaker>Deianejra</speaker>
           <lg>
-            <l>Któż o tém doniósł tobie z mieszczan albo obcych?</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:187">Któż o tém doniósł tobie z mieszczan albo obcych?</l>
           </lg>
         </sp>
-        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:180-204">
+        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:188-191">
           <speaker>Goniec</speaker>
           <lg>
-            <l>Na wygonie pastewnym Lichas poseł jawnie</l>
-            <l>Ogłaszał w obec wielu. Ja słysząc, niebawem</l>
-            <l>Przybiegłem, aby pierwszy o tém ci doniósłszy</l>
-            <l>Odnieść korzyść choć małą, zyszcząc wdzięczność sobie.</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:188">Na wygonie pastewnym Lichas poseł jawnie</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:189">Ogłaszał w obec wielu. Ja słysząc, niebawem</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:190">Przybiegłem, aby pierwszy o tém ci doniósłszy</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:191">Odnieść korzyść choć małą, zyszcząc wdzięczność sobie.</l>
           </lg>
         </sp>
-        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:180-204">
+        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:192">
           <speaker>Deianejra</speaker>
           <lg>
-            <l>Sam czemuż się ociąga, gdy mu szczęście sprzyja?</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:192">Sam czemuż się ociąga, gdy mu szczęście sprzyja?</l>
           </lg>
         </sp>
-        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:180-204">
+        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:193-199">
           <speaker>Goniec</speaker>
           <lg>
-            <l>Niewiasto! mnóstwo przeszkód doznał na podróży.</l>
-            <l>Melijski lud go tłumnie obstąpił do koła</l>
-            <l>I bada i nalega,, tak że ujść nie może. *</l>
-            <l>Bo gdy każdy chce słyszeć, o co tęskny stoi,</l>
-            <l>Nie wypuści z rąk, aż się dowoli nasłucha.</l>
-            <l>Tak on uległszy woli ich, wbrew woli własnéj</l>
-            <l>Został; lecz wnet własnemi ujrzysz go oczyma.</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:193">Niewiasto! mnóstwo przeszkód doznał na podróży.</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:194">Melijski lud go tłumnie obstąpił do koła</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:195">I bada i nalega,, tak że ujść nie może. *</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:196">Bo gdy każdy chce słyszeć, o co tęskny stoi,</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:197">Nie wypuści z rąk, aż się dowoli nasłucha.</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:198">Tak on uległszy woli ich, wbrew woli własnéj</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:199">Został; lecz wnet własnemi ujrzysz go oczyma.</l>
           </lg>
         </sp>
-        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:180-223">
+        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:200-204">
           <speaker>Deianejra</speaker>
           <lg>
-            <l>O Zeusie, co nieżęte Ojty dzierzysz łany, *</l>
-            <l>Przecież nas pocieszyłeś po trosce przydługiéj.</l>
-            <l>Radujcie się niewiasty wescło, rozgłośnie,</l>
-            <l>Wy w domu, wy przed domem, bo niespodziewanie</l>
-            <milestone unit="card" n="205" corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:205-223"/>
-            <l>Radość nam w skutek wieści téj wzeszła zbawienna.*</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:200">O Zeusie, co nieżęte Ojty dzierzysz łany, *</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:201">Przecież nas pocieszyłeś po trosce przydługiéj.</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:202">Radujcie się niewiasty wescło, rozgłośnie,</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:203">Wy w domu, wy przed domem, bo niespodziewanie</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:204">Radość nam w skutek wieści téj wzeszła zbawienna.*</l>
             <pb n="98" facs="https://hdl.handle.net/2027/hvd.hn2wbv?urlappend=%3Bseq=134"/>
           </lg>
         </sp>
         <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:205-223">
           <speaker>Chór</speaker>
+          <milestone unit="card" n="205" corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:205-223"/>
           <stage>(Śpiew hyporchematyczny, dziękczynno-bachancki)</stage>
           <lg>
-            <l>Niech się rozlega radości krzykami, *</l>
-            <l>Dziewice, cały dom;</l>
-            <l>Głoście, młodzieńcy, Apolona z nami,</l>
-            <l>Opiekuna, co grom</l>
-            <l>Niechybny ciska z kołczanu;</l>
-            <l>Nastrójcie, dziewki, głosy do peanu!</l>
-            <l>Artemis, jego krew,</l>
-            <l>Panią ortygską, myśliwą jeleni</l>
-            <l>Świetlistą, niech czci śpiew; *</l>
-            <l>*</l>
-            <l>I nimfom złóżcie sąsiednim hołd pieni.</l>
-            <l>Plasam polotnie i nie wzgardzę snadnie</l>
-            <l>Piszczałki dźwiękiem, co mém sercém władnie.</l>
-            <l>Oto, oto, bluszcz mię nęci,</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:205">Niech się rozlega radości krzykami, *</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:206">Dziewice, cały dom;</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:207">Głoście, młodzieńcy, Apolona z nami,</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:208">Opiekuna, co grom</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:209">Niechybny ciska z kołczanu;</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:210">Nastrójcie, dziewki, głosy do peanu!</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:211">Artemis, jego krew,</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:212">Panią ortygską, myśliwą jeleni</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:213">Świetlistą, niech czci śpiew; *</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:214">*</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:215">I nimfom złóżcie sąsiednim hołd pieni.</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:216">Plasam polotnie i nie wzgardzę snadnie</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:217">Piszczałki dźwiękiem, co mém sercém władnie.</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:218">Oto, oto, bluszcz mię nęci,</l>
           </lg>
           <lg>
-            <l>Ewoi! Ewoi! pochwytuje</l>
-            <l>I w bachanckim wirze kręci!</l>
-            <l>Hej! ha! pean! pokrzykuję. *</l>
-            <l>Patrz, pani kochana, na własne już oczy</l>
-            <l>Oglądasz ot orszak, co ku nam się toczy.</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:219">Ewoi! Ewoi! pochwytuje</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:220">I w bachanckim wirze kręci!</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:221">Hej! ha! pean! pokrzykuję. *</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:222">Patrz, pani kochana, na własne już oczy</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:223">Oglądasz ot orszak, co ku nam się toczy.</l>
           </lg>
           <stage>(Lichas, prowadząc branki wojenne zbliża się do palacu)</stage>
           <stage>(Drugie Epejsodyon od w. 210-479.)</stage>
         </sp>
-        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:205-247">
+        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:225-228">
           <speaker>Deianejra</speaker>
+          <milestone unit="card" n="225" corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:225-247"/>
           <stage>(do chóru)</stage>
           <lg>
-            <milestone unit="card" n="225" corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:225-247"/>
-            <l>Widzę niewiasty drogie, i śledzę uważnie</l>
-            <l>Orszaku, że nie zdoła ujść przed moim wzrokiem.</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:225">Widzę niewiasty drogie, i śledzę uważnie</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:226">Orszaku, że nie zdoła ujść przed moim wzrokiem.</l>
           </lg>
           <stage>(do Lichasa.)</stage>
           <lg>
-            <l>Jakkolwiek późno przybył, chętnie witam posła</l>
-            <l>Jeżeli radość późna wieść jego przynosi.</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:227">Jakkolwiek późno przybył, chętnie witam posła</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:228">Jeżeli radość późna wieść jego przynosi.</l>
           </lg>
         </sp>
-        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:225-247">
-          <speaker>LICHAS</speaker>
+        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:229-231">
+          <speaker>Lichas</speaker>
           <lg>
-            <l>Z pomyślną wieścią spieszę; mnie też witasz rada,</l>
-            <l>215! Niewiasto, w miarę czynu. Uczcić bo należy</l>
-            <l>Szlachetném słowem męża, co piękny czyn zdziała. *</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:229">Z pomyślną wieścią spieszę; mnie też witasz rada,</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:230">215! Niewiasto, w miarę czynu. Uczcić bo należy</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:231">Szlachetném słowem męża, co piękny czyn zdziała. *</l>
           </lg>
         </sp>
-        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:225-247">
+        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:232-233">
           <speaker>Deianejra</speaker>
           <lg>
-            <l>Najdroższy, powiedz naprzód, co chcę wiedzieć naprzód,</l>
-            <l>Czy Herakla małżonka żywego powitam?</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:232">Najdroższy, powiedz naprzód, co chcę wiedzieć naprzód,</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:233">Czy Herakla małżonka żywego powitam?</l>
             <pb n="99" facs="https://hdl.handle.net/2027/hvd.hn2wbv?urlappend=%3Bseq=135"/>
           </lg>
         </sp>
-        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:225-247">
-          <speaker>LICHAS</speaker>
+        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:234-235">
+          <speaker>Lichas</speaker>
           <lg>
-            <l>Kiedym się z nim rozstawał, żył i był w pełności</l>
-            <l>Sił i zdrowia i żaden ból jego nie nękał.</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:234">Kiedym się z nim rozstawał, żył i był w pełności</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:235">Sił i zdrowia i żaden ból jego nie nękał.</l>
           </lg>
         </sp>
-        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:225-247">
+        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:236">
           <speaker>Deianejra</speaker>
           <lg>
-            <l>Gdzie? powiedz. W obcym kraju czy w ojczystéj ziemi?</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:236">Gdzie? powiedz. W obcym kraju czy w ojczystéj ziemi?</l>
           </lg>
         </sp>
-        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:225-247">
-          <speaker>LICHAS</speaker>
+        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:237-238">
+          <speaker>Lichas</speaker>
           <lg>
-            <l>Jest przylądek w Eubei; z owoców ofiary</l>
-            <l>Tam Zeusowi Kenajos składa na ołtarze. *</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:237">Jest przylądek w Eubei; z owoców ofiary</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:238">Tam Zeusowi Kenajos składa na ołtarze. *</l>
           </lg>
         </sp>
-        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:225-247">
+        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:239">
           <speaker>Deianejra</speaker>
           <lg>
-            <l>Ślubował-li, czy tak mu wyrocznia kazała?</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:239">Ślubował-li, czy tak mu wyrocznia kazała?</l>
           </lg>
         </sp>
-        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:225-247">
-          <speaker>LICHAS</speaker>
+        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:240-241">
+          <speaker>Lichas</speaker>
           <lg>
-            <l>Ślubował, gdy gród mieczem zdobył rozburzony</l>
-            <l>Tych niewiast, które widzisz ot! na oczy własne.</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:240">Ślubował, gdy gród mieczem zdobył rozburzony</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:241">Tych niewiast, które widzisz ot! na oczy własne.</l>
           </lg>
         </sp>
-        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:225-247">
+        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:242-243">
           <speaker>Deianejra</speaker>
           <lg>
-            <l>Przebóg! Cóż to za jedne i skąd one rodem?</l>
-            <l>Och! biedne! nuż ich doli pozór mnie nie łudzi.</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:242">Przebóg! Cóż to za jedne i skąd one rodem?</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:243">Och! biedne! nuż ich doli pozór mnie nie łudzi.</l>
           </lg>
         </sp>
-        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:225-247">
-          <speaker>LICHAS</speaker>
+        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:244-245">
+          <speaker>Lichas</speaker>
           <lg>
-            <l>Ten wybór branek sobie on i bogom gwoli</l>
-            <l>Zabrał, kiedy Euryta gród z gruntu rozburzył. *</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:244">Ten wybór branek sobie on i bogom gwoli</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:245">Zabrał, kiedy Euryta gród z gruntu rozburzył. *</l>
           </lg>
         </sp>
-        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:225-247">
+        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:246-247">
           <speaker>Deianejra</speaker>
           <lg>
-            <l>Czy koło tego miasta, odkąd się oddalił,</l>
-            <l>Mąż mój niepoliczonych dni czas wciąż przebywał?</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:246">Czy koło tego miasta, odkąd się oddalił,</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:247">Mąż mój niepoliczonych dni czas wciąż przebywał?</l>
           </lg>
         </sp>
-        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:225-290">
-          <speaker>LICHAS</speaker>
+        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:248-290">
+          <speaker>Lichas</speaker>
+          <milestone unit="card" n="248" corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:248-269"/>
           <lg>
-            <milestone unit="card" n="248" corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:248-269"/>
             <l>Nie. W Lidyi prawie cały czas, jak sam powiadał,</l>
             <l>Sprzedany w ciężkiém jarzmie niewoli przejęczał.</l>
             <l>Lecz niechaj powieść moja do nagany ciebie</l>
@@ -596,8 +571,8 @@
             <l>Z synami jego przecie mierzyć się nie może;</l>
             <l>Że w niewoli się niszczy, nie jako mąż wolny; *</l>
             <l>A kiedy przy biesiadzie Herakles we winie</l>
-            <l>Nad siły przebrał miarę, wyrzucił go z domu.</l>
             <milestone unit="card" n="270" corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:270-290"/>
+            <l>Nad siły przebrał miarę, wyrzucił go z domu.</l>
             <l>Tém rozżarty Ifita, gdy ten śledzić przybył</l>
             <l>Późniéj konie rozpierzchłe na tyrynckich wzgórzach</l>
             <l>I oko w tę, uwagę w inną zwracał stronę,</l>
@@ -623,10 +598,10 @@
             <l>Do ucha przecie słowo to najmilej wpada.</l>
           </lg>
         </sp>
-        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:270-313">
+        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:291-292">
           <speaker>Przodownica chóru</speaker>
+          <milestone unit="card" n="291" corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:291-313"/>
           <lg>
-            <milestone unit="card" n="291" corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:291-313"/>
             <l>Czy ci radości jawnéj nie sprawia, królowo,</l>
             <l>Obecność tych i to, coś z ust jego słyszała?</l>
             <pb n="101" facs="https://hdl.handle.net/2027/hvd.hn2wbv?urlappend=%3Bseq=137"/>
@@ -634,79 +609,79 @@
             <l>-</l>
           </lg>
         </sp>
-        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:291-313">
+        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:293-313">
           <speaker>Deianejra</speaker>
           <lg>
-            <l>Jakże się nie radować całą duszą słusznie,</l>
-            <l>Kiedy słyszę o czynie chwalebnym małżonka?</l>
-            <l>Tak</l>
-            <l>wiele rzeczy mnie do radości zniewala;</l>
-            <l>Choć tém dusza rozważna zdoła się zatrworzyć,</l>
-            <l>Że szczęśliwemu może powinąć się noga!</l>
-            <l>Bo, drogie, ból gwałtowny ściska serce moje</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:293">Jakże się nie radować całą duszą słusznie,</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:294">Kiedy słyszę o czynie chwalebnym małżonka?</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:295">Tak</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:296">wiele rzeczy mnie do radości zniewala;</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:297">Choć tém dusza rozważna zdoła się zatrworzyć,</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:298">Że szczęśliwemu może powinąć się noga!</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:299">Bo, drogie, ból gwałtowny ściska serce moje</l>
           </lg>
           <lg>
-            <l>Na widok tych niebożąt, co po obcym kraju</l>
-            <l>Bezdome, utraciwszy ojców się tułają -</l>
-            <l>I niegdyś córki mężów szlachetnych i wolne,</l>
-            <l>Obecnie życie w nędzy niewolnicze wiodą!</l>
-            <l>Obym nie doczekała, o Zeusie zwycięski,</l>
-            <l>Aby taka niedola spadła na me dziatki!</l>
-            <l>Przynajmniej za dni moich tego nie dopuszczaj!</l>
-            <l>Do tyla tych niewolnic widokiem się trwożę.</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:300">Na widok tych niebożąt, co po obcym kraju</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:301">Bezdome, utraciwszy ojców się tułają -</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:302">I niegdyś córki mężów szlachetnych i wolne,</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:303">Obecnie życie w nędzy niewolnicze wiodą!</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:304">Obym nie doczekała, o Zeusie zwycięski,</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:305">Aby taka niedola spadła na me dziatki!</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:306">Przynajmniej za dni moich tego nie dopuszczaj!</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:307">Do tyla tych niewolnic widokiem się trwożę.</l>
           </lg>
           <stage>(do Ioli..)</stage>
           <lg>
-            <l>Nieboga! mów, kto jesteś, niewiasto dziewicza?</l>
-            <l>Wdową czy matką? lubo z kształtu i wejrzenia</l>
-            <l>Wszystkiegoś nieświadoma lecz z zacnego gniazda.</l>
-            <l>Lichasie, kto ta obca? z jakiego narodu?</l>
-            <l>Któż matką? kto jest ojcem? Bo nad nią się kaję</l>
-            <l>Najwięcéj; sama los też znosi godnie wcale!</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:308">Nieboga! mów, kto jesteś, niewiasto dziewicza?</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:309">Wdową czy matką? lubo z kształtu i wejrzenia</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:310">Wszystkiegoś nieświadoma lecz z zacnego gniazda.</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:311">Lichasie, kto ta obca? z jakiego narodu?</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:312">Któż matką? kto jest ojcem? Bo nad nią się kaję</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:313">Najwięcéj; sama los też znosi godnie wcale!</l>
           </lg>
         </sp>
-        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:291-334">
-          <speaker>LICHAS</speaker>
+        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:314-315">
+          <speaker>Lichas</speaker>
+          <milestone unit="card" n="314" corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:314-334"/>
           <lg>
-            <milestone unit="card" n="314" corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:314-334"/>
-            <l>Któż ją wie? przecz mię pytasz? Być to jednak może,</l>
-            <l>Że nie jest z najgorszego gniazda w owym kraju.</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:314">Któż ją wie? przecz mię pytasz? Być to jednak może,</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:315">Że nie jest z najgorszego gniazda w owym kraju.</l>
           </lg>
         </sp>
-        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:314-334">
+        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:316">
           <speaker>Deianejra</speaker>
           <lg>
-            <l>Czy z grododzierców domu? córką-li Euryta?</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:316">Czy z grododzierców domu? córką-li Euryta?</l>
           </lg>
         </sp>
-        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:314-334">
-          <speaker>LICHAS</speaker>
+        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:317">
+          <speaker>Lichas</speaker>
           <lg>
-            <l>Nie wiem. Bo też ciekawie o to nie pytałem.</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:317">Nie wiem. Bo też ciekawie o to nie pytałem.</l>
           </lg>
         </sp>
-        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:314-334">
+        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:318">
           <speaker>Deianejra</speaker>
           <lg>
-            <l>A towarzyszki w drodze nie rzekły-ć nazwiska?</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:318">A towarzyszki w drodze nie rzekły-ć nazwiska?</l>
           </lg>
         </sp>
-        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:314-334">
-          <speaker>LICHAS</speaker>
+        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:319">
+          <speaker>Lichas</speaker>
           <lg>
-            <l>Bynajmniėj, dokonałem milczkiem polecenia.</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:319">Bynajmniėj, dokonałem milczkiem polecenia.</l>
             <pb n="102" facs="https://hdl.handle.net/2027/hvd.hn2wbv?urlappend=%3Bseq=138"/>
           </lg>
         </sp>
-        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:314-334">
+        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:320-321">
           <speaker>Deianejra</speaker>
           <lg>
-            <l>Więc mów, kto jesteś; biedna, sama z własnéj woli!</l>
-            <l>I to nieszczęściem iście, że nie wiem, kto jesteś.</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:320">Więc mów, kto jesteś; biedna, sama z własnéj woli!</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:321">I to nieszczęściem iście, że nie wiem, kto jesteś.</l>
           </lg>
         </sp>
-        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:314-334">
-          <speaker>LICHAS</speaker>
+        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:322-328">
+          <speaker>Lichas</speaker>
           <lg>
             <l>I teraz, jak poprzednio, milczenie zachowa;</l>
             <l>Bo nigdy z słowem żadném się nie odezwała,</l>
@@ -718,35 +693,35 @@
             <l>Nie dobry dla niéj; ale pobłażać należy.</l>
           </lg>
         </sp>
-        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:314-334">
+        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:329-334">
           <speaker>Deianejra</speaker>
           <lg>
-            <l>Przymuszać jej nie będę. Jak jej się podoba,</l>
-            <l>Niech czyni; niech do domu wnijdzie, żeby przykrość</l>
-            <l>Badaniem mém sprawiona bólu, co ją dręczy</l>
-            <l>Już dosyć, nie zdwoila. My także niebawem</l>
-            <l>Spieszmy do grodu wszyscy - tyś, by, gdzie chcesz kroki</l>
-            <l>Obrócił, ja, by wszystko przygotować w domu.</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:329">Przymuszać jej nie będę. Jak jej się podoba,</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:330">Niech czyni; niech do domu wnijdzie, żeby przykrość</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:331">Badaniem mém sprawiona bólu, co ją dręczy</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:332">Już dosyć, nie zdwoila. My także niebawem</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:333">Spieszmy do grodu wszyscy - tyś, by, gdzie chcesz kroki</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:334">Obrócił, ja, by wszystko przygotować w domu.</l>
           </lg>
           <stage>(Lichas z brankami odchodzi; gdy Deianejra to samo czynić zamyśla, zastę- puje jej drogę goniec).</stage>
         </sp>
-        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:314-350">
+        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:335-338">
           <speaker>Goniec</speaker>
+          <milestone unit="card" n="335" corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:335-350"/>
           <lg>
-            <milestone unit="card" n="335" corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:335-350"/>
-            <l>Wpierw, pani, chwilkę jeszcze zatrzymaj się w miejscu,</l>
-            <l>Abyś, skoro się dowiesz z daleka od owych,</l>
-            <l>Kogo masz w domu, to coś powinna, wiedziała;</l>
-            <l>Bo ja wszystkiego świadom prawdę ci opowiem.</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:335">Wpierw, pani, chwilkę jeszcze zatrzymaj się w miejscu,</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:336">Abyś, skoro się dowiesz z daleka od owych,</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:337">Kogo masz w domu, to coś powinna, wiedziała;</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:338">Bo ja wszystkiego świadom prawdę ci opowiem.</l>
           </lg>
         </sp>
-        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:335-350">
+        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:339">
           <speaker>Deianejra</speaker>
           <lg>
-            <l>Cóż znaczy to? Dla czego drogę zastępujesz?</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:339">Cóż znaczy to? Dla czego drogę zastępujesz?</l>
           </lg>
         </sp>
-        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:335-350">
+        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:340-341">
           <speaker>Goniec</speaker>
           <lg>
             <l>Postój i słuchaj!</l>
@@ -755,380 +730,380 @@
             <l>doznałaś z méj strony zawodu.</l>
           </lg>
         </sp>
-        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:335-350">
+        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:342-343">
           <speaker>Deianejra</speaker>
           <lg>
-            <l>Czy owych mam tu dotąd zawezwać napowrót,</l>
-            <l>Czy też mnie i tym tylko powierzysz swe słowo?</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:342">Czy owych mam tu dotąd zawezwać napowrót,</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:343">Czy też mnie i tym tylko powierzysz swe słowo?</l>
             <pb n="103" facs="https://hdl.handle.net/2027/hvd.hn2wbv?urlappend=%3Bseq=139"/>
           </lg>
         </sp>
-        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:335-350">
+        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:344">
           <speaker>Goniec</speaker>
           <lg>
-            <l>Owi niech idą. Tobie i tym się nie wzbraniam.</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:344">Owi niech idą. Tobie i tym się nie wzbraniam.</l>
           </lg>
         </sp>
-        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:335-350">
+        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:345">
           <speaker>Deianejra</speaker>
           <lg>
-            <l>Już poszli. Teraz powieść swoje mi opowiedz!</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:345">Już poszli. Teraz powieść swoje mi opowiedz!</l>
           </lg>
         </sp>
-        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:335-350">
+        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:346-348">
           <speaker>Goniec</speaker>
           <lg>
-            <l>W tém wszystkiém, co ów mąż ci dopiero co doniósł,</l>
-            <l>330, Ni słowa prawdy nie ma, bo albo bezecnie</l>
-            <l>Zełgał teraz ub przedtem niegodziwie skłamał.</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:346">W tém wszystkiém, co ów mąż ci dopiero co doniósł,</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:347">330, Ni słowa prawdy nie ma, bo albo bezecnie</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:348">Zełgał teraz ub przedtem niegodziwie skłamał.</l>
           </lg>
         </sp>
-        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:335-350">
+        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:349-350">
           <speaker>Deianejra</speaker>
           <lg>
-            <l>Co mówisz? To, co myślisz, jasno mi wytłumacz,</l>
-            <l>Bo nad tém, coś rzekł, próżno łamię głowę sobie.</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:349">Co mówisz? To, co myślisz, jasno mi wytłumacz,</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:350">Bo nad tém, coś rzekł, próżno łamię głowę sobie.</l>
           </lg>
         </sp>
-        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:335-374">
+        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:351-374">
           <speaker>Goniec</speaker>
+          <milestone unit="card" n="351" corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:351-374"/>
           <lg>
-            <milestone unit="card" n="351" corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:351-374"/>
-            <l>Słyszałem z męża tego ust na własne uszy</l>
-            <l>W obec nie mało świadków, że dla téj dziewicy</l>
-            <l>Ów zabił Eurytosa i dobył warownię</l>
-            <l>Echalii i że Eros z bogów go jedyny</l>
-            <l>Pokusił, aby o to wziął się do oręża.</l>
-            <l>A teraz tając zmyśla coś o Lidów kraju,</l>
-            <l>. O znoju pańszczyznianym u jakiejś Omfali</l>
-            <l>I o śmierci Ifita straconego w przepaść.</l>
-            <l>Nie, kiedy jéj rodzica namówić niezdołał,</l>
-            <l>Aby wydał zań córkę na skryte pożycie:</l>
-            <l>Dla drobnéj winy wnet miał przyczynę gotową</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:351">Słyszałem z męża tego ust na własne uszy</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:352">W obec nie mało świadków, że dla téj dziewicy</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:353">Ów zabił Eurytosa i dobył warownię</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:354">Echalii i że Eros z bogów go jedyny</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:355">Pokusił, aby o to wziął się do oręża.</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:356">A teraz tając zmyśla coś o Lidów kraju,</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:357">. O znoju pańszczyznianym u jakiejś Omfali</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:358">I o śmierci Ifita straconego w przepaść.</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:359">Nie, kiedy jéj rodzica namówić niezdołał,</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:360">Aby wydał zań córkę na skryte pożycie:</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:361">Dla drobnéj winy wnet miał przyczynę gotową</l>
           </lg>
           <lg>
-            <l>I najechał kraj owej, w którym, jak powiadał</l>
-            <l>Poseł przedtém, zawładnął stolica Euryta,</l>
-            <l>Zabił króla, jéj ojca, i rozburzył miasto.</l>
-            <l>A teraz on, jak widzisz, powraca do domu,</l>
-            <l>Dokąd nie bez zamiaru, królowo, tę wysłał,</l>
-            <l>Snać jednak nie na służbę, nie myśl nawet o tém,</l>
-            <l>Niepodobna, - gdy ku niéj miłością on pała.</l>
-            <l>Dla tego-m sądził, że cię zawiadomić trzeba</l>
-            <l>O wszystkiém, com z ust własnych posła słyszał, pani.</l>
-            <l>Jak ja, tak wielu innych wraz ze mną słyszało</l>
-            <l>W Trachis wśród zgromadzenia tę powieść, że łatwo</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:362">I najechał kraj owej, w którym, jak powiadał</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:363">Poseł przedtém, zawładnął stolica Euryta,</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:364">Zabił króla, jéj ojca, i rozburzył miasto.</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:365">A teraz on, jak widzisz, powraca do domu,</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:366">Dokąd nie bez zamiaru, królowo, tę wysłał,</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:367">Snać jednak nie na służbę, nie myśl nawet o tém,</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:368">Niepodobna, - gdy ku niéj miłością on pała.</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:369">Dla tego-m sądził, że cię zawiadomić trzeba</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:370">O wszystkiém, com z ust własnych posła słyszał, pani.</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:371">Jak ja, tak wielu innych wraz ze mną słyszało</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:372">W Trachis wśród zgromadzenia tę powieść, że łatwo</l>
             <pb n="104" facs="https://hdl.handle.net/2027/hvd.hn2wbv?urlappend=%3Bseq=140"/>
-            <l>Przekonać go. Ja jeźlim rzecz doniósł niemiłą,</l>
-            <l>Nie cieszę się; wżdy prawdę mówię szczerą wcale.</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:373">Przekonać go. Ja jeźlim rzecz doniósł niemiłą,</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:374">Nie cieszę się; wżdy prawdę mówię szczerą wcale.</l>
           </lg>
         </sp>
-        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:351-392">
+        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:375-378">
           <speaker>Deianejra</speaker>
+          <milestone unit="card" n="375" corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:375-392"/>
           <lg>
-            <milestone unit="card" n="375" corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:375-392"/>
-            <l>Och! biada mi niebogiéj! jakaż dola moja!</l>
-            <l>Jakąż nie przeczuwając nic klęskę do domu</l>
-            <l>Przyjęłam! a więc ona była bezimienną,</l>
-            <l>Jak przysięgą ten, który ją przywiódł tu, stwierdził!</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:375">Och! biada mi niebogiéj! jakaż dola moja!</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:376">Jakąż nie przeczuwając nic klęskę do domu</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:377">Przyjęłam! a więc ona była bezimienną,</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:378">Jak przysięgą ten, który ją przywiódł tu, stwierdził!</l>
           </lg>
         </sp>
-        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:375-392">
+        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:379-382">
           <speaker>Goniec</speaker>
           <lg>
-            <l>Nie, zaprawdę! Urody świetnéj i postaci</l>
-            <l>Zwana niegdyś Iolą, z Euryta plemienia</l>
-            <l>Pochodzi, choć, jak mówił ów, o pochodzeniu</l>
-            <l>Jéj nic nie wie, snać tego nie dochodził nigdy.</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:379">Nie, zaprawdę! Urody świetnéj i postaci</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:380">Zwana niegdyś Iolą, z Euryta plemienia</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:381">Pochodzi, choć, jak mówił ów, o pochodzeniu</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:382">Jéj nic nie wie, snać tego nie dochodził nigdy.</l>
           </lg>
         </sp>
-        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:375-392">
+        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:383-384">
           <speaker>Przodownica chóru</speaker>
           <lg>
-            <l>Niech zginą źli, nie wszyscy lecz ci przed innymi,</l>
-            <l>Co nie powinni wcale a broją złe skrycie! *</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:383">Niech zginą źli, nie wszyscy lecz ci przed innymi,</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:384">Co nie powinni wcale a broją złe skrycie! *</l>
           </lg>
         </sp>
-        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:375-392">
+        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:385-386">
           <speaker>Deianejra</speaker>
           <lg>
-            <l>Cóż czynić mam obecnie? bo wieścią, niewiasty,</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:385">Cóż czynić mam obecnie? bo wieścią, niewiasty,</l>
           </lg>
           <lg>
-            <l>Dopiero usłyszaną jestem zatrwożona.</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:386">Dopiero usłyszaną jestem zatrwożona.</l>
           </lg>
         </sp>
-        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:375-392">
+        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:387-388">
           <speaker>Przodownica chóru</speaker>
           <lg>
-            <l>Bież, badaj posła, niechaj wyzna wszystko żwawo,</l>
-            <l>Jeżeli go na prawdę zamyślasz wybadać.</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:387">Bież, badaj posła, niechaj wyzna wszystko żwawo,</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:388">Jeżeli go na prawdę zamyślasz wybadać.</l>
           </lg>
         </sp>
-        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:375-392">
+        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:389">
           <speaker>Deianejra</speaker>
           <lg>
-            <l>Pójdę, bo się odzywasz wcale nie od rzeczy.</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:389">Pójdę, bo się odzywasz wcale nie od rzeczy.</l>
           </lg>
         </sp>
-        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:375-392">
+        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:390">
           <speaker>Goniec</speaker>
           <lg>
-            <l>My żali poczekamy? lub co mamy czynić?</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:390">My żali poczekamy? lub co mamy czynić?</l>
           </lg>
         </sp>
-        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:375-392">
+        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:391-392">
           <speaker>Deianejra</speaker>
           <stage>(spostrzega Lichasa)</stage>
           <lg>
-            <l>Zostań, bo mąż ten oto, by na zawołanie,</l>
-            <l>Nie wezwany z pałacu tu do nas przychodzi.</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:391">Zostań, bo mąż ten oto, by na zawołanie,</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:392">Nie wezwany z pałacu tu do nas przychodzi.</l>
           </lg>
           <stage>(Lichas nadchodzi.)</stage>
           <pb n="105" facs="https://hdl.handle.net/2027/hvd.hn2wbv?urlappend=%3Bseq=141"/>
         </sp>
-        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:375-435">
-          <speaker>LICHAS</speaker>
+        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:393-394">
+          <speaker>Lichas</speaker>
+          <milestone unit="card" n="393" corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:393-435"/>
           <lg>
-            <milestone unit="card" n="393" corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:393-435"/>
-            <l>Cóż Heraklowi, pani, przybywszy oświadczę?</l>
-            <l>Poucz, bo już do niego, jak widzisz, odchodzę.</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:393">Cóż Heraklowi, pani, przybywszy oświadczę?</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:394">Poucz, bo już do niego, jak widzisz, odchodzę.</l>
           </lg>
         </sp>
-        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:393-435">
+        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:395-396">
           <speaker>Deianejra</speaker>
           <lg>
-            <l>Późnoś przybył a w drogę spieszysz tak skwapliwie,</l>
-            <l>Zanim rozmowę naszę odświeżym w pamięci ?</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:395">Późnoś przybył a w drogę spieszysz tak skwapliwie,</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:396">Zanim rozmowę naszę odświeżym w pamięci ?</l>
           </lg>
         </sp>
-        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:393-435">
-          <speaker>LICHAS</speaker>
+        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:397-398">
+          <speaker>Lichas</speaker>
           <lg>
             <l>Chcesz-li mię pytać o co, powolny-m twój sługa.</l>
             <l>Deianerja.</l>
             <l>Czy w doniesieniu swojém byłeś prawdomównym?</l>
           </lg>
         </sp>
-        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:393-435">
-          <speaker>LICHAS</speaker>
+        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:399">
+          <speaker>Lichas</speaker>
           <lg>
-            <l>W miarę jak sam wiedziałem, Zeus wielki wie o tém.</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:399">W miarę jak sam wiedziałem, Zeus wielki wie o tém.</l>
           </lg>
         </sp>
-        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:393-435">
+        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:400">
           <speaker>Deianejra</speaker>
           <lg>
-            <l>Któż więc niewiasta, którąś przyprowadził z sobą?</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:400">Któż więc niewiasta, którąś przyprowadził z sobą?</l>
           </lg>
         </sp>
-        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:393-435">
-          <speaker>LICHAS</speaker>
+        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:401">
+          <speaker>Lichas</speaker>
           <lg>
-            <l>Eubojką jest niewiasta, kto ją rodził, nie wiem.</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:401">Eubojką jest niewiasta, kto ją rodził, nie wiem.</l>
           </lg>
         </sp>
-        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:393-435">
+        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:402">
           <speaker>Goniec</speaker>
           <lg>
-            <l>Ty, patrz-no, komu myślisz tak sprawiać się, komu?</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:402">Ty, patrz-no, komu myślisz tak sprawiać się, komu?</l>
           </lg>
         </sp>
-        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:393-435">
-          <speaker>LICHAS</speaker>
+        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:403">
+          <speaker>Lichas</speaker>
           <lg>
-            <l>A ty co chcesz? Co znaczy to nagabywanie?</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:403">A ty co chcesz? Co znaczy to nagabywanie?</l>
           </lg>
         </sp>
-        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:393-435">
+        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:404">
           <speaker>Goniec</speaker>
           <lg>
-            <l>Odpowiedz, nuż masz rozum, na to, o co pytam.</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:404">Odpowiedz, nuż masz rozum, na to, o co pytam.</l>
           </lg>
         </sp>
-        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:393-435">
-          <speaker>LICHAS</speaker>
+        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:405-407">
+          <speaker>Lichas</speaker>
           <lg>
-            <l>Jeżeli nie zawodzą mnie oczy przypadkiem,</l>
-            <l>Władarce, Deianejrze, Ojnejowéj córze,</l>
-            <l>Małżonce Heraklesa, pani méj się sprawiam.</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:405">Jeżeli nie zawodzą mnie oczy przypadkiem,</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:406">Władarce, Deianejrze, Ojnejowéj córze,</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:407">Małżonce Heraklesa, pani méj się sprawiam.</l>
             <pb n="106" facs="https://hdl.handle.net/2027/hvd.hn2wbv?urlappend=%3Bseq=142"/>
           </lg>
         </sp>
-        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:393-435">
+        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:408">
           <speaker>Goniec</speaker>
           <lg>
             <l>Téj właśnie, téj czekałem odpowiedzi twojéj.</l>
             <l>Więc panią zwiesz ją swoją?</l>
           </lg>
         </sp>
-        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:393-435">
-          <speaker>LICHAS</speaker>
+        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:409">
+          <speaker>Lichas</speaker>
           <lg>
-            <l>Wcale sprawiedliwie.</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:409">Wcale sprawiedliwie.</l>
           </lg>
         </sp>
-        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:393-435">
+        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:410-411">
           <speaker>Goniec</speaker>
           <lg>
-            <l>Więc cóż? Jakąś wziąć karę winien, gdy się wyda,</l>
-            <l>Żeś nieprawnie postąpił względem pani swojéj?</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:410">Więc cóż? Jakąś wziąć karę winien, gdy się wyda,</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:411">Żeś nieprawnie postąpił względem pani swojéj?</l>
           </lg>
         </sp>
-        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:393-435">
-          <speaker>LICHAS</speaker>
+        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:412">
+          <speaker>Lichas</speaker>
           <lg>
-            <l>Jak to nieprawnie? Przecz mię podchwytujesz zdradnie?</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:412">Jak to nieprawnie? Przecz mię podchwytujesz zdradnie?</l>
           </lg>
         </sp>
-        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:393-435">
+        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:413">
           <speaker>Goniec</speaker>
           <lg>
-            <l>Nie ja, jeno ty działasz zdradliwie w tej sprawie.</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:413">Nie ja, jeno ty działasz zdradliwie w tej sprawie.</l>
           </lg>
         </sp>
-        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:393-435">
-          <speaker>LICHAS</speaker>
+        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:414">
+          <speaker>Lichas</speaker>
           <lg>
-            <l>Odchodzę; głupi byłem, żem dotąd cię słuchał.</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:414">Odchodzę; głupi byłem, żem dotąd cię słuchał.</l>
           </lg>
         </sp>
-        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:393-435">
+        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:415">
           <speaker>Goniec</speaker>
           <lg>
-            <l>Nie prędzéj, aż na krótkie śledztwo dasz odpowiedź.</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:415">Nie prędzéj, aż na krótkie śledztwo dasz odpowiedź.</l>
           </lg>
         </sp>
-        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:393-435">
-          <speaker>LICHAS</speaker>
+        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:416">
+          <speaker>Lichas</speaker>
           <lg>
-            <l>Mów, czego chcesz; snać gęba twa milczeć nie rada.</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:416">Mów, czego chcesz; snać gęba twa milczeć nie rada.</l>
           </lg>
         </sp>
-        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:393-435">
+        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:417">
           <speaker>Goniec</speaker>
           <lg>
             <l>Czy przypominasz sobie jeszcze brankę, którą</l>
             <l>Wprowadziłeś do grodu?</l>
           </lg>
         </sp>
-        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:393-435">
-          <speaker>LICHAS</speaker>
+        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:418">
+          <speaker>Lichas</speaker>
           <lg>
-            <l>Tak. Cóż o to pytasz?</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:418">Tak. Cóż o to pytasz?</l>
           </lg>
         </sp>
-        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:393-435">
+        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:419-420">
           <speaker>Goniec</speaker>
           <lg>
-            <l>Czyś nie nazwał téj, której teraz niby nieznasz,</l>
-            <l>Kiedyś wiódł ją, Iolą, córką Eurytosa?</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:419">Czyś nie nazwał téj, której teraz niby nieznasz,</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:420">Kiedyś wiódł ją, Iolą, córką Eurytosa?</l>
             <pb n="107" facs="https://hdl.handle.net/2027/hvd.hn2wbv?urlappend=%3Bseq=143"/>
           </lg>
         </sp>
-        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:393-435">
-          <speaker>LICHAS</speaker>
+        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:421-422">
+          <speaker>Lichas</speaker>
           <lg>
-            <l>Ja? Wobec jakich ludzi? skądże stawisz kogo,</l>
-            <l>Co poświadczy, że słyszał to kiedy z ust moich?</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:421">Ja? Wobec jakich ludzi? skądże stawisz kogo,</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:422">Co poświadczy, że słyszał to kiedy z ust moich?</l>
           </lg>
         </sp>
-        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:393-435">
+        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:423-424">
           <speaker>Goniec</speaker>
           <lg>
-            <l>Wobec nie małéj liczby mieszczan, bo w Trachinie</l>
-            <l>Słyszał słowa z ust twoich lud tłumnie zebrany.</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:423">Wobec nie małéj liczby mieszczan, bo w Trachinie</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:424">Słyszał słowa z ust twoich lud tłumnie zebrany.</l>
           </lg>
         </sp>
-        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:393-435">
-          <speaker>LICHAS</speaker>
+        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:425-426">
+          <speaker>Lichas</speaker>
           <lg>
-            <l>Hum! mówiłem, żem słyszał. Nie na jedno przecie</l>
-            <l>Wychodzi, przypuszczać co a wiedzieć dokładnie.</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:425">Hum! mówiłem, żem słyszał. Nie na jedno przecie</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:426">Wychodzi, przypuszczać co a wiedzieć dokładnie.</l>
           </lg>
         </sp>
-        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:393-435">
+        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:427-428">
           <speaker>Goniec</speaker>
           <lg>
-            <l>Przypuszczać? Nibyś ty to słów swych nie zaprzysiągł,</l>
-            <l>Że za żonę Herakles owę sobie bierze?</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:427">Przypuszczać? Nibyś ty to słów swych nie zaprzysiągł,</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:428">Że za żonę Herakles owę sobie bierze?</l>
           </lg>
         </sp>
-        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:393-435">
-          <speaker>LICHAS</speaker>
+        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:429-430">
+          <speaker>Lichas</speaker>
           <lg>
-            <l>Co? żoną? ja mówiłem? Na bogów, powiedz-że,</l>
-            <l>Laskawa pani moja, kto ten obcy człowiek?</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:429">Co? żoną? ja mówiłem? Na bogów, powiedz-że,</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:430">Laskawa pani moja, kto ten obcy człowiek?</l>
           </lg>
         </sp>
-        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:393-435">
+        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:431-433">
           <speaker>Goniec</speaker>
           <lg>
-            <l>Ten co z ust twoich słyszał, że zburzył gród cały</l>
-            <l>Z miłości do téj, że to nie dzieło Lidyanki,</l>
-            <l>Lecz że namiętna miłość do tej winna temu.</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:431">Ten co z ust twoich słyszał, że zburzył gród cały</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:432">Z miłości do téj, że to nie dzieło Lidyanki,</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:433">Lecz że namiętna miłość do tej winna temu.</l>
           </lg>
         </sp>
-        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:393-435">
-          <speaker>LICHAS</speaker>
+        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:434-435">
+          <speaker>Lichas</speaker>
           <lg>
-            <l>Królowo! niechaj-że się ten człowiek oddali!</l>
-            <l>Przecz zdrów ma gadać z tym, co na umyśle chory!</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:434">Królowo! niechaj-że się ten człowiek oddali!</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:435">Przecz zdrów ma gadać z tym, co na umyśle chory!</l>
           </lg>
         </sp>
-        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:393-469">
+        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:436-469">
           <speaker>Deianejra</speaker>
+          <milestone unit="card" n="436" corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:436-469"/>
           <lg>
-            <milestone unit="card" n="436" corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:436-469"/>
-            <l>Zaklinam cię na Zeusa, co przez Ojty knieje</l>
-            <l>Wyniosłe miece gromy, nie zataj mi prawdy!</l>
-            <l>Bo najpierw nie powierzysz słowa złéj kobiecie,</l>
-            <l>Ni takiéj, która nie wie, że radości ciągle</l>
-            <l>Nie jedni i ci sami ludzie doznawają.</l>
-            <l>Kto zatém Erosowi odpór dać się sili</l>
-            <l>Pięścią, niby zapaśnik, ten nie jest roztropny.</l>
-            <l>Toć i bogami włada on, jak chce, i nie mniėj</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:436">Zaklinam cię na Zeusa, co przez Ojty knieje</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:437">Wyniosłe miece gromy, nie zataj mi prawdy!</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:438">Bo najpierw nie powierzysz słowa złéj kobiecie,</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:439">Ni takiéj, która nie wie, że radości ciągle</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:440">Nie jedni i ci sami ludzie doznawają.</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:441">Kto zatém Erosowi odpór dać się sili</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:442">Pięścią, niby zapaśnik, ten nie jest roztropny.</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:443">Toć i bogami włada on, jak chce, i nie mniėj</l>
             <pb n="108" facs="https://hdl.handle.net/2027/hvd.hn2wbv?urlappend=%3Bseq=144"/>
-            <l>Mną także; przecz podobnie jak mną, też nie inną?</l>
-            <l>Zaczém, że ta choroba przypadła na męża</l>
-            <l>Mojego, gniew mogłabym chyba powziąć w szale,</l>
-            <l>Jako też do niewiasty téj, co uczestniczy</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:444">Mną także; przecz podobnie jak mną, też nie inną?</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:445">Zaczém, że ta choroba przypadła na męża</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:446">Mojego, gniew mogłabym chyba powziąć w szale,</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:447">Jako też do niewiasty téj, co uczestniczy</l>
           </lg>
           <lg>
-            <l>W winie, która nie hańbi jéj a mnie nie krzywdzi.</l>
-            <l>Nie tak jest. Ty zaś jeźli kłamiesz nauczony</l>
-            <l>Przez owego, wiedz, pięknéj nie posiadłeś sztuki;</l>
-            <l>Jeźli sam się tak kształcisz, doczekasz się tego,</l>
-            <l>Że, gdzie zacnym być zechcesz, niecnym cię obniosą.</l>
-            <l>Więc powiedz szczerą prawdę; bo haniebną plamą</l>
-            <l>Na wolno urodzonym jest zakała kłamstwa.</l>
-            <l>Zataić to przedemną, i to nieuchodzi;</l>
-            <l>Z tych, którym ogłaszałeś, doniesie mi wielu.</l>
-            <l>Jeżeli się zaś boisz, niesłuszna twa trwoga;</l>
-            <l>Nie dowiedzieć się o tém, właśnie boleść sprawia,</l>
-            <l>A wiedzieć, cóż w tém złego? Ażaliż bez liku</l>
-            <l>Kochanic nie posiadał Herakles, mąż jeden?</l>
-            <l>A żadna z onych złego nie słyszała słowa</l>
-            <l>Odemnie, ni zarzutu; ani ta též teraz</l>
-            <l>Nie usłyszy, chociażby mąż topniał z miłości.</l>
-            <l>Na pierwszy widok onéj już litość mię zdjęła</l>
-            <l>Nad nią, że jéj urodę zniszczyła niedola</l>
-            <l>I że kraj swój wydała biedna mimo woli</l>
-            <l>450 Na zagładę i braństwo. Lecz ta sprawa trybem</l>
-            <l>Niech idzie swoim! Ty więc, radzę-ć, mydło w oczy.</l>
-            <l>Puszczaj innym, mnie prawdę zaś zawsze mów szczerą.</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:448">W winie, która nie hańbi jéj a mnie nie krzywdzi.</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:449">Nie tak jest. Ty zaś jeźli kłamiesz nauczony</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:450">Przez owego, wiedz, pięknéj nie posiadłeś sztuki;</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:451">Jeźli sam się tak kształcisz, doczekasz się tego,</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:452">Że, gdzie zacnym być zechcesz, niecnym cię obniosą.</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:453">Więc powiedz szczerą prawdę; bo haniebną plamą</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:454">Na wolno urodzonym jest zakała kłamstwa.</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:455">Zataić to przedemną, i to nieuchodzi;</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:456">Z tych, którym ogłaszałeś, doniesie mi wielu.</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:457">Jeżeli się zaś boisz, niesłuszna twa trwoga;</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:458">Nie dowiedzieć się o tém, właśnie boleść sprawia,</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:459">A wiedzieć, cóż w tém złego? Ażaliż bez liku</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:460">Kochanic nie posiadał Herakles, mąż jeden?</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:461">A żadna z onych złego nie słyszała słowa</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:462">Odemnie, ni zarzutu; ani ta též teraz</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:463">Nie usłyszy, chociażby mąż topniał z miłości.</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:464">Na pierwszy widok onéj już litość mię zdjęła</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:465">Nad nią, że jéj urodę zniszczyła niedola</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:466">I że kraj swój wydała biedna mimo woli</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:467">450 Na zagładę i braństwo. Lecz ta sprawa trybem</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:468">Niech idzie swoim! Ty więc, radzę-ć, mydło w oczy.</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:469">Puszczaj innym, mnie prawdę zaś zawsze mów szczerą.</l>
           </lg>
         </sp>
-        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:436-496">
+        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:470-471">
           <speaker>Przodownica chóru</speaker>
+          <milestone unit="card" n="470" corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:470-496"/>
           <lg>
-            <milestone unit="card" n="470" corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:470-496"/>
-            <l>Usłuchaj dobréj rady, a nie zgani ciebie</l>
-            <l>Nigdy pani i moję posiędziesz życzliwość.</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:470">Usłuchaj dobréj rady, a nie zgani ciebie</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:471">Nigdy pani i moję posiędziesz życzliwość.</l>
           </lg>
         </sp>
-        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:470-496">
-          <speaker>LICHAS</speaker>
+        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:472-489">
+          <speaker>Lichas</speaker>
           <lg>
             <l>Widząc, władczyni droga, że o ułomności</l>
             <l>Ludzkiéj po ludzku sądzisz i wyrozumiale,</l>
@@ -1158,27 +1133,27 @@
             <l>Z miłości ku téj całkiem teraz pokonany. *</l>
           </lg>
         </sp>
-        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:470-496">
+        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:490-496">
           <speaker>Deianejra</speaker>
           <lg>
-            <l>Sama tyle rozsądku mam, że to uczynię.</l>
-            <l>Nie zwiększę wprowadzonéj do domu niedoli,</l>
-            <l>Wszczynając walkę z bóstwem. Lecz teraz do domu</l>
-            <l>Pospieszmy, abyś zabrał z sobą pozdrowienie</l>
-            <l>I dary, które dodać należy za dary. *</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:490">Sama tyle rozsądku mam, że to uczynię.</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:491">Nie zwiększę wprowadzonéj do domu niedoli,</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:492">Wszczynając walkę z bóstwem. Lecz teraz do domu</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:493">Pospieszmy, abyś zabrał z sobą pozdrowienie</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:494">I dary, które dodać należy za dary. *</l>
           </lg>
           <stage>(Strofa.)</stage>
           <lg>
-            <l>Bo nie godzi się tobie wrócić z próżną ręką,</l>
-            <l>Przysłanemu do domu z tak wielkim dostatkiem!</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:495">Bo nie godzi się tobie wrócić z próżną ręką,</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:496">Przysłanemu do domu z tak wielkim dostatkiem!</l>
           </lg>
           <stage>(Oddalają się Deianejra, Lichas i goniec)</stage>
           <stage>(Stasimon drugie (l. pierwsze] od w. 480-523.)</stage>
         </sp>
-        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:470-530">
+        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:497-530">
           <speaker>Chór</speaker>
+          <milestone unit="card" n="497" corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:497-505"/>
           <lg>
-            <milestone unit="card" n="497" corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:497-505"/>
             <l>Świetne przemożna Cypryda</l>
             <l>Zwycięstwo zawsze odnosi.</l>
             <l>Wżdy bogów dziejów nie głosi</l>
@@ -1200,9 +1175,9 @@
             <l>Kułakowym otoczeni</l>
           </lg>
           <lg>
+            <milestone unit="card" n="507" corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:507-515"/>
             <l>Pyłu chmurą, pełni znoju</l>
             <l>Starli się, włożę do pieni.</l>
-            <milestone unit="card" n="507" corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:507-515"/>
             <l>Potok gwałtowny, kształt byka</l>
             <l>Wziąwszy o wyniosłych rogach,</l>
             <l>Acheloj z Ojniad, na nogach</l>
@@ -1213,11 +1188,11 @@
             <l>A sam potrząsa maczugi</l>
             <l>I włóczni drzewcem. * Na środku</l>
             <l>Zwarli się tedy, by przodku</l>
+            <milestone unit="card" n="517" corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:517-530"/>
             <l>Nie dać drugiemu, gdyż ręki</l>
             <l>Księżny ich podżega żądza;</l>
             <l>A Cyprys darząca wdzięki</l>
             <l>Małżeństwu, sama rozsądza. *</l>
-            <milestone unit="card" n="517" corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:517-530"/>
             <l>Tam grzmoci pięść, tam warczy łuk</l>
             <l>I zręczny splot obala nóg;</l>
             <l>Tu bodzie byk swych rogów kłem</l>
@@ -1239,10 +1214,10 @@
           <pb n="111" facs="https://hdl.handle.net/2027/hvd.hn2wbv?urlappend=%3Bseq=147"/>
           <stage>(Trzecie Epejsodion, od w. 524-622)</stage>
         </sp>
-        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:517-587">
+        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:531-587">
           <speaker>Deianejra</speaker>
+          <milestone unit="card" n="531" corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:531-587"/>
           <lg>
-            <milestone unit="card" n="531" corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:531-587"/>
             <l>Kiedy obcy na samém wyjściu jeszcze w domu</l>
             <l>Z brankami dziewiczemi rozmawia, ja skrycie,</l>
             <l>Przyjaciółki, wybieglam tu do was z komnaty,</l>
@@ -1303,50 +1278,50 @@
             <l>Być płochym, bo w tym razie zaniecham go z chęcią.</l>
           </lg>
         </sp>
-        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:531-599">
+        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:588-589">
           <speaker>Przodownica chóru</speaker>
+          <milestone unit="card" n="588" corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:588-599"/>
           <lg>
-            <milestone unit="card" n="588" corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:588-599"/>
-            <l>Bylebyś zaufanie miała w skutku czynu,</l>
-            <l>Wcale nie złe mém zdaniem przedsięwzięcie twoje.</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:588">Bylebyś zaufanie miała w skutku czynu,</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:589">Wcale nie złe mém zdaniem przedsięwzięcie twoje.</l>
           </lg>
         </sp>
-        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:588-599">
+        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:590-591">
           <speaker>Deianejra</speaker>
           <lg>
-            <l>Tyle ufam, że wiarę daję skuteczności,</l>
-            <l>Lecz doświadczenia nie mam dotychczas w tej mierze.</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:590">Tyle ufam, że wiarę daję skuteczności,</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:591">Lecz doświadczenia nie mam dotychczas w tej mierze.</l>
           </lg>
         </sp>
-        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:588-599">
+        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:592-593">
           <speaker>Przodownica chóru</speaker>
           <lg>
-            <l>Kto działa, winien wiedzieć; nieuzasadnione</l>
-            <l>Mniemanie bowiem żadnéj nie daje pewności.</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:592">Kto działa, winien wiedzieć; nieuzasadnione</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:593">Mniemanie bowiem żadnéj nie daje pewności.</l>
           </lg>
         </sp>
-        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:588-599">
+        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:594-597">
           <speaker>Deianejra</speaker>
           <lg>
-            <l>Natychmiast się dowiemy. Bo oto już Lichas</l>
-            <l>Wyszedł z domu i przyjdzie tu do nas niebawem.</l>
-            <l>Ty tylko mnie nie zdradzaj; bo gdy spełnisz skrycie</l>
-            <l>Czyn haniebny, nie ściągniesz hańby tém na siebie. *</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:594">Natychmiast się dowiemy. Bo oto już Lichas</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:595">Wyszedł z domu i przyjdzie tu do nas niebawem.</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:596">Ty tylko mnie nie zdradzaj; bo gdy spełnisz skrycie</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:597">Czyn haniebny, nie ściągniesz hańby tém na siebie. *</l>
           </lg>
           <stage>(Lichas przybywa)</stage>
           <pb n="113" facs="https://hdl.handle.net/2027/hvd.hn2wbv?urlappend=%3Bseq=149"/>
         </sp>
-        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:588-599">
-          <speaker>LICHAS</speaker>
+        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:598-599">
+          <speaker>Lichas</speaker>
           <lg>
-            <l>Cóż czynić mam? wskaż, pani, córo Ojnejowa!</l>
-            <l>Już i tak bawiąc długo zbyt jestem powolny.</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:598">Cóż czynić mam? wskaż, pani, córo Ojnejowa!</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:599">Już i tak bawiąc długo zbyt jestem powolny.</l>
           </lg>
         </sp>
-        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:588-619">
+        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:600-619">
           <speaker>Deianejra</speaker>
+          <milestone unit="card" n="600" corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:600-619"/>
           <lg>
-            <milestone unit="card" n="600" corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:600-619"/>
             <l>Myślałam o tém samém właśnie też, Lichasie,</l>
             <l>Kiedy ty rozmawiałeś z brankami tam w grodzie.</l>
             <l>Zaniesiesz w darze tkankę delikatną płaszcza</l>
@@ -1373,59 +1348,59 @@
             <l>Wraz z moją tobie zysk twój niechybnie podwoi.</l>
           </lg>
         </sp>
-        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:600-632">
-          <speaker>LICHAS</speaker>
+        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:620-623">
+          <speaker>Lichas</speaker>
+          <milestone unit="card" n="620" corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:620-632"/>
           <lg>
-            <milestone unit="card" n="620" corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:620-632"/>
-            <l>Jeśli w ogóle zręcznie Hermesa urzędu *</l>
-            <l>Dopełniam, w niczém tobie pewnie nie uchybię.</l>
-            <l>Szkatułę, jaką teraz jest, taką odbierze</l>
-            <l>I słowa twe powtórzę, pani, jak chcesz, wiernie.</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:620">Jeśli w ogóle zręcznie Hermesa urzędu *</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:621">Dopełniam, w niczém tobie pewnie nie uchybię.</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:622">Szkatułę, jaką teraz jest, taką odbierze</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:623">I słowa twe powtórzę, pani, jak chcesz, wiernie.</l>
           </lg>
         </sp>
-        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:620-632">
+        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:624-625">
           <speaker>Deianejra</speaker>
           <lg>
             <l>615, Już idź! Wiadomo ci też, jaki ład jest w domu.</l>
           </lg>
         </sp>
-        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:620-632">
-          <speaker>LICHAS</speaker>
+        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:626">
+          <speaker>Lichas</speaker>
           <lg>
-            <l>Wiem i powiem, że wszystko w najlepszym jest ładzie.</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:626">Wiem i powiem, że wszystko w najlepszym jest ładzie.</l>
             <pb n="114" facs="https://hdl.handle.net/2027/hvd.hn2wbv?urlappend=%3Bseq=150"/>
           </lg>
         </sp>
-        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:620-632">
+        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:627-628">
           <speaker>Deianejra</speaker>
           <lg>
-            <l>Wiesz nadto, boś sam widział, co się tyczy branki,</l>
-            <l>Jak jéj życzliwą jestem, po dobrém przyjęciu. *</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:627">Wiesz nadto, boś sam widział, co się tyczy branki,</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:628">Jak jéj życzliwą jestem, po dobrém przyjęciu. *</l>
           </lg>
         </sp>
-        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:620-632">
-          <speaker>LICHAS</speaker>
+        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:629">
+          <speaker>Lichas</speaker>
           <lg>
-            <l>Że aż z radości nad tém serce mi zadrzało.</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:629">Że aż z radości nad tém serce mi zadrzało.</l>
           </lg>
         </sp>
-        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:620-632">
+        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:630-632">
           <speaker>Deianejra</speaker>
           <lg>
-            <l>Cóżbyś mógł donieść nad to? Ach! bo się obawiam.</l>
-            <l>Abyś się nie wygadał wpierw, jak tęsknię, zanim</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:630">Cóżbyś mógł donieść nad to? Ach! bo się obawiam.</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:631">Abyś się nie wygadał wpierw, jak tęsknię, zanim</l>
           </lg>
           <lg>
-            <l>Dowiem się, czym też jego tęsknoty przedmiotem !</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:632">Dowiem się, czym też jego tęsknoty przedmiotem !</l>
           </lg>
           <stage>(Deianejra i Lichas odchodzą.)</stage>
           <stage>(Strofa 1.)</stage>
           <stage>(Stasimon trzecie 1. drugie, od w. 623-646)</stage>
         </sp>
-        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:620-662">
+        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:633-662">
           <speaker>Chór</speaker>
+          <milestone unit="card" n="633" corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:633-638"/>
           <lg>
-            <milestone unit="card" n="633" corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:633-638"/>
             <l>Wy, co śród cieplic skalistych przy morzu</l>
             <l>Albo na Ojty osiedliście wzgórzu,</l>
             <l>Lub ląd w około jeziora Melidy</l>
@@ -1433,20 +1408,20 @@
           </lg>
           <lg>
             <l>Brzegi dzierżycie, kędy sejmy w Pyle</l>
+            <milestone unit="card" n="640" corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:640-646"/>
             <l>Helenów sławy pozyskały tyle, *</l>
           </lg>
           <stage>(Antistrofa I.)</stage>
           <lg>
-            <milestone unit="card" n="640" corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:640-646"/>
             <l>Wnet wdzięcznogłosa fletnia do was wróci,</l>
             <l>Nie skarg niestrojnym tonem was zasmuci,</l>
             <l>Lecz niby lira zabrzmi boskie pienie.</l>
             <l>Bo syn Alkmeny, Zeusowe nasienie,</l>
+            <milestone unit="card" n="647" corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:647-654"/>
             <l>Niosąc łup, cnoty wszelakiéj dowody,</l>
             <l>Do swéj ojczystej powraca zagrody.</l>
           </lg>
           <lg>
-            <milestone unit="card" n="647" corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:647-654"/>
             <l>*</l>
           </lg>
           <stage>(Strofa 2.)</stage>
@@ -1457,8 +1432,8 @@
             <l>W gorących łez tonąc powodzi, stęskniona</l>
           </lg>
           <lg>
-            <l>Schnie biedna! Wżdy Ares zaniechał już srogiéj</l>
             <milestone unit="card" n="655" corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:655-662"/>
+            <l>Schnie biedna! Wżdy Ares zaniechał już srogiéj</l>
             <l>Wściekłości i zsyła bez troski dzień błogi.*</l>
             <pb n="115" facs="https://hdl.handle.net/2027/hvd.hn2wbv?urlappend=%3Bseq=151"/>
           </lg>
@@ -1474,52 +1449,52 @@
           <stage>(Dianejra wraca.)</stage>
           <stage>(Czwarte Epejsodion od w. 647-802)</stage>
         </sp>
-        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:655-671">
+        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:663-664">
           <speaker>Deianejra</speaker>
+          <milestone unit="card" n="663" corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:663-671"/>
           <lg>
-            <milestone unit="card" n="663" corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:663-671"/>
-            <l>Lękam się, czy zbyt śmiałą, niewiasty, nie bylam</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:663">Lękam się, czy zbyt śmiałą, niewiasty, nie bylam</l>
           </lg>
           <lg>
-            <l>W tém wszystkiém, co niedawno teraz wykonałam.</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:664">W tém wszystkiém, co niedawno teraz wykonałam.</l>
           </lg>
         </sp>
-        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:663-671">
+        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:665">
           <speaker>Przodownica chóru</speaker>
           <lg>
-            <l>Co tobie, Dejanejro, córko Ojnejowa?</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:665">Co tobie, Dejanejro, córko Ojnejowa?</l>
           </lg>
         </sp>
-        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:663-671">
+        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:666-667">
           <speaker>Deianejra</speaker>
           <lg>
-            <l>Nie wiem; lecz drżę, że mogę zdawać się zbrodniarką,</l>
-            <l>Kiedym się spodziewała zrobić co dobrego.</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:666">Nie wiem; lecz drżę, że mogę zdawać się zbrodniarką,</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:667">Kiedym się spodziewała zrobić co dobrego.</l>
           </lg>
         </sp>
-        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:663-671">
+        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:668">
           <speaker>Przodownica chóru</speaker>
           <lg>
-            <l>Ażali w skutek daru danego mężowi?</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:668">Ażali w skutek daru danego mężowi?</l>
           </lg>
         </sp>
-        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:663-671">
+        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:669-670">
           <speaker>Deianejra</speaker>
           <lg>
-            <l>Niestety! Och! nie dobrze nigdy, gdy ktoś nazbyt</l>
-            <l>Porywczo się do czynu bierze niejasnego.</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:669">Niestety! Och! nie dobrze nigdy, gdy ktoś nazbyt</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:670">Porywczo się do czynu bierze niejasnego.</l>
           </lg>
         </sp>
-        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:663-671">
+        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:671">
           <speaker>Przodownica chóru</speaker>
           <lg>
-            <l>Poucz, jeżeli wolno, skąd twoja obawa?</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:671">Poucz, jeżeli wolno, skąd twoja obawa?</l>
           </lg>
         </sp>
-        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:663-722">
+        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:672-722">
           <speaker>Deianejra</speaker>
+          <milestone unit="card" n="672" corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:672-704"/>
           <lg>
-            <milestone unit="card" n="672" corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:672-704"/>
             <l>Zaszło tu coś takiego, że, gdy wam, niewiasty,</l>
             <l>Opowiem, usłyszycie dziw niespodziewany.</l>
             <l>Bieluchny bowiem kosmyk przedniej owczéj wełny,</l>
@@ -1556,8 +1531,8 @@
             <l>Tak więc na ziemi śnieżna wełna się rozpadła,</l>
             <l>A z ziemi gruzłowata w górę pryska piana</l>
             <l>Sina, jak tłusty napój, co z jagód w jesieni</l>
-            <l>Bakchowej winorośli na ziemię się leje.</l>
             <milestone unit="card" n="705" corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:705-722"/>
+            <l>Bakchowej winorośli na ziemię się leje.</l>
             <l>Dla tego to nieboga nie wiem, co tu począć,</l>
             <l>A wżdy strasznego czynu, widzę, dokonałam.</l>
             <l>Skąd bo też albo za co w przedśmiertnéj godzinie</l>
@@ -1581,107 +1556,107 @@
             <l>Która pokazać woli, że zacnéj jest duszy.</l>
           </lg>
         </sp>
-        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:705-748">
+        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:723-724">
           <speaker>Przodownica chóru</speaker>
+          <milestone unit="card" n="723" corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:723-748"/>
           <lg>
-            <milestone unit="card" n="723" corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:723-748"/>
-            <l>Powinny wzniecać trwogę w sercu groźne czyny;</l>
-            <l>Wżdy przed końcem nadziei nie trać bez potrzeby. *</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:723">Powinny wzniecać trwogę w sercu groźne czyny;</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:724">Wżdy przed końcem nadziei nie trać bez potrzeby. *</l>
           </lg>
         </sp>
-        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:723-748">
+        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:725-726">
           <speaker>Deianejra</speaker>
           <lg>
-            <l>Kto niecne przedsiębierze dzieła, temu ducha</l>
-            <l>Nie pokrzepi darząca ufnością nadzieja!</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:725">Kto niecne przedsiębierze dzieła, temu ducha</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:726">Nie pokrzepi darząca ufnością nadzieja!</l>
           </lg>
         </sp>
-        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:723-748">
+        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:727-728">
           <speaker>Przodownica chóru</speaker>
           <lg>
-            <l>Przygana lekka czeka tych, co nierozmyślnie</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:727">Przygana lekka czeka tych, co nierozmyślnie</l>
           </lg>
           <lg>
-            <l>Zgrzeszą; taka też ciebie chyba winna spotkać. *</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:728">Zgrzeszą; taka też ciebie chyba winna spotkać. *</l>
           </lg>
         </sp>
-        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:723-748">
+        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:729-730">
           <speaker>Deianejra</speaker>
           <lg>
-            <l>Nie ten, co wzrósł w nieszczęściu, lecz ten, co nie doznał</l>
-            <l>Klęsk osobiście, z takiém odezwie się słowem.</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:729">Nie ten, co wzrósł w nieszczęściu, lecz ten, co nie doznał</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:730">Klęsk osobiście, z takiém odezwie się słowem.</l>
           </lg>
         </sp>
-        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:723-748">
+        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:731-733">
           <speaker>Przodownica chóru</speaker>
           <lg>
-            <l>Z pożytkiem będzie tobie, nie mówić już o tém,</l>
-            <l>Chyba że chcesz z obawy zwierzyć się synowi, *</l>
-            <l>Co wybiegł śledzić ojca i oto powraca *.</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:731">Z pożytkiem będzie tobie, nie mówić już o tém,</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:732">Chyba że chcesz z obawy zwierzyć się synowi, *</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:733">Co wybiegł śledzić ojca i oto powraca *.</l>
           </lg>
         </sp>
-        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:723-748">
+        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:734-737">
           <speaker>Hylos</speaker>
           <stage>(Hylos nadchodzi)</stage>
           <lg>
-            <l>Matko! jednego z trojga, wiedz, życzyłbym sobie,</l>
-            <l>Abyś albo nie żyła już wcale, lub żyjąc</l>
-            <l>Nazywała się matką innego, lub żebyś</l>
-            <l>Rozumu skąd nabrała więcej niż dotychczas.</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:734">Matko! jednego z trojga, wiedz, życzyłbym sobie,</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:735">Abyś albo nie żyła już wcale, lub żyjąc</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:736">Nazywała się matką innego, lub żebyś</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:737">Rozumu skąd nabrała więcej niż dotychczas.</l>
           </lg>
         </sp>
-        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:723-748">
+        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:738">
           <speaker>Deianejra</speaker>
           <lg>
-            <l>Skąd taką ku mnie, synu, powziąłeś nienawiść?</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:738">Skąd taką ku mnie, synu, powziąłeś nienawiść?</l>
             <pb n="118" facs="https://hdl.handle.net/2027/hvd.hn2wbv?urlappend=%3Bseq=154"/>
           </lg>
         </sp>
-        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:723-748">
+        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:739-740">
           <speaker>Hylos</speaker>
           <lg>
-            <l>Wiédz więc, mąż twój, a mówię o moim rodzicu,</l>
-            <l>Zabity dziś przez ciebie.</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:739">Wiédz więc, mąż twój, a mówię o moim rodzicu,</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:740">Zabity dziś przez ciebie.</l>
           </lg>
         </sp>
-        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:723-748">
+        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:741">
           <speaker>Deianejra</speaker>
           <lg>
             <l>Biada mi niebogiéj!</l>
             <l>Jakież słowo z ust swoich, synu, wypuściłeś?</l>
           </lg>
         </sp>
-        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:723-748">
+        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:742-743">
           <speaker>Hylos</speaker>
           <lg>
-            <l>Odwołać go nie można. Któż tego dokaże,</l>
-            <l>By to, co na jaw wyszło w czynie, się odstało?</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:742">Odwołać go nie można. Któż tego dokaże,</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:743">By to, co na jaw wyszło w czynie, się odstało?</l>
           </lg>
         </sp>
-        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:723-748">
+        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:744-745">
           <speaker>Deianejra</speaker>
           <lg>
-            <l>Jak mówisz? co? od kogo usłyszałeś, synu,</l>
-            <l>Że występku takiego dopuścić się miałam?</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:744">Jak mówisz? co? od kogo usłyszałeś, synu,</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:745">Że występku takiego dopuścić się miałam?</l>
           </lg>
         </sp>
-        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:723-748">
+        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:746-747">
           <speaker>Hylos</speaker>
           <lg>
-            <l>Nie z posłuchu wiadomość tę mam, bo na własne</l>
-            <l>Oczy rodzica straszne męki oglądałem.</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:746">Nie z posłuchu wiadomość tę mam, bo na własne</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:747">Oczy rodzica straszne męki oglądałem.</l>
           </lg>
         </sp>
-        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:723-748">
+        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:748">
           <speaker>Deianejra</speaker>
           <lg>
-            <l>Gdzie spotkałeś się i gdzież zszedłeś się z rodzicem?</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:748">Gdzie spotkałeś się i gdzież zszedłeś się z rodzicem?</l>
           </lg>
         </sp>
-        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:723-812">
+        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:749-812">
           <speaker>Hylos</speaker>
+          <milestone unit="card" n="749" corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:749-782"/>
           <lg>
-            <milestone unit="card" n="749" corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:749-782"/>
             <l>Jeźli słusza, o wszystkiém ciebie zawiadomię.</l>
             <l>Gdy slawne Eurytosa rozburzywszy miasto</l>
             <l>Plon i pierwiastki łupu wiedzie z sobą daléj,</l>
@@ -1716,8 +1691,8 @@
             <l>Gdzie rzemyk ściska goleń, za nogę go chwyta</l>
             <l>I na skałę oblaną w koło morzem ciska,</l>
             <l>Że przez włosy na głowie biały mózg wybryzga</l>
-            <l>I z czaszki, co na poły pękła, krew buchnęła *.</l>
             <milestone unit="card" n="783" corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:783-812"/>
+            <l>I z czaszki, co na poły pękła, krew buchnęła *.</l>
             <l>Tedy w rozgłośny lament uderzył lud wszystek *,</l>
             <l>Widząc, jak ten szaleje a ów leży trupem,</l>
             <l>I nikt odwagi nie miał, stanąć blisko przy nim;</l>
@@ -1755,34 +1730,34 @@
           </lg>
           <stage>(Deianejra oddala się)</stage>
         </sp>
-        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:783-820">
+        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:813-814">
           <speaker>Przodownica chóru</speaker>
+          <milestone unit="card" n="813" corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:813-820"/>
           <lg>
-            <milestone unit="card" n="813" corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:813-820"/>
-            <l>Milczkiem odchodzisz? Żali nie wiesz, że do winy</l>
-            <l>Powodowi przyznajesz się w skutek milczenia?</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:813">Milczkiem odchodzisz? Żali nie wiesz, że do winy</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:814">Powodowi przyznajesz się w skutek milczenia?</l>
           </lg>
         </sp>
-        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:813-820">
+        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:815-820">
           <speaker>Hylos</speaker>
           <lg>
-            <l>Pozwólcie, niechaj idzie! niech silnym podmuchem</l>
-            <l>Uniesiona uchodzi daleko z mych oczu!</l>
-            <l>Bo przeczby imię matki miało dłużéj zdobić</l>
-            <l>Tę, która nic godnego rodzicy nie czyni *?</l>
-            <l>Won! Szczęść boże! Radością, którą ojcu memu</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:815">Pozwólcie, niechaj idzie! niech silnym podmuchem</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:816">Uniesiona uchodzi daleko z mych oczu!</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:817">Bo przeczby imię matki miało dłużéj zdobić</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:818">Tę, która nic godnego rodzicy nie czyni *?</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:819">Won! Szczęść boże! Radością, którą ojcu memu</l>
           </lg>
           <lg>
-            <l>Sprawiła, niechaj sama także się obłowi!</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:820">Sprawiła, niechaj sama także się obłowi!</l>
           </lg>
           <stage>(Odchodzi)</stage>
           <stage>(Strofa 1.)</stage>
           <stage>(Stasimon czwarte lub trzecie, od w. 803 838)</stage>
         </sp>
-        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:813-895">
+        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:821-830">
           <speaker>Chór</speaker>
+          <milestone unit="card" n="821" corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:821-830"/>
           <lg>
-            <milestone unit="card" n="821" corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:821-830"/>
             <l>Oto, dziewice, oto bez zwłoki</l>
             <l>Nam się sprawdziły boskie wyroki.</l>
             <l>Iści się dawne proroctwo ninie,</l>
@@ -1799,7 +1774,6 @@
           <stage>(Strofa 2.)</stage>
           <stage>(Antistrofa 2.)</stage>
           <lg>
-            <milestone unit="card" n="831" corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:831-840"/>
             <l>Ach! jeźli podstęp niedocieczony</l>
           </lg>
           <lg>
@@ -1813,7 +1787,6 @@
             <l>W upioru-hydry schwytany sidła? *</l>
             <l>A wraz, zażywszy zdradnie mamidła,</l>
             <l>Palącém żądłem go czarnosierci</l>
-            <milestone unit="card" n="841" corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:841-851"/>
             <l>Katuje Nesos, mszcząc swojej śmierci!</l>
             <l>Podstępu biedna, bacząc na strapienie,</l>
             <l>Które ślub nowy niewściężnie w gród żenie,</l>
@@ -1825,22 +1798,21 @@
             <l>Wilżą twarz łzawéj rosy dżdże rzęsiste;</l>
             <l>A że kres nadszedł boskiego wyroku,</l>
             <l>Ate zdradliwa staje na widoku!</l>
-            <milestone unit="card" n="852" corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:852-861"/>
             <l>*</l>
             <l>W łez zdroju nasze téż pływają oczy.</l>
             <l>Przebóg! złe takie Heraklesa toczy,</l>
             <l>Że opłakańszéj on doli w udziele</l>
             <l>Nie miał, choć truli ją nieprzyjaciele!</l>
             <l>Och! zgubny grocie bojogromnéj dzidy,</l>
-            <milestone unit="card" n="863" corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:863-895"/>
             <l>Jak rączo z wzniosłéj Echalii zdobytą</l>
             <l>Oblubienicę przywiódłeś! Snać skrytą</l>
             <l>Sprawą usłużnéj stało się Cyprydy! *</l>
           </lg>
           <stage>(Piate Epejsodion z komosem, od w. 839--916)</stage>
         </sp>
-        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:863-895">
+        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:831-840">
           <speaker>I. Dział chóru</speaker>
+          <milestone unit="card" n="831" corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:831-840"/>
           <lg>
             <l>Czy zmysłów to złudzenie, czy też słyszę dobrze?</l>
             <l>Z grodu by rzewne szlochy doszły mnie w tej chwili,</l>
@@ -1852,84 +1824,92 @@
           </lg>
           <stage>(Deianejry mamka wychodzi z grodu)</stage>
         </sp>
-        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:863-895">
+        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:841-870">
           <speaker>I. Dział chóru</speaker>
+          <milestone unit="card" n="841" corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:841-851"/>
+          <lg>
+            <l type="editorial-gap">
+              <gap reason="omitted"/>
+            </l>
+          </lg>
+          <milestone unit="card" n="852" corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:852-861"/>
           <lg>
             <l>Patrz, mamka jak niezwykłéj, posępnéj żałości</l>
+            <milestone unit="card" n="863" corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:863-895"/>
             <l>Oddana spieszy do nas z jakąś wiadomością *.</l>
           </lg>
         </sp>
-        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:863-895">
+        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:871-872">
           <speaker>Mamka</speaker>
           <lg>
-            <l>Dziewice! och! jak wielkie ściągnęła nieszczęście</l>
-            <l>Na nas posłana w darze Heraklowi szata!</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:871">Dziewice! och! jak wielkie ściągnęła nieszczęście</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:872">Na nas posłana w darze Heraklowi szata!</l>
           </lg>
         </sp>
-        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:863-895">
+        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:873">
           <speaker>Przodownica chóru</speaker>
           <lg>
-            <l>Cóż nowego się stało? cóż powiesz, staruszko?</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:873">Cóż nowego się stało? cóż powiesz, staruszko?</l>
           </lg>
         </sp>
-        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:863-895">
+        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:874-875">
           <speaker>Mamka</speaker>
           <lg>
-            <l>W ostatnią drogę z wszystkich puściła się pani,</l>
-            <l>Chociaż się ani na krok nie ruszyła z domu.</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:874">W ostatnią drogę z wszystkich puściła się pani,</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:875">Chociaż się ani na krok nie ruszyła z domu.</l>
           </lg>
         </sp>
-        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:863-895">
+        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:876">
           <speaker>Przodownica chóru</speaker>
           <lg>
-            <l>Przecież nie w drogę śmierci?</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:876">Przecież nie w drogę śmierci?</l>
           </lg>
         </sp>
-        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:863-895">
+        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:876a">
           <speaker>Mamka</speaker>
           <lg>
-            <l>Zgadłaś doskonale.</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:876a">Zgadłaś doskonale.</l>
           </lg>
         </sp>
-        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:863-895">
+        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:877">
           <speaker>Przodownica chóru</speaker>
           <lg>
-            <l>Więc umarła nieboga?</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:877">Więc umarła nieboga?</l>
           </lg>
         </sp>
-        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:863-895">
+        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:877a">
           <speaker>Mamka</speaker>
           <lg>
-            <l>Powtórnie trafiłaś.</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:877a">Powtórnie trafiłaś.</l>
           </lg>
         </sp>
-        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:863-895">
+        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:878">
           <speaker>Przodownica chóru</speaker>
           <lg>
-            <l>Biedna ofiara! ale powiedz mi, jak zmarła.</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:878">Biedna ofiara! ale powiedz mi, jak zmarła.</l>
           </lg>
         </sp>
-        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:863-895">
+        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:879">
           <speaker>Mamka</speaker>
           <lg>
-            <l>W okropny wcale sposób.</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:879">W okropny wcale sposób.</l>
             <pb n="123" facs="https://hdl.handle.net/2027/hvd.hn2wbv?urlappend=%3Bseq=159"/>
           </lg>
         </sp>
-        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:863-895">
+        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:880-881">
           <speaker>Przodownica chóru</speaker>
           <lg>
-            <l>Śmierć, matko?</l>
-            <l>Mów, jakaż ją zmiotła</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:880">Śmierć, matko?</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:881">Mów, jakaż ją zmiotła</l>
           </lg>
         </sp>
-        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:863-895">
+        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:882">
           <speaker>Mamka</speaker>
           <lg>
-            <l>Sama siebie ze świata zgładziła.</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:882">Sama siebie ze świata zgładziła.</l>
           </lg>
         </sp>
-        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:863-895">
+        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:883-885">
           <speaker>Przodownica chóru</speaker>
           <lg>
             <l>W jakim-ż wściekłości lub szału napadzie</l>
@@ -1938,69 +1918,69 @@
             <l>Poczęła sobie i sama czyn kona?</l>
           </lg>
         </sp>
-        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:863-895">
+        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:886">
           <speaker>Mamka</speaker>
           <lg>
-            <l>Ostrzem żelaza zgubném.</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:886">Ostrzem żelaza zgubném.</l>
           </lg>
         </sp>
-        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:863-895">
+        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:887">
           <speaker>Przodownica chóru</speaker>
           <lg>
             <l>Çzyś, biedna, naocznie</l>
             <l>Widziała, jak zuchwały czyn ten wykonała?</l>
           </lg>
         </sp>
-        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:863-895">
+        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:888">
           <speaker>Mamka</speaker>
           <lg>
-            <l>Tak jest, opodal stałam.</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:888">Tak jest, opodal stałam.</l>
           </lg>
         </sp>
-        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:863-895">
+        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:890">
           <speaker>Przodownica chóru</speaker>
           <lg>
             <l>Więc jak się to stało,</l>
             <l>Jak było, powiedz-że mi!</l>
           </lg>
         </sp>
-        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:863-895">
+        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:891">
           <speaker>Mamka</speaker>
           <lg>
             <l>Cios sobie zadała</l>
             <l>Własną ręką.</l>
           </lg>
         </sp>
-        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:863-895">
+        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:892">
           <speaker>Przodownica chóru</speaker>
           <lg>
-            <l>Jak mówisz?</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:892">Jak mówisz?</l>
           </lg>
         </sp>
-        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:863-895">
+        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:892a">
           <speaker>Mamka</speaker>
           <lg>
-            <l>Jasno, zrozumiale.</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:892a">Jasno, zrozumiale.</l>
           </lg>
         </sp>
-        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:863-895">
+        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:893-895">
           <speaker>Przodownica chóru</speaker>
           <lg>
-            <l>Ach! klątwę straszną wcale</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:893">Ach! klątwę straszną wcale</l>
             <pb n="124" facs="https://hdl.handle.net/2027/hvd.hn2wbv?urlappend=%3Bseq=160"/>
-            <l>Ściąga na dom ten owa</l>
-            <l>Oblubienica nowa</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:894">Ściąga na dom ten owa</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:895">Oblubienica nowa</l>
           </lg>
         </sp>
-        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:863-946">
+        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:896-897">
           <speaker>Mamka</speaker>
+          <milestone unit="card" n="896" corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:896-946"/>
           <lg>
-            <milestone unit="card" n="896" corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:896-946"/>
-            <l>Tak jest; kajałabyś się jednak więcej nad nią,</l>
-            <l>Gdybyś była patrzała z bliska na czyn pani.</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:896">Tak jest; kajałabyś się jednak więcej nad nią,</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:897">Gdybyś była patrzała z bliska na czyn pani.</l>
           </lg>
         </sp>
-        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:896-946">
+        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:898-946">
           <speaker>Przodownica chóru</speaker>
           <lg>
             <l>To uskutecznić śmiała słaba dłoń niewieścia? *</l>
@@ -2062,17 +2042,17 @@
           <stage>(Strofa 1.)</stage>
           <stage>(Czwarte lub piate Stasimon od w. 9.7-938)</stage>
         </sp>
-        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:896-1003">
+        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:947-971">
           <speaker>Chór</speaker>
+          <milestone unit="card" n="947" corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:947-949"/>
           <lg>
-            <milestone unit="card" n="947" corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:947-949"/>
             <l>Czy pierwszy wprzód opłakać cios?</l>
             <l>Lub pani méj nieszczęsny los?</l>
+            <milestone unit="card" n="950" corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:950-952"/>
             <l>Sama nie wiem, co począć, nieboga!</l>
           </lg>
           <stage>(Antistrofa. I.)</stage>
           <lg>
-            <milestone unit="card" n="950" corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:950-952"/>
             <l>To w grodzie złe pod okiem mam;</l>
             <l>O drugie tu w obawie trwam;</l>
             <milestone unit="card" n="953" corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:953-964"/>
@@ -2104,14 +2084,14 @@
             <l>Jakże go niosą! Jakże szelest chodu</l>
             <l>Ciężkiego oni łagodzą z obawy</l>
             <l>O życie drogie i kroczą bez wrzawy!</l>
-            <milestone unit="card" n="972" corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:972-1003"/>
             <l>Ach! ach w grobowém niosą go milczeniu!</l>
             <l>Cóż mniemać? zgasł-li czy leży w uśpieniu ?</l>
           </lg>
           <stage>(Exodos ze śpiewem ἀπὸ σκηνῆς)</stage>
         </sp>
-        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:972-1003">
+        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:972-977">
           <speaker>Hylos</speaker>
+          <milestone unit="card" n="972" corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:972-1003"/>
           <lg>
             <l>Ach biada! rodzicu, ach biada ini z ciebie!</l>
             <l>Cóż pocznę nieszczęsny w tak ciężkiéj potrzebie?</l>
@@ -2122,7 +2102,7 @@
             <l>I w sobie stłum skargi.</l>
           </lg>
         </sp>
-        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:972-1003">
+        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:978-980">
           <speaker>Hylos</speaker>
           <lg>
             <l>Jak mówisz, staruszku, żyje?</l>
@@ -2134,46 +2114,46 @@
             <l>W szał wprawi, rozjątrzysz, me dziecię!</l>
           </lg>
         </sp>
-        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:972-1003">
+        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:981-982">
           <speaker>Hylos</speaker>
           <lg>
-            <l>Wżdy żalu ach! brzemię nieznośne mię gniecie</l>
-            <l>I umysł się wzburza.</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:981">Wżdy żalu ach! brzemię nieznośne mię gniecie</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:982">I umysł się wzburza.</l>
             <pb n="127" facs="https://hdl.handle.net/2027/hvd.hn2wbv?urlappend=%3Bseq=163"/>
           </lg>
         </sp>
-        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:972-1003">
-          <speaker>HERAKLES</speaker>
+        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:983-987">
+          <speaker>Herakles</speaker>
           <stage>(przebudziwszy się)</stage>
           <lg>
-            <l>O Zeusie! na ziemi</l>
-            <l>Jakiéj-że stanąłem? i jakież to plemię,</l>
-            <l>Gdzie leżę dręczony mękami strasznemi</l>
-            <l>Bez końca! Och! ciężkie katuszy mych brzemię!</l>
-            <l>Ha! kąsa znów zjadle ból biada! ach biada!</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:983">O Zeusie! na ziemi</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:984">Jakiéj-że stanąłem? i jakież to plemię,</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:985">Gdzie leżę dręczony mękami strasznemi</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:986">Bez końca! Och! ciężkie katuszy mych brzemię!</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:987">Ha! kąsa znów zjadle ból biada! ach biada!</l>
           </lg>
         </sp>
-        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:972-1003">
+        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:988-990">
           <speaker>Starzec</speaker>
           <lg>
-            <l>Pojmujesz, że zdrowa ina była porada,</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:988">Pojmujesz, że zdrowa ina była porada,</l>
           </lg>
           <lg>
-            <l>Byś stłumił żal milczkiem i z głowy i powiek</l>
-            <l>Nie spędzał snu jemu?</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:989">Byś stłumił żal milczkiem i z głowy i powiek</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:990">Nie spędzał snu jemu?</l>
           </lg>
           <stage>(Strofa 1.)</stage>
           <stage>(Strofa 2.)</stage>
         </sp>
-        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:972-1003">
+        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:991-992">
           <speaker>Hylos</speaker>
           <lg>
-            <l>Z trudnością się człowiek</l>
-            <l>Powstrzyma, gdy męki te ma przed oczyma.</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:991">Z trudnością się człowiek</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:992">Powstrzyma, gdy męki te ma przed oczyma.</l>
           </lg>
         </sp>
-        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:972-1016">
-          <speaker>HERAKLES</speaker>
+        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:993-1016">
+          <speaker>Herakles</speaker>
           <lg>
             <l>Zeusa ołtarze na Keneju szczycie,</l>
             <l>Jakiż dzięk smutny nędznemu czynicie</l>
@@ -2189,8 +2169,8 @@
           </lg>
           <lg>
             <l>Ach! tego nie ujrzę ja cuda!</l>
-            <l>Ach! ach! pozwólcie mi, błagam was,</l>
             <milestone unit="card" n="1004" corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1004-1016"/>
+            <l>Ach! ach! pozwólcie mi, błagam was,</l>
             <l>Spocząć i usnąć ostatni raz!</l>
             <l>Przecz mię urażasz? ach! gdzie mię układasz?</l>
             <l>Ty mię zabijesz śmierci cios zadasz!</l>
@@ -2213,10 +2193,10 @@
             <l>Mesodos.</l>
           </lg>
         </sp>
-        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1004-1022">
+        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1017-1019">
           <speaker>Starzec</speaker>
+          <milestone unit="card" n="1017" corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1017-1022"/>
           <lg>
-            <milestone unit="card" n="1017" corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1017-1022"/>
             <l>Dzielnego Heraklesa synu,</l>
             <l>Dokonać tak ważnego czynu,</l>
             <l>To siły moje przechodzi.</l>
@@ -2225,7 +2205,7 @@
             <l>Téj rodzica wyswobodzi.</l>
           </lg>
         </sp>
-        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1017-1022">
+        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1020-1022">
           <speaker>Hylos</speaker>
           <lg>
             <l>Już trzymam oto rodzica, lecz życie</l>
@@ -2234,10 +2214,10 @@
             <l>Tak bowiem wola Zeusa zrządziła.</l>
           </lg>
         </sp>
-        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1017-1042">
-          <speaker>HERAKLES</speaker>
+        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1024-1042">
+          <speaker>Herakles</speaker>
+          <milestone unit="card" n="1024" corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1024-1042"/>
           <lg>
-            <milestone unit="card" n="1024" corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1024-1042"/>
             <l>.</l>
           </lg>
           <stage>(Strofa 3.)</stage>
@@ -2274,16 +2254,16 @@
             <l>Skon ten żywot bolesny!</l>
           </lg>
         </sp>
-        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1024-1075">
+        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1044-1045">
           <speaker>Przodownica chóru</speaker>
+          <milestone unit="card" n="1044" corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1044-1075"/>
           <lg>
-            <milestone unit="card" n="1044" corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1044-1075"/>
-            <l>Truchleję cała słysząc, jak straszna niedola,</l>
-            <l>Przyjaciółki, udręcza króla tak zacnego.</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1044">Truchleję cała słysząc, jak straszna niedola,</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1045">Przyjaciółki, udręcza króla tak zacnego.</l>
           </lg>
         </sp>
-        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1044-1111">
-          <speaker>HERAKLES</speaker>
+        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1046-1111">
+          <speaker>Herakles</speaker>
           <lg>
             <l>Nieraz złe mi dogrzało, że z opisu gniecie,</l>
             <l>Wżdy ręką je odparłem lub na barkach zniósłem.</l>
@@ -2357,15 +2337,15 @@
             <l>Karałem, gdym był w zdrowiu, i nawet, gdym konał</l>
           </lg>
         </sp>
-        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1076-1142">
+        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1112-1113">
           <speaker>Przodownica chóru</speaker>
+          <milestone unit="card" n="1112" corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1112-1142"/>
           <lg>
-            <milestone unit="card" n="1112" corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1112-1142"/>
-            <l>Przeczuwam, jaki smutek ach! biedna Hellado,</l>
-            <l>Czeka ciebie, jeżeli tego stracisz męża!</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1112">Przeczuwam, jaki smutek ach! biedna Hellado,</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1113">Czeka ciebie, jeżeli tego stracisz męża!</l>
           </lg>
         </sp>
-        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1112-1142">
+        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1114-1119">
           <speaker>Hylos</speaker>
           <lg>
             <l>Korzystam, by się ozwać, ze zdarzonéj chwili.</l>
@@ -2379,40 +2359,40 @@
             <l>Czém cieszyć się chcesz i czém smucisz się na próżno.*</l>
           </lg>
         </sp>
-        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1112-1142">
-          <speaker>HERAKLES</speaker>
+        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1120-1121">
+          <speaker>Herakles</speaker>
           <lg>
-            <l>Mów czego chcesz i zamilcz. Chorą nie pojmuję</l>
-            <l>Głową, dokąd subtelne twe zmierzają słowa.</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1120">Mów czego chcesz i zamilcz. Chorą nie pojmuję</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1121">Głową, dokąd subtelne twe zmierzają słowa.</l>
           </lg>
         </sp>
-        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1112-1142">
+        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1122-1123">
           <speaker>Hylos</speaker>
           <lg>
-            <l>Powiedzieć mam ci, co się dzieje z matką teraz,</l>
-            <l>I przekonać cię, że nie zbłądziła rozmyślnie.</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1122">Powiedzieć mam ci, co się dzieje z matką teraz,</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1123">I przekonać cię, że nie zbłądziła rozmyślnie.</l>
           </lg>
         </sp>
-        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1112-1142">
-          <speaker>HERAKLES</speaker>
+        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1124-1125">
+          <speaker>Herakles</speaker>
           <lg>
-            <l>O matce, co ci ojca zabiła wspominać</l>
-            <l>Śmiesz, niegodziwcze? Jaż to mam ucha nadstawiać?</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1124">O matce, co ci ojca zabiła wspominać</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1125">Śmiesz, niegodziwcze? Jaż to mam ucha nadstawiać?</l>
           </lg>
         </sp>
-        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1112-1142">
+        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1126">
           <speaker>Hylos</speaker>
           <lg>
-            <l>tém, co się z nią stało, milczeć się nie godzi.</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1126">tém, co się z nią stało, milczeć się nie godzi.</l>
           </lg>
         </sp>
-        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1112-1142">
-          <speaker>HERAKLES</speaker>
+        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1127">
+          <speaker>Herakles</speaker>
           <lg>
-            <l>Tak sądzisz? gdy tak straszną popełniła zbrodnię!</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1127">Tak sądzisz? gdy tak straszną popełniła zbrodnię!</l>
           </lg>
         </sp>
-        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1112-1142">
+        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1128">
           <speaker>Hylos</speaker>
           <lg>
             <l>Zmienisz zdanie to słysząc, co dziś zaszło w domu.</l>
@@ -2420,215 +2400,215 @@
             <pb n="132" facs="https://hdl.handle.net/2027/hvd.hn2wbv?urlappend=%3Bseq=168"/>
           </lg>
         </sp>
-        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1112-1142">
-          <speaker>HERAKLES</speaker>
+        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1129">
+          <speaker>Herakles</speaker>
           <lg>
-            <l>Mów, lecz strzeż się, ażebyś złym się nie okazał.</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1129">Mów, lecz strzeż się, ażebyś złym się nie okazał.</l>
           </lg>
         </sp>
-        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1112-1142">
+        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1130">
           <speaker>Hylos</speaker>
           <lg>
-            <l>Słucham. Niedawno śmiercią zginęła zabitą.</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1130">Słucham. Niedawno śmiercią zginęła zabitą.</l>
           </lg>
         </sp>
-        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1112-1142">
-          <speaker>HERAKLES</speaker>
+        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1131">
+          <speaker>Herakles</speaker>
           <lg>
-            <l>Kto zabił ją, ty cudów nieczczęsnych proroku?*</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1131">Kto zabił ją, ty cudów nieczczęsnych proroku?*</l>
           </lg>
         </sp>
-        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1112-1142">
+        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1132">
           <speaker>Hylos</speaker>
           <lg>
-            <l>Sama sobie zadała cios śmierci, nikt inny.</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1132">Sama sobie zadała cios śmierci, nikt inny.</l>
           </lg>
         </sp>
-        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1112-1142">
-          <speaker>HERAKLES</speaker>
+        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1133">
+          <speaker>Herakles</speaker>
           <lg>
-            <l>Nim ją, jak należało, starły moje ręce?</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1133">Nim ją, jak należało, starły moje ręce?</l>
           </lg>
         </sp>
-        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1112-1142">
+        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1134">
           <speaker>Hylos</speaker>
           <lg>
-            <l>Słuchaj końca, a może gniew twój się uśmierzy.</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1134">Słuchaj końca, a może gniew twój się uśmierzy.</l>
           </lg>
         </sp>
-        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1112-1142">
-          <speaker>HERAKLES</speaker>
+        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1135">
+          <speaker>Herakles</speaker>
           <lg>
-            <l>Ważny początek mowy. Mów, o co ci chodzi.</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1135">Ważny początek mowy. Mów, o co ci chodzi.</l>
           </lg>
         </sp>
-        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1112-1142">
+        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1136">
           <speaker>Hylos</speaker>
           <lg>
-            <l>Słowem ot! przewiniła bez złego zamiaru.</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1136">Słowem ot! przewiniła bez złego zamiaru.</l>
           </lg>
         </sp>
-        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1112-1142">
-          <speaker>HERAKLES</speaker>
+        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1137">
+          <speaker>Herakles</speaker>
           <lg>
-            <l>Co? niecnoto! gdy ojca czynem ci zabija?!</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1137">Co? niecnoto! gdy ojca czynem ci zabija?!</l>
           </lg>
         </sp>
-        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1112-1142">
+        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1138-1139">
           <speaker>Hylos</speaker>
           <lg>
-            <l>Oblubienicę w domu zoczywszy, strwożona</l>
-            <l>Grzeszy, myśląc cię spętać miłosnym urokiem.</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1138">Oblubienicę w domu zoczywszy, strwożona</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1139">Grzeszy, myśląc cię spętać miłosnym urokiem.</l>
           </lg>
         </sp>
-        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1112-1156">
-          <speaker>HERAKLES</speaker>
+        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1140">
+          <speaker>Herakles</speaker>
           <lg>
-            <milestone unit="card" n="1143" corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1143-1156"/>
-            <l>Któż z czarodziejstwa słynie tak bardzo w Trachinie?</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1140">Któż z czarodziejstwa słynie tak bardzo w Trachinie?</l>
           </lg>
         </sp>
-        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1143-1156">
+        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1141-1142">
           <speaker>Hylos</speaker>
           <lg>
-            <l>Dawno temu, jak Centaur Nesos onę zmamił,</l>
-            <l>Że tym czarem miłosny żar w tobie rozbudzi.</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1141">Dawno temu, jak Centaur Nesos onę zmamił,</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1142">Że tym czarem miłosny żar w tobie rozbudzi.</l>
             <pb n="133" facs="https://hdl.handle.net/2027/hvd.hn2wbv?urlappend=%3Bseq=169"/>
           </lg>
         </sp>
-        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1143-1178">
-          <speaker>HERAKLES</speaker>
+        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1143-1150">
+          <speaker>Herakles</speaker>
+          <milestone unit="card" n="1143" corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1143-1156"/>
           <lg>
-            <milestone unit="card" n="1157" corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1157-1178"/>
-            <l>Och! ja nieszczęsny! marna czeka mnie zagłada.</l>
-            <l>Zginąłem, nie należę już do tego świata.</l>
-            <l>Ach! biada! Jaki los mię nawiedził, wiem przecie.</l>
-            <l>Idź, idź, już ojca nie masz; spiesznie pobież, synu,</l>
-            <l>Zwołaj rodzeństwo całe, zwołaj też niebogą</l>
-            <l>Alkmenę, co napróżno Zeusa była żoną,</l>
-            <l>Ażebym wam przed zgonem, ile sam wiem o tém,</l>
-            <l>Wyrok boski obwieścił, co wisi nademną.</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1143">Och! ja nieszczęsny! marna czeka mnie zagłada.</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1144">Zginąłem, nie należę już do tego świata.</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1145">Ach! biada! Jaki los mię nawiedził, wiem przecie.</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1146">Idź, idź, już ojca nie masz; spiesznie pobież, synu,</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1147">Zwołaj rodzeństwo całe, zwołaj też niebogą</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1148">Alkmenę, co napróżno Zeusa była żoną,</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1149">Ażebym wam przed zgonem, ile sam wiem o tém,</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1150">Wyrok boski obwieścił, co wisi nademną.</l>
           </lg>
         </sp>
-        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1157-1202">
+        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1151-1156">
           <speaker>Hylos</speaker>
           <lg>
-            <milestone unit="card" n="1179" corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1179-1202"/>
-            <l>Nie bawi tu już babka. Zbieg okoliczności</l>
-            <l>Tak zrządził, że nadmorski Tyrynt zamieszkuje; *</l>
-            <l>I wnuków część zabrawszy wychowuje sama.</l>
-            <l>Inne zaś w grodzie Teby mieszkają, wiedz o tém.</l>
-            <l>Ilu nas w domu, ojcze, wszyscyśmy gotowi</l>
-            <l>Zrobić posłuszni tobie to, czego pożądasz.</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1151">Nie bawi tu już babka. Zbieg okoliczności</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1152">Tak zrządził, że nadmorski Tyrynt zamieszkuje; *</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1153">I wnuków część zabrawszy wychowuje sama.</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1154">Inne zaś w grodzie Teby mieszkają, wiedz o tém.</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1155">Ilu nas w domu, ojcze, wszyscyśmy gotowi</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1156">Zrobić posłuszni tobie to, czego pożądasz.</l>
           </lg>
         </sp>
-        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1179-1202">
-          <speaker>HERAKLES</speaker>
+        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1157-1178">
+          <speaker>Herakles</speaker>
+          <milestone unit="card" n="1157" corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1157-1178"/>
           <lg>
-            <l>Więc słuchaj! Jesteś w wieku, gdzie zdołasz okazać,</l>
-            <l>Czy mężem i czy godnym jesteś ojca synem.</l>
-            <l>Rodzic mi przepowiedział - bardzo dawno temu,</l>
-            <l>Że nikt mnie nie zabije z ludzi tego świata, *</l>
-            <l>Lecz że mieszkaniec ciemnic Hadu śmierć mi zada.</l>
-            <l>Oto, jak boskie słowo mi przepowiedziało,</l>
-            <l>Życie mi odjął Centaur, potwór dawno zmarły.</l>
-            <l>Oraz nowsze wyrocznie, wiedz nadto, się iszczą,</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1157">Więc słuchaj! Jesteś w wieku, gdzie zdołasz okazać,</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1158">Czy mężem i czy godnym jesteś ojca synem.</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1159">Rodzic mi przepowiedział - bardzo dawno temu,</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1160">Że nikt mnie nie zabije z ludzi tego świata, *</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1161">Lecz że mieszkaniec ciemnic Hadu śmierć mi zada.</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1162">Oto, jak boskie słowo mi przepowiedziało,</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1163">Życie mi odjął Centaur, potwór dawno zmarły.</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1164">Oraz nowsze wyrocznie, wiedz nadto, się iszczą,</l>
           </lg>
           <lg>
-            <l>Stwierdzając dawniéj dane. Spisałem je w gaju</l>
-            <l>Koczujących na ziemi selijskich górali, *</l>
-            <l>Jak je wielojęzyczny dąb ojca obwieścił.</l>
-            <l>On rzekł, że właśnie w czasie, który teraz płynie,</l>
-            <l>Nastąpi wybawienie z mojéj doli znojnéj.</l>
-            <l>Jam pomyślniejszych czasów się spodziewał; słowo</l>
-            <l>Wżdy ono nic krom śmierci nie zapowiadało.</l>
-            <l>I słusznie: toć umarli wolni są od znojów.</l>
-            <l>Gdy tedy wszystko, synu, sprawdziło się, tobie</l>
-            <l>Wypada dać mi pomoc w tej stanowczéj chwili.</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1165">Stwierdzając dawniéj dane. Spisałem je w gaju</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1166">Koczujących na ziemi selijskich górali, *</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1167">Jak je wielojęzyczny dąb ojca obwieścił.</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1168">On rzekł, że właśnie w czasie, który teraz płynie,</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1169">Nastąpi wybawienie z mojéj doli znojnéj.</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1170">Jam pomyślniejszych czasów się spodziewał; słowo</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1171">Wżdy ono nic krom śmierci nie zapowiadało.</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1172">I słusznie: toć umarli wolni są od znojów.</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1173">Gdy tedy wszystko, synu, sprawdziło się, tobie</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1174">Wypada dać mi pomoc w tej stanowczéj chwili.</l>
           </lg>
           <lg>
-            <l>Nie czekaj, aż ostrzejsze słowo cię pobudzi;</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1175">Nie czekaj, aż ostrzejsze słowo cię pobudzi;</l>
           </lg>
           <lg>
-            <l>-</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1176">-</l>
             <pb n="134" facs="https://hdl.handle.net/2027/hvd.hn2wbv?urlappend=%3Bseq=170"/>
           </lg>
           <lg>
-            <l>Nie, sam bierz się do dzieła ze mną dobrowolnie,</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1177">Nie, sam bierz się do dzieła ze mną dobrowolnie,</l>
           </lg>
           <lg>
-            <l>Z praw najpiękniejsze pełniąc, gdy słuchasz rodzica.</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1178">Z praw najpiękniejsze pełniąc, gdy słuchasz rodzica.</l>
           </lg>
         </sp>
-        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1179-1202">
+        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1179-1180">
+          <speaker>Hylos</speaker>
+          <milestone unit="card" n="1179" corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1179-1202"/>
+          <lg>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1179">Chociaż dreszcz mię przejmuje, rodzicu, że w mowie</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1180">Tak bardzo się unosisz, zrobię, co rozkażesz.</l>
+          </lg>
+        </sp>
+        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1181">
+          <speaker>Herakles</speaker>
+          <lg>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1181">Nasamprzód tę uściśnij dłoń twoją prawicą.</l>
+          </lg>
+        </sp>
+        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1182">
           <speaker>Hylos</speaker>
           <lg>
-            <l>Chociaż dreszcz mię przejmuje, rodzicu, że w mowie</l>
-            <l>Tak bardzo się unosisz, zrobię, co rozkażesz.</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1182">Cóż chcesz wymóc tym niby wierności zadatkiem?</l>
           </lg>
         </sp>
-        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1179-1202">
-          <speaker>HERAKLES</speaker>
+        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1183">
+          <speaker>Herakles</speaker>
           <lg>
-            <l>Nasamprzód tę uściśnij dłoń twoją prawicą.</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1183">Będziesz ty słuchał? Podasz że mi rękę żwawo?</l>
           </lg>
         </sp>
-        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1179-1202">
+        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1184">
           <speaker>Hylos</speaker>
           <lg>
-            <l>Cóż chcesz wymóc tym niby wierności zadatkiem?</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1184">Oto masz ją. Nie myślę nic odmówić tobie.</l>
           </lg>
         </sp>
-        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1179-1202">
-          <speaker>HERAKLES</speaker>
+        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1185">
+          <speaker>Herakles</speaker>
           <lg>
-            <l>Będziesz ty słuchał? Podasz że mi rękę żwawo?</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1185">Przysięgnij więc na Zeusa, ojca mego, głowę!</l>
           </lg>
         </sp>
-        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1179-1202">
+        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1186">
           <speaker>Hylos</speaker>
           <lg>
-            <l>Oto masz ją. Nie myślę nic odmówić tobie.</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1186">Dla czego? Cóż mam zrobić? Żali to usłyszę?</l>
           </lg>
         </sp>
-        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1179-1202">
-          <speaker>HERAKLES</speaker>
+        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1187">
+          <speaker>Herakles</speaker>
           <lg>
-            <l>Przysięgnij więc na Zeusa, ojca mego, głowę!</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1187">Że dokonasz tak czynu, jak tobie rozkażę.</l>
           </lg>
         </sp>
-        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1179-1202">
+        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1188">
           <speaker>Hylos</speaker>
           <lg>
-            <l>Dla czego? Cóż mam zrobić? Żali to usłyszę?</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1188">Przysięgam; Zeusa biorę na świadka przysięgi.</l>
           </lg>
         </sp>
-        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1179-1202">
-          <speaker>HERAKLES</speaker>
+        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1189">
+          <speaker>Herakles</speaker>
           <lg>
-            <l>Że dokonasz tak czynu, jak tobie rozkażę.</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1189">Daléj klnij się, że łamiąc ją masz być przeklęty.</l>
           </lg>
         </sp>
-        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1179-1202">
+        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1190">
           <speaker>Hylos</speaker>
           <lg>
-            <l>Przysięgam; Zeusa biorę na świadka przysięgi.</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1190">Nie będę, bo nie złamię. Zaklinam się jednak</l>
           </lg>
         </sp>
-        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1179-1202">
-          <speaker>HERAKLES</speaker>
-          <lg>
-            <l>Daléj klnij się, że łamiąc ją masz być przeklęty.</l>
-          </lg>
-        </sp>
-        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1179-1202">
-          <speaker>Hylos</speaker>
-          <lg>
-            <l>Nie będę, bo nie złamię. Zaklinam się jednak</l>
-          </lg>
-        </sp>
-        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1179-1202">
-          <speaker>HERAKLES</speaker>
+        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1191-1192">
+          <speaker>Herakles</speaker>
           <lg>
             <l>Znasz-li Zeusa wyniosły tron na Ojty szczycie?</l>
             <pb n="135" facs="https://hdl.handle.net/2027/hvd.hn2wbv?urlappend=%3Bseq=171"/>
@@ -2636,232 +2616,232 @@
             <l>Znam Często-m stał na górze, będąc ofiarnikiem.</l>
           </lg>
         </sp>
-        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1179-1202">
-          <speaker>HERAKLES</speaker>
+        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1193-1202">
+          <speaker>Herakles</speaker>
           <lg>
-            <l>Tam, na ramionach własnych wespół z przyjaciołmi</l>
-            <l>Dobranymi zaniósłszy ciała mego brzemię,</l>
-            <l>Zetnij siła dębowych pniów zakorzenionych</l>
-            <l>Głęboko i drwa zdrowe z dzikiéj wyłupawszy</l>
-            <l>Oliwy mnie na stosie tym połóż. Sosnowe *</l>
-            <l>Gorejącej pochodni potérm weź polano</l>
-            <l>I podpal stos. Łzy żalu niech przytém do oczu</l>
-            <l>Nie cisną się; bez płaczu i szlochów, nuż synem</l>
-            <l>Jesteś moim, wypełnisz to; inaczej w Hadzie</l>
-            <l>Ciążyć będzie na tobie wciąż klątwa rodzica.</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1193">Tam, na ramionach własnych wespół z przyjaciołmi</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1194">Dobranymi zaniósłszy ciała mego brzemię,</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1195">Zetnij siła dębowych pniów zakorzenionych</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1196">Głęboko i drwa zdrowe z dzikiéj wyłupawszy</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1197">Oliwy mnie na stosie tym połóż. Sosnowe *</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1198">Gorejącej pochodni potérm weź polano</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1199">I podpal stos. Łzy żalu niech przytém do oczu</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1200">Nie cisną się; bez płaczu i szlochów, nuż synem</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1201">Jesteś moim, wypełnisz to; inaczej w Hadzie</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1202">Ciążyć będzie na tobie wciąż klątwa rodzica.</l>
           </lg>
         </sp>
-        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1179-1220">
+        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1203">
+          <speaker>Hylos</speaker>
+          <milestone unit="card" n="1203" corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1203-1220"/>
+          <lg>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1203">Co mówisz? co zadajesz mi, ojcze, dla boga?</l>
+          </lg>
+        </sp>
+        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1204-1205">
+          <speaker>Herakles</speaker>
+          <lg>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1204">To, co spełnić się winno. Inaczej nie moim</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1205">Już, lecz ojca innego synem się nazywaj.</l>
+          </lg>
+        </sp>
+        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1206-1207">
           <speaker>Hylos</speaker>
           <lg>
-            <milestone unit="card" n="1203" corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1203-1220"/>
-            <l>Co mówisz? co zadajesz mi, ojcze, dla boga?</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1206">Dla boga: wołam znowu. Czegóż chcesz, mój ojcze?</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1207">Zabić i sprzątnąć mam cię, by rozbójnik jaki?</l>
           </lg>
         </sp>
-        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1203-1220">
-          <speaker>HERAKLES</speaker>
+        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1208-1209">
+          <speaker>Herakles</speaker>
           <lg>
-            <l>To, co spełnić się winno. Inaczej nie moim</l>
-            <l>Już, lecz ojca innego synem się nazywaj.</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1208">Nie tak; tak nie rozumiem tego; ty sam jeden</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1209">Masz od bólów mnie moich wyleczyć, wybawić.</l>
           </lg>
         </sp>
-        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1203-1220">
+        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1210">
           <speaker>Hylos</speaker>
           <lg>
-            <l>Dla boga: wołam znowu. Czegóż chcesz, mój ojcze?</l>
-            <l>Zabić i sprzątnąć mam cię, by rozbójnik jaki?</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1210">Jakże ciebie wybawię, gdy ciało twe spalę?</l>
           </lg>
         </sp>
-        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1203-1220">
-          <speaker>HERAKLES</speaker>
+        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1211">
+          <speaker>Herakles</speaker>
           <lg>
-            <l>Nie tak; tak nie rozumiem tego; ty sam jeden</l>
-            <l>Masz od bólów mnie moich wyleczyć, wybawić.</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1211">O to nie miéj obawy; zrób-no zresztą wszystko!</l>
           </lg>
         </sp>
-        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1203-1220">
+        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1212">
           <speaker>Hylos</speaker>
           <lg>
-            <l>Jakże ciebie wybawię, gdy ciało twe spalę?</l>
-          </lg>
-        </sp>
-        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1203-1220">
-          <speaker>HERAKLES</speaker>
-          <lg>
-            <l>O to nie miéj obawy; zrób-no zresztą wszystko!</l>
-          </lg>
-        </sp>
-        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1203-1220">
-          <speaker>Hylos</speaker>
-          <lg>
-            <l>Zanieść ciebie nie wzbraniam się wcale, to pewna.</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1212">Zanieść ciebie nie wzbraniam się wcale, to pewna.</l>
             <pb n="136" facs="https://hdl.handle.net/2027/hvd.hn2wbv?urlappend=%3Bseq=172"/>
           </lg>
         </sp>
-        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1203-1220">
-          <speaker>HERAKLES</speaker>
+        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1213">
+          <speaker>Herakles</speaker>
           <lg>
-            <l>I jak mówiłem, z stosem przygotujesz zgliszcze?</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1213">I jak mówiłem, z stosem przygotujesz zgliszcze?</l>
           </lg>
         </sp>
-        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1203-1220">
+        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1214-1215">
           <speaker>Hylos</speaker>
           <lg>
-            <l>Bylebym sam się jego nie imał koniecznie,</l>
-            <l>Nic mnie nie strudzi, wszystko wykonam dokładnie.</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1214">Bylebym sam się jego nie imał koniecznie,</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1215">Nic mnie nie strudzi, wszystko wykonam dokładnie.</l>
           </lg>
         </sp>
-        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1203-1220">
-          <speaker>HERAKLES</speaker>
+        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1216-1217">
+          <speaker>Herakles</speaker>
           <lg>
-            <l>Zgoda i na to. Lecz zrób jeszcze mi przysługę</l>
-            <l>Inną, co w porównaniu z drugiemi maluczka.</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1216">Zgoda i na to. Lecz zrób jeszcze mi przysługę</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1217">Inną, co w porównaniu z drugiemi maluczka.</l>
           </lg>
         </sp>
-        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1203-1220">
+        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1218">
           <speaker>Hylos</speaker>
           <lg>
-            <l>Chociażby wielka była, chętnie uskutecznię.</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1218">Chociażby wielka była, chętnie uskutecznię.</l>
           </lg>
         </sp>
-        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1203-1220">
-          <speaker>HERAKLES</speaker>
+        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1219">
+          <speaker>Herakles</speaker>
           <lg>
-            <l>Czy córkę Eurytową przypominasz sobie?</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1219">Czy córkę Eurytową przypominasz sobie?</l>
           </lg>
         </sp>
-        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1203-1220">
+        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1220">
           <speaker>Hylos</speaker>
           <lg>
-            <l>Masz na myśli Iolę, jak wnoszę przynajmniéj.</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1220">Masz na myśli Iolę, jak wnoszę przynajmniéj.</l>
           </lg>
         </sp>
-        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1203-1258">
-          <speaker>HERAKLES</speaker>
+        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1221-1229">
+          <speaker>Herakles</speaker>
+          <milestone unit="card" n="1221" corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1221-1229"/>
           <lg>
-            <milestone unit="card" n="1221" corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1221-1229"/>
-            <l>Odgadłeś. Otóż i w tém twéj pomocy wzywam.</l>
-            <l>Jeśli uczcić chcesz ojca pamięć, po méj śmierci,</l>
-            <l>Pomny przysiąg złożonych, pojmij ją za żonę.</l>
-            <l>Tak, święta niechaj tobie będzie ojca wola;</l>
-            <l>I ta, która przy moim boku spoczywała,</l>
-            <l>Niech niczyją nie będzie żoną, jeno twoją;</l>
-            <l>Ty sam z oną się połącz małżeńskimi śluby.</l>
-            <l>Tak uczyń! słowo bowiem w sprawach ważnych dane</l>
-            <milestone unit="card" n="1230" corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1230-1258"/>
-            <l>Gdy w małych cofniesz, stracisz prawo do wdzięczności.</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1221">Odgadłeś. Otóż i w tém twéj pomocy wzywam.</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1222">Jeśli uczcić chcesz ojca pamięć, po méj śmierci,</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1223">Pomny przysiąg złożonych, pojmij ją za żonę.</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1224">Tak, święta niechaj tobie będzie ojca wola;</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1225">I ta, która przy moim boku spoczywała,</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1226">Niech niczyją nie będzie żoną, jeno twoją;</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1227">Ty sam z oną się połącz małżeńskimi śluby.</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1228">Tak uczyń! słowo bowiem w sprawach ważnych dane</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1229">Gdy w małych cofniesz, stracisz prawo do wdzięczności.</l>
           </lg>
         </sp>
-        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1230-1258">
+        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1230-1231">
           <speaker>Hylos</speaker>
+          <milestone unit="card" n="1230" corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1230-1258"/>
           <lg>
-            <l>Gdyby był obłąkanym, gniew byłby niesłuszny; *</l>
-            <l>Lecz któż zniósłby, co teraz prawi z przytomnością?</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1230">Gdyby był obłąkanym, gniew byłby niesłuszny; *</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1231">Lecz któż zniósłby, co teraz prawi z przytomnością?</l>
           </lg>
         </sp>
-        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1230-1258">
-          <speaker>HERAKLES</speaker>
+        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1232">
+          <speaker>Herakles</speaker>
           <lg>
-            <l>Więc mówisz, że nie zrobisz tego, co ci każę?</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1232">Więc mówisz, że nie zrobisz tego, co ci każę?</l>
             <pb n="137" facs="https://hdl.handle.net/2027/hvd.hn2wbv?urlappend=%3Bseq=173"/>
           </lg>
         </sp>
-        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1230-1258">
+        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1233-1237">
           <speaker>Hylos</speaker>
           <lg>
-            <l>Kogo żaden z złych duchów nie opętał, ażaż</l>
-            <l>Onę, co sama winna, że matka umarła,</l>
-            <l>I co ciebie przywiodła do stanu takiego,</l>
-            <l>Pojąłby za małżonkę? Umrzeć, ojcze, wolę,</l>
-            <l>Niż z tak zaciętym wrogiem razem życie spędzać.</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1233">Kogo żaden z złych duchów nie opętał, ażaż</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1234">Onę, co sama winna, że matka umarła,</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1235">I co ciebie przywiodła do stanu takiego,</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1236">Pojąłby za małżonkę? Umrzeć, ojcze, wolę,</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1237">Niż z tak zaciętym wrogiem razem życie spędzać.</l>
           </lg>
         </sp>
-        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1230-1258">
-          <speaker>HERAKLES</speaker>
+        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1238-1240">
+          <speaker>Herakles</speaker>
           <lg>
-            <l>Toć, chłopcze, wypowiadasz winne posłuszeństwo</l>
-            <l>Konającemu ojcu! Bogów ciężka klątwa</l>
-            <l>Czeka ciebie, gdy tego niespełnisz rozkazu.</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1238">Toć, chłopcze, wypowiadasz winne posłuszeństwo</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1239">Konającemu ojcu! Bogów ciężka klątwa</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1240">Czeka ciebie, gdy tego niespełnisz rozkazu.</l>
           </lg>
         </sp>
-        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1230-1258">
+        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1241">
           <speaker>Hylos</speaker>
           <lg>
-            <l>Och! och! choroby siłę snać zdradzisz niebawem.</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1241">Och! och! choroby siłę snać zdradzisz niebawem.</l>
           </lg>
         </sp>
-        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1230-1258">
-          <speaker>HERAKLES</speaker>
+        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1242">
+          <speaker>Herakles</speaker>
           <lg>
-            <l>Ty właśnie, ty rozjątrzasz sam boleść uśpioną.</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1242">Ty właśnie, ty rozjątrzasz sam boleść uśpioną.</l>
           </lg>
         </sp>
-        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1230-1258">
+        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1243">
           <speaker>Hylos</speaker>
           <lg>
-            <l>Ach! jakież wątpliwości mną biednym miotają.</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1243">Ach! jakież wątpliwości mną biednym miotają.</l>
           </lg>
         </sp>
-        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1230-1258">
-          <speaker>HERAKLES</speaker>
+        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1244">
+          <speaker>Herakles</speaker>
           <lg>
-            <l>Bo ojca słuchać, tobie zda się być niegodném.</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1244">Bo ojca słuchać, tobie zda się być niegodném.</l>
           </lg>
         </sp>
-        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1230-1258">
+        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1245">
           <speaker>Hylos</speaker>
           <lg>
-            <l>A więc mam się nauczyć, ojcze, być bezbożnym?</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1245">A więc mam się nauczyć, ojcze, być bezbożnym?</l>
           </lg>
         </sp>
-        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1230-1258">
-          <speaker>HERAKLES</speaker>
+        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1246">
+          <speaker>Herakles</speaker>
           <lg>
-            <l>To nie bezbożność, czém mi serce rozradujesz.</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1246">To nie bezbożność, czém mi serce rozradujesz.</l>
           </lg>
         </sp>
-        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1230-1258">
+        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1247">
           <speaker>Hylos</speaker>
           <lg>
-            <l>Czy słusznie postąpiłbym według woli twojéj?</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1247">Czy słusznie postąpiłbym według woli twojéj?</l>
           </lg>
         </sp>
-        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1230-1258">
-          <speaker>HERAKLES</speaker>
+        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1248">
+          <speaker>Herakles</speaker>
           <lg>
-            <l>Tak sądzę, a świadkami tego bogów czynię,</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1248">Tak sądzę, a świadkami tego bogów czynię,</l>
             <pb n="138" facs="https://hdl.handle.net/2027/hvd.hn2wbv?urlappend=%3Bseq=174"/>
           </lg>
         </sp>
-        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1230-1258">
+        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1249-1251">
           <speaker>Hylos</speaker>
           <lg>
-            <l>Więc zrobię. Jestem gotów, winę czynu tego</l>
-            <l>Składając przed bogami na ciebie; gdyż twojėj</l>
-            <l>Słuchając woli, nigdy nie będę w niesławie.</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1249">Więc zrobię. Jestem gotów, winę czynu tego</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1250">Składając przed bogami na ciebie; gdyż twojėj</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1251">Słuchając woli, nigdy nie będę w niesławie.</l>
           </lg>
         </sp>
-        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1230-1258">
-          <speaker>HERAKLES</speaker>
+        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1252-1256">
+          <speaker>Herakles</speaker>
           <lg>
-            <l>Piękny mowy twéj koniec. Ale wyświadcz jeszcze</l>
-            <l>Tę łaskę mi niebawem. Zanim mnie szaleństwo</l>
-            <l>I kolki znowu porwą, połóż mnie na stosie.</l>
-            <l>Nuże! żwawo do dzieła! Podnieście! Toć koniec</l>
-            <l>Życia oraz wytchnienie po trudach przyniesie. *</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1252">Piękny mowy twéj koniec. Ale wyświadcz jeszcze</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1253">Tę łaskę mi niebawem. Zanim mnie szaleństwo</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1254">I kolki znowu porwą, połóż mnie na stosie.</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1255">Nuże! żwawo do dzieła! Podnieście! Toć koniec</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1256">Życia oraz wytchnienie po trudach przyniesie. *</l>
           </lg>
         </sp>
-        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1230-1258">
+        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1257-1258">
           <speaker>Hylos</speaker>
           <lg>
-            <l>Nic nie jest na przeszkodzie twojemu życzeniu,</l>
-            <l>Gdy każesz i zniewalasz syna, Heraklesie!</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1257">Nic nie jest na przeszkodzie twojemu życzeniu,</l>
+            <l corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1258">Gdy każesz i zniewalasz syna, Heraklesie!</l>
           </lg>
         </sp>
-        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1230-1278">
-          <speaker>HERAKLES</speaker>
+        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1259-1263">
+          <speaker>Herakles</speaker>
+          <milestone unit="card" n="1259" corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1259-1278"/>
           <lg>
-            <milestone unit="card" n="1259" corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1259-1278"/>
             <l>Nim ból się odezwie mój, daléj!</l>
             <l>Ty, duszo hartowna, ze stali</l>
             <l>Kryg twardy wraż między me szczęki</l>
@@ -2870,7 +2850,7 @@
             <l>Czyn błogi, aczkolwiek niewolny. *</l>
           </lg>
         </sp>
-        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1259-1278">
+        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1264-1278">
           <speaker>Hylos</speaker>
           <lg>
             <l>Podnieście żwawo jego, przyjaciele,</l>
@@ -2887,7 +2867,7 @@
           <stage>(Heraklesa wynoszą)</stage>
           <pb n="139" facs="https://hdl.handle.net/2027/hvd.hn2wbv?urlappend=%3Bseq=175"/>
         </sp>
-        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1259-1278">
+        <sp corresp="urn:cts:greekLit:tlg0011.tlg001.perseus-grc2:1264-1278">
           <speaker>Przodownica chóru</speaker>
           <lg>
             <l>I ty, dziewico, już nie stój przed grodem,</l>
