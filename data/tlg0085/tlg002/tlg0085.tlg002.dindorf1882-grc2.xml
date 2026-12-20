@@ -26,6 +26,9 @@
             <cRefPattern n="line" matchPattern="(\w+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div//tei:l[@n='$1'])">
                <p>This pointer pattern extracts lines</p>
             </cRefPattern>
+            <citeStructure match="/TEI/text/body" use="@n">
+               <citeStructure match="div//l" use="@n" unit="line"/>
+            </citeStructure>
          </refsDecl>
       </encodingDesc>
       <profileDesc>
@@ -35,11 +38,12 @@
          </langUsage>
       </profileDesc>
       <revisionDesc>
+         <change when="2026-12-20" who="Gregory Crane">Repaired TEI/CTS structure while preserving Dindorf's edition as the authority: no Dindorf line number, colometry, wording, or speaker attribution was changed. Added CTS URN and language attributes to text/body, added a modern line-level citeStructure keyed only to Dindorf's l/@n (while retaining the legacy cRefPattern), and left Smyth @corresp values as secondary alignment metadata. Rejoined the chorus speech split only by the page break before Dindorf line 24; no repeated speaker label was invented.</change>
          <change when="2026-12-15" who="Gregory Crane">Harmonized source and CTS metadata to identify this Greek text as a page-image-reviewed, manually corrected transcription rather than an OCR draft.</change>
          <change when="2026-12-12" who="Gregory Crane">Completed page-image review of Dindorf's 1882 Persae with Qwen4 Max as a vision-language assistant; applied 176 reviewer-approved readings and retained the existing XML in 70 cases. The printed page images remained authoritative.</change><change when="2026-08-14" who="Gregory Crane">Standardized Dindorf's 1882 fifth corrected edition in TEI/EpiDoc format (URN: urn:cts:greekLit:tlg0085.tlg002.dindorf1882-grc2).</change></revisionDesc>
    </teiHeader>
 
-    <text xml:lang="grc"><front><div type="textpart" subtype="dramatis-personae" xml:lang="grc"><head>Τὰ τοῦ δράματος πρόσωπα</head><list type="cast"><item xml:id="choros_geronton"><persName role="speaker">Χορὸς Γερόντων</persName></item><item xml:id="atossa"><persName role="speaker">Ἄτοσσα</persName></item><item xml:id="angelos"><persName role="speaker">Ἄγγελος</persName></item><item xml:id="dareios"><persName role="speaker">Εἴδωλον Δαρείου</persName></item><item xml:id="xerxes"><persName role="speaker">Ξέρξης</persName></item></list></div></front><body xml:base="urn:cts:greekLit:tlg0085.tlg002.dindorf1882-grc2"><div type="edition" n="urn:cts:greekLit:tlg0085.tlg002.dindorf1882-grc2" xml:lang="grc">
+    <text xml:lang="grc" xml:base="urn:cts:greekLit:tlg0085.tlg002.dindorf1882-grc2"><front><div type="textpart" subtype="dramatis-personae" xml:lang="grc"><head>Τὰ τοῦ δράματος πρόσωπα</head><list type="cast"><item xml:id="choros_geronton"><persName role="speaker">Χορὸς Γερόντων</persName></item><item xml:id="atossa"><persName role="speaker">Ἄτοσσα</persName></item><item xml:id="angelos"><persName role="speaker">Ἄγγελος</persName></item><item xml:id="dareios"><persName role="speaker">Εἴδωλον Δαρείου</persName></item><item xml:id="xerxes"><persName role="speaker">Ξέρξης</persName></item></list></div></front><body n="urn:cts:greekLit:tlg0085.tlg002.dindorf1882-grc2" xml:lang="grc"><div type="edition" n="urn:cts:greekLit:tlg0085.tlg002.dindorf1882-grc2" xml:lang="grc">
 
             <pb n="85"/>
                 
@@ -69,11 +73,7 @@
                     <l n="21" corresp="urn:cts:greekLit:tlg0085.tlg002.perseus-grc2:21">οἷος Ἀμίστρης ἠδ᾽ Ἀρταφρένης</l>
                     <l n="22" corresp="urn:cts:greekLit:tlg0085.tlg002.perseus-grc2:22">καὶ Μεγαβάτης ἠδ᾽ Ἀστάσπης,</l>
                     <l n="23" corresp="urn:cts:greekLit:tlg0085.tlg002.perseus-grc2:23">ταγοὶ Περσῶν,</l>
-                </sp>
-            
             <pb n="86"/>
-                
-                <sp>
                 <l n="24" corresp="urn:cts:greekLit:tlg0085.tlg002.perseus-grc2:24">βασιλῆς βασιλέως ὕποχοι μεγάλου,</l>
                 <l n="25" corresp="urn:cts:greekLit:tlg0085.tlg002.perseus-grc2:25">σοῦνται, στρατιᾶς πολλῆς ἔφοροι,</l>
                 <l n="26" corresp="urn:cts:greekLit:tlg0085.tlg002.perseus-grc2:26">τοξοδάμαντές τ᾽ ἠδ᾽ ἱπποβάται,</l>

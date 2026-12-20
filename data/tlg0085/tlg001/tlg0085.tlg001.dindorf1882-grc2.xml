@@ -26,6 +26,9 @@
             <cRefPattern n="line" matchPattern="(\w+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div//tei:l[@n='$1'])">
                <p>This pointer pattern extracts lines</p>
             </cRefPattern>
+            <citeStructure match="/TEI/text/body" use="@n">
+               <citeStructure match="div//l" use="@n" unit="line"/>
+            </citeStructure>
          </refsDecl>
       </encodingDesc>
       <profileDesc>
@@ -35,11 +38,12 @@
          </langUsage>
       </profileDesc>
       <revisionDesc>
+         <change when="2026-12-20" who="Gregory Crane">Repaired TEI/CTS structure while preserving Dindorf's edition as the authority: no Dindorf line number, colometry, wording, or speaker attribution was changed. Added CTS URN and language attributes to text/body, added a modern line-level citeStructure keyed only to Dindorf's l/@n (while retaining the legacy cRefPattern), and left Smyth @corresp values as secondary alignment metadata.</change>
          <change when="2026-12-15" who="Gregory Crane">Harmonized source and CTS metadata to identify this Greek text as a page-image-reviewed, manually corrected transcription rather than an OCR draft.</change>
          <change when="2026-12-11" who="Gregory Crane">Completed page-image review of Dindorf's 1882 Supplices with Qwen4 Max as a vision-language assistant; applied 125 reviewer-approved readings and retained the existing XML in 67 cases. The printed page images remained authoritative.</change><change when="2026-08-14" who="Gregory Crane">Standardized Dindorf's 1882 fifth corrected edition in TEI/EpiDoc format (URN: urn:cts:greekLit:tlg0085.tlg001.dindorf1882-grc2).</change></revisionDesc>
    </teiHeader>
 
-    <text xml:lang="grc"><front><div type="textpart" subtype="dramatis-personae" xml:lang="grc"><head>Τὰ τοῦ δράματος πρόσωπα</head><list type="cast"><item xml:id="choros_danaidon"><persName role="speaker">Χορός Δαναΐδων</persName></item><item xml:id="danaos"><persName role="speaker">Δαναός</persName></item><item xml:id="basileus_argeion"><persName role="speaker">Βασιλεύς Ἀργείων</persName></item><item xml:id="keryx"><persName role="speaker">Κῆρυξ</persName></item><item xml:id="hemichorion_a"><persName role="speaker">Ἡμιχόριον Α</persName></item><item xml:id="hemichorion_b"><persName role="speaker">Ἡμιχόριον Β</persName></item></list></div></front><body xml:base="urn:cts:greekLit:tlg0085.tlg001.dindorf1882-grc2">
+    <text xml:lang="grc" xml:base="urn:cts:greekLit:tlg0085.tlg001.dindorf1882-grc2"><front><div type="textpart" subtype="dramatis-personae" xml:lang="grc"><head>Τὰ τοῦ δράματος πρόσωπα</head><list type="cast"><item xml:id="choros_danaidon"><persName role="speaker">Χορός Δαναΐδων</persName></item><item xml:id="danaos"><persName role="speaker">Δαναός</persName></item><item xml:id="basileus_argeion"><persName role="speaker">Βασιλεύς Ἀργείων</persName></item><item xml:id="keryx"><persName role="speaker">Κῆρυξ</persName></item><item xml:id="hemichorion_a"><persName role="speaker">Ἡμιχόριον Α</persName></item><item xml:id="hemichorion_b"><persName role="speaker">Ἡμιχόριον Β</persName></item></list></div></front><body n="urn:cts:greekLit:tlg0085.tlg001.dindorf1882-grc2" xml:lang="grc">
         <div type="edition" n="urn:cts:greekLit:tlg0085.tlg001.dindorf1882-grc2" xml:lang="grc">
 
             <pb n="123"/>

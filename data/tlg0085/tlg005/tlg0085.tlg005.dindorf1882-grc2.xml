@@ -26,6 +26,9 @@
             <cRefPattern n="line" matchPattern="(\w+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div//tei:l[@n='$1'])">
                <p>This pointer pattern extracts lines</p>
             </cRefPattern>
+            <citeStructure match="/TEI/text/body" use="@n">
+               <citeStructure match="div//l" use="@n" unit="line"/>
+            </citeStructure>
          </refsDecl>
       </encodingDesc>
       <profileDesc>
@@ -35,11 +38,12 @@
          </langUsage>
       </profileDesc>
       <revisionDesc>
+         <change when="2026-12-20" who="Gregory Crane">Repaired TEI/CTS structure while preserving Dindorf's edition as the authority: no Dindorf line number, colometry, wording, or speaker attribution was changed. Added CTS URN and language attributes to text/body, added a modern line-level citeStructure keyed only to Dindorf's l/@n (while retaining the legacy cRefPattern), and left Smyth @corresp values as secondary alignment metadata. Wrapped the printed lineation concordance “104 — 121. = 122 — 139.” in a TEI note without changing its text.</change>
          <change when="2026-12-15" who="Gregory Crane">Harmonized source and CTS metadata to identify this Greek text as a page-image-reviewed, manually corrected transcription rather than an OCR draft.</change>
          <change when="2026-12-13" who="Gregory Crane">Completed page-image review of Dindorf's 1882 Agamemnon with Qwen4 Max as a vision-language assistant; applied 221 reviewer-approved readings and retained the existing XML in 53 cases. The printed page images remained authoritative.</change><change when="2026-08-14" who="Gregory Crane">Standardized Dindorf's 1882 fifth corrected edition in TEI/EpiDoc format (URN: urn:cts:greekLit:tlg0085.tlg005.dindorf1882-grc2).</change></revisionDesc>
    </teiHeader>
 
-    <text xml:lang="grc"><front><div type="textpart" subtype="dramatis-personae" xml:lang="grc"><head>Τὰ τοῦ δράματος πρόσωπα</head><list type="cast"><item xml:id="phylax"><persName role="speaker">Φύλαξ</persName></item><item xml:id="choros"><persName role="speaker">Χορὸς Πρεσβυτῶν</persName></item><item xml:id="klytaimnestra"><persName role="speaker">Κλυταιμνήστρα</persName></item><item xml:id="talthybios"><persName role="speaker">Ταλθύβιος Κῆρυξ</persName></item><item xml:id="agamemnon"><persName role="speaker">Ἀγαμέμνων</persName></item><item xml:id="kassandra"><persName role="speaker">Κασσάνδρα</persName></item><item xml:id="aigisthos"><persName role="speaker">Αἴγισθος</persName></item></list></div></front><body xml:base="urn:cts:greekLit:tlg0085.tlg005.dindorf1882-grc2"><div type="edition" n="urn:cts:greekLit:tlg0085.tlg005.dindorf1882-grc2" xml:lang="grc">
+    <text xml:lang="grc" xml:base="urn:cts:greekLit:tlg0085.tlg005.dindorf1882-grc2"><front><div type="textpart" subtype="dramatis-personae" xml:lang="grc"><head>Τὰ τοῦ δράματος πρόσωπα</head><list type="cast"><item xml:id="phylax"><persName role="speaker">Φύλαξ</persName></item><item xml:id="choros"><persName role="speaker">Χορὸς Πρεσβυτῶν</persName></item><item xml:id="klytaimnestra"><persName role="speaker">Κλυταιμνήστρα</persName></item><item xml:id="talthybios"><persName role="speaker">Ταλθύβιος Κῆρυξ</persName></item><item xml:id="agamemnon"><persName role="speaker">Ἀγαμέμνων</persName></item><item xml:id="kassandra"><persName role="speaker">Κασσάνδρα</persName></item><item xml:id="aigisthos"><persName role="speaker">Αἴγισθος</persName></item></list></div></front><body n="urn:cts:greekLit:tlg0085.tlg005.dindorf1882-grc2" xml:lang="grc"><div type="edition" n="urn:cts:greekLit:tlg0085.tlg005.dindorf1882-grc2" xml:lang="grc">
             <pb n="160"/>
                 
                 <head type="work-title">ΑΓΑΜΕΜΝΩΝ.</head><milestone unit="card" n="1" resp="Smyth"/><sp>
@@ -141,7 +145,7 @@
                 <l n="85" corresp="urn:cts:greekLit:tlg0085.tlg005.perseus-grc2:85">τί χρέος; τί νέον; τί δ᾽ ἐπαισθομένη,</l>
                 <l n="86" corresp="urn:cts:greekLit:tlg0085.tlg005.perseus-grc2:86">τίνος ἀγγελίας</l>
             
-            <pb n="163"/>104 — 121. = 122 — 139.
+            <pb n="163"/><note type="lineation">104 — 121. = 122 — 139.</note>
                 
                 <l n="87" corresp="urn:cts:greekLit:tlg0085.tlg005.perseus-grc2:87">πευθοῖ περίπεμπτα θυοσκεῖς;</l>
                 <l n="88" corresp="urn:cts:greekLit:tlg0085.tlg005.perseus-grc2:88">πάντων δὲ θεῶν τῶν ἀστυνόμων,</l>

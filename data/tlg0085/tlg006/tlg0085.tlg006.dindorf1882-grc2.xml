@@ -26,6 +26,9 @@
             <cRefPattern n="line" matchPattern="(\w+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div//tei:l[@n='$1'])">
                <p>This pointer pattern extracts lines</p>
             </cRefPattern>
+            <citeStructure match="/TEI/text/body" use="@n">
+               <citeStructure match="div//l" use="@n" unit="line"/>
+            </citeStructure>
          </refsDecl>
       </encodingDesc>
       <profileDesc>
@@ -35,11 +38,12 @@
          </langUsage>
       </profileDesc>
       <revisionDesc>
+         <change when="2026-12-20" who="Gregory Crane">Repaired TEI/CTS structure while preserving Dindorf's edition as the authority: no Dindorf line number, colometry, wording, or speaker attribution was changed. Added CTS URN and language attributes to text/body, added a modern line-level citeStructure keyed only to Dindorf's l/@n (while retaining the legacy cRefPattern), and left Smyth @corresp values as secondary alignment metadata.</change>
          <change when="2026-12-15" who="Gregory Crane">Harmonized source and CTS metadata to identify this Greek text as a page-image-reviewed, manually corrected transcription rather than an OCR draft.</change>
          <change when="2026-12-13" who="Gregory Crane">Completed page-image review of Dindorf's 1882 Choephoroe with Qwen4 Max as a vision-language assistant; applied 154 reviewer-approved readings and retained the existing XML in 56 cases. The printed page images remained authoritative.</change><change when="2026-08-14" who="Gregory Crane">Standardized Dindorf's 1882 fifth corrected edition in TEI/EpiDoc format (URN: urn:cts:greekLit:tlg0085.tlg006.dindorf1882-grc2).</change></revisionDesc>
    </teiHeader>
 
-    <text xml:lang="grc"><front><div type="textpart" subtype="dramatis-personae" xml:lang="grc"><head>Τὰ τοῦ δράματος πρόσωπα</head><list type="cast"><item xml:id="orestes"><persName role="speaker">Ὀρέστης</persName></item><item xml:id="choros"><persName role="speaker">Χορός</persName></item><item xml:id="elektra"><persName role="speaker">Ἠλέκτρα</persName></item><item xml:id="trophos"><persName role="speaker">Τροφός</persName></item><item xml:id="klytaimnestra"><persName role="speaker">Κλυταιμνήστρα</persName></item><item xml:id="aigisthos"><persName role="speaker">Αἴγισθος</persName></item><item xml:id="oiketes"><persName role="speaker">Οἰκέτης</persName></item><item xml:id="pylades"><persName role="speaker">Πυλάδης</persName></item></list></div></front><body xml:base="urn:cts:greekLit:tlg0085.tlg006.dindorf1882-grc2"><div type="edition" n="urn:cts:greekLit:tlg0085.tlg006.dindorf1882-grc2" xml:lang="grc">
+    <text xml:lang="grc" xml:base="urn:cts:greekLit:tlg0085.tlg006.dindorf1882-grc2"><front><div type="textpart" subtype="dramatis-personae" xml:lang="grc"><head>Τὰ τοῦ δράματος πρόσωπα</head><list type="cast"><item xml:id="orestes"><persName role="speaker">Ὀρέστης</persName></item><item xml:id="choros"><persName role="speaker">Χορός</persName></item><item xml:id="elektra"><persName role="speaker">Ἠλέκτρα</persName></item><item xml:id="trophos"><persName role="speaker">Τροφός</persName></item><item xml:id="klytaimnestra"><persName role="speaker">Κλυταιμνήστρα</persName></item><item xml:id="aigisthos"><persName role="speaker">Αἴγισθος</persName></item><item xml:id="oiketes"><persName role="speaker">Οἰκέτης</persName></item><item xml:id="pylades"><persName role="speaker">Πυλάδης</persName></item></list></div></front><body n="urn:cts:greekLit:tlg0085.tlg006.dindorf1882-grc2" xml:lang="grc"><div type="edition" n="urn:cts:greekLit:tlg0085.tlg006.dindorf1882-grc2" xml:lang="grc">
             <pb n="215"/>
                 
                 <head type="work-title">Χ Ο Η Φ Ο Ρ Ο Ι.</head><milestone unit="card" n="1" resp="Smyth"/><sp>
