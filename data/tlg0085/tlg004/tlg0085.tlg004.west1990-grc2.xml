@@ -1,0 +1,1731 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<?xml-model href="https://epidoc.stoa.org/schema/latest/tei-epidoc.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader xml:lang="eng">
+    <fileDesc>
+      <titleStmt>
+        <title xml:lang="grc">Ἑπτὰ ἐπὶ Θήβας</title>
+        <title type="sub">Human-reviewed transcription of West's text</title>
+        <author>Aeschylus</author>
+        <editor xml:id="west">Martin L. West</editor>
+        <sponsor>Perseus Project, Tufts University</sponsor>
+        <principal>Gregory Crane</principal>
+        <respStmt>
+          <resp>Page-image review and editorial adjudication</resp>
+          <name xml:id="gcrane">Gregory Crane</name>
+        </respStmt>
+        <respStmt>
+          <resp>Independent visual transcription witness</resp>
+          <name xml:id="qwen4">Qwen 4 Max</name>
+        </respStmt>
+        <respStmt>
+          <resp>Independent visual transcription witness</resp>
+          <name xml:id="astra">OpenAI Astra</name>
+        </respStmt>
+        <respStmt>
+          <resp>Additional visual transcription witness</resp>
+          <name xml:id="deepseek">DeepSeek</name>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Perseus Project</publisher>
+        <pubPlace>Medford, MA</pubPlace>
+        <authority>Perseus Project</authority>
+        <availability>
+          <p>For scholarly use. Copyright status of the source edition has not been determined.</p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <biblStruct>
+          <monogr>
+            <author>Aeschylus</author>
+            <title xml:lang="lat">Aeschyli Tragoediae cum incerti poetae Prometheo</title>
+            <editor>Martin L. West</editor>
+            <imprint>
+              <pubPlace>Stutgardiae</pubPlace>
+              <publisher>B. G. Teubner</publisher>
+              <date when="1990">1990</date>
+            </imprint>
+            <biblScope unit="page" from="61" to="122">61–122</biblScope>
+            <biblScope unit="volume">I</biblScope>
+          </monogr>
+          <note>Transcribed from the supplied page images of West's edition.</note>
+        </biblStruct>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>West's printed pages, line numbers, speaker attributions, stanza labels, critical signs, and editorial supplements or deletions are preserved. Angle brackets are encoded as supplied, braces as editorial deletion, double square brackets as scribal deletion, and square brackets in papyrological matter as restoration of lost text. Half brackets are normalized to U+2E24/U+2E25 (⸤ ⸥).</p>
+        <p>The edition resolves 1074 reviewed printed rows: 734 Qwen/Astra agreements were accepted automatically, while 340 disagreements or structural cases were adjudicated by Gregory Crane against line images. DeepSeek was retained as a third witness but never overrode human review.</p>
+        <p>Smyth card milestones and line correspondences are transferred conservatively through the corrected Dindorf alignment. West's printed compound labels are made CTS-safe with underscores (for example 2–3 becomes 2_3); repeated labels for partial lines receive _I, _M, or _F while retaining the TEI part attribute.</p>
+      </editorialDecl>
+      <refsDecl n="CTS">
+        <cRefPattern n="line" matchPattern="(.+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@type='textpart' and @subtype='play']//tei:l[@n='$1'])">
+          <p>This pointer pattern extracts a verse line using West's line number.</p>
+        </cRefPattern>
+      </refsDecl>
+      <projectDesc>
+        <p>CTS edition: urn:cts:greekLit:tlg0085.tlg004.west1990-grc2.</p>
+      </projectDesc>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="grc">Ancient Greek</language>
+        <language ident="lat">Latin</language>
+        <language ident="eng">English</language>
+      </langUsage>
+    </profileDesc>
+    <revisionDesc>
+      <change when="2026-12-23" who="#gcrane">Created a complete West transcription from three independent visual witnesses and 340 human adjudications; encoded West's editorial signs and dramatic structure as TEI rather than literal OCR punctuation.</change>
+      <change when="2026-12-23" who="#gcrane">Inserted all 71 Smyth card milestones and 996 conservative line correspondences from the corrected Dindorf-to-Smyth alignment; left 55 lacunose or substantially divergent rows unaligned rather than assigning conjectural targets.</change>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="grc">
+    <body xml:base="urn:cts:greekLit:tlg0085.tlg004.west1990-grc2">
+      <div type="edition" n="urn:cts:greekLit:tlg0085.tlg004.west1990-grc2" xml:lang="grc">
+        <div type="textpart" subtype="hypothesis">
+          <pb n="61"/>
+          <ab type="hypothesis-row">Ὑπόθεσις</ab>
+          <ab type="hypothesis-row" n="1">ἡ μὲν σκηνὴ τοῦ δράματος ἐν Θήβαις ὑπόκειται· ὁ δὲ</ab>
+          <ab type="hypothesis-row" n="2">χορὸς ἐκ Θηβαίων ἐστὶ παρθένων. ἡ δὲ ὑπόθεσις στρατεία</ab>
+          <ab type="hypothesis-row" n="3">Ἀργείων πολιορκοῦσα Θηβαίους, τοὺς καὶ νικήσαντας,</ab>
+          <ab type="hypothesis-row" n="4">καὶ θάνατος Ἐτεοκλέους καὶ Πολυνείκους.</ab>
+          <ab type="hypothesis-row" n="5">ἐδιδάχθη ἐπὶ Θεαγενίδου Ὀλυμπιάδι οηʹ ⸤ἔτει αʹ⸥ (468/7).</ab>
+          <ab type="hypothesis-row" n="6">ἐνίκα ⸤Αἰσχύλος⸥ Λαΐωι, Οἰδίποδι, Ἑπτὰ ἐπὶ Θήβας, Σφιγ-</ab>
+          <ab type="hypothesis-row" n="7">γὶ σατυρικῆι· δεύτερος Ἀριστίας Περσεῖ, Ταντάλωι,</ab>
+          <ab type="hypothesis-row" n="8">Παλαισταῖς σατύροις τοῖς Πρατίνου <supplied reason="omitted" resp="#west">τοῦ</supplied> πατρός· τρίτος</ab>
+          <ab type="hypothesis-row" n="9">Πολυφράσμων Λυκουργείαι τετραλογίαι.</ab>
+          <pb n="62"/>
+          <ab type="hypothesis-row" n="10">τὰ τοῦ δράματος πρόσωπα</ab>
+          <ab type="hypothesis-row" n="11">Ἐτεοκλῆς Ἀντιγόνη</ab>
+          <ab type="hypothesis-row" n="12">ἄγγελος κατάσκοπος Ἰσμήνη</ab>
+          <ab type="hypothesis-row" n="13">χορὸς παρθένων κήρυξ</ab>
+        </div>
+        <div type="textpart" subtype="play" n="Ἑπτὰ ἐπὶ Θήβας">
+          <pb n="63"/>
+          <sp>
+            <speaker>ΕΤΕΟΚΛΗΣ</speaker>
+            <milestone unit="card" n="1" resp="Smyth"/>
+            <l n="1" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:1">Κάδμου πολῖται, χρὴ λέγειν τὰ καίρια,</l>
+            <l n="2" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:2">ὅστις φυλάσσει πρᾶγος ἐν πρύμνηι πόλε͜ως</l>
+            <l n="3" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:3">οἴακα νωμῶν, βλέφαρα μὴ κοιμῶν ὕπνωι.</l>
+            <l n="4" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:4">εἰ μὲν γὰρ εὖ πράξαιμεν, αἰτία θεοῦ·</l>
+            <l n="5" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:5">εἰ δ’ αὖθ’, ὃ μὴ γένοιτο, συμφορὰ τύχοι,</l>
+            <l n="6" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:6">Ἐτεοκλέης ἂν εἷς πολὺς κατὰ πτόλιν</l>
+            <l n="7" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:7">ὑμνοῖθ’ ὑπ’ ἀστῶν φροιμίοις πολυρρόθοις</l>
+            <l n="8" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:8">οἰμώγμασίν θ’· ὧν Ζεὺς ἀλεξητήριος</l>
+            <l n="9" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:9">ἐπώνυμος γένοιτο Καδμείων πόληι.</l>
+            <l n="10" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:10">ὑμᾶς δὲ χρὴ νῦν, καὶ τὸν ἐλλείποντ’ ἔτι</l>
+            <l n="11" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:11">ἥβης ἀκμαίας καὶ τὸν ἔξηβον χρόνωι</l>
+            <l n="12" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:12">βλαστημὸν ἀλδαίνοντα σώματος πολύν,</l>
+            <pb n="64"/>
+            <l n="13" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:13">ὥραν ἔχονθ᾽ ἕκαστον ὥς τι συμπρεπές</l>
+            <l n="14" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:14">πόληι τ᾽ ἀρήγειν καὶ θεῶν ἐγχωρίων</l>
+            <l n="15" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:15">βωμοῖσι, τιμὰς μὴ ᾽ξαλειφθῆναί ποτε,</l>
+            <l n="16" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:16">τέκνοις τε, Γῆι τε μητρί, φιλτάτηι τροφῶι·</l>
+            <l n="17" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:17">ἣ γὰρ νέους ἕρποντας εὐμενεῖ πέδωι,</l>
+            <l n="18" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:18">ἅπαντα πανδοκοῦσα παιδείας ὄτλον,</l>
+            <l n="19" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:19">ἐθρέψατ᾽ οἰκιστῆρας ἀσπιδηφόρους</l>
+            <l n="20" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:20">πιστοὺς ὅπως γένοισθε πρὸς χρέος τόδε.</l>
+            <l n="21" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:21">καὶ νῦν μὲν εἰς τόδ’ ἦμαρ εὖ ῥέπει θεός·</l>
+            <l n="22" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:22">χρόνον γὰρ ἤδη τόνδε πυργηρουμένοις</l>
+            <l n="23" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:23">καλῶς τὰ πλείω πόλεμος ἐκ θεῶν κυρεῖ·</l>
+            <l n="24" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:24">νῦν δ’ ὡς ὁ μάντις φησίν, οἰωνῶν βοτήρ,</l>
+            <l n="25" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:25">ἐν ὠσὶ νωμῶν καὶ φρεσὶν πυρὸς δίχα</l>
+            <l n="26" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:26">χρηστηρίους ὄρνιθας ἀψευδεῖ τέχνηι,</l>
+            <l n="27" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:27">οὗτος τοιῶνδε δεσπότης μαντευμάτων</l>
+            <l n="28" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:28">λέγει μεγίστην προσβολὴν Ἀχαιΐδα</l>
+            <l n="29" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:29">νυκτηγορεῖσθαι κἀπιβούλευσιν πόληι.</l>
+            <l n="30" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:30">ἀλλ᾽ εἴς τ᾽ ἐπάλξεις καὶ πύλας πυργωμάτων</l>
+            <l n="31" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:31">ὁρμᾶσθε πάντες, σοῦσθε σὺν παντευχίαι,</l>
+            <l n="32" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:32">πληροῦτε θωρακεῖα, κἀπὶ σέλμασιν</l>
+            <l n="33" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:33">πύργων στάθητε, καὶ πυλῶν ἐπ᾽ ἐξόδοις</l>
+            <l n="34" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:34">μίμνοντες εὖ θαρσεῖτε, μηδ᾽ ἐπηλύδων</l>
+            <l n="35" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:35">ταρβεῖτ᾽ ἄγαν ὅμιλον· εὖ τελεῖ θεός.</l>
+            <pb n="65"/>
+            <l n="36" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:36">σκοποὺς δὲ κἀγὼ καὶ κατοπτῆρας στρατοῦ</l>
+            <l n="37" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:37">ἔπεμψα, τοὺς πέποιθα μὴ ματᾶν ὁδῶι·</l>
+            <l n="38" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:38">καὶ τῶνδ’ ἀκούσας οὔ τι μὴ ληφθῶ δόλωι.</l>
+          </sp>
+          <sp>
+            <speaker>ΑΓΓΕΛΟΣ ΚΑΤΑΣΚΟΠΟΣ</speaker>
+            <milestone unit="card" n="39" resp="Smyth"/>
+            <l n="39" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:39">Ἐτεόκλεες, φέριστε Καδμείων ἄναξ,</l>
+            <l n="40" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:40">ἥκω σαφῆ τἀκεῖθεν ἐκ στρατοῦ φέρων·</l>
+            <l n="41" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:41">αὐτὸς κατόπτης δ’ εἴμ’ ἐγὼ τῶν πραγμάτων.</l>
+            <l n="42" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:42">ἄνδρες γὰρ ἑπτά, θούριοι λοχαγέται,</l>
+            <l n="43" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:43">ταυροσφαγοῦντες εἰς μελάνδετον σάκος</l>
+            <l n="44" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:44">καὶ θιγγάνοντες χερσὶ ταυρείου φόνου</l>
+            <l n="45" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:45">Ἄρη τ’ Ἐνυὼ καὶ φιλαίματον Φόβον</l>
+            <l n="46" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:46">ὡρκωμότησαν, ἢ πόληι κατασκαφὰς</l>
+            <l n="47" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:47">θέντες λαπάξειν ἄστυ Καδμείων βίαι</l>
+            <l n="48" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:48">ἢ γῆν θανόντες τήνδε φυράσειν φόνωι·</l>
+            <l n="49" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:49">μνημεῖά θ’ αὑτῶν τοῖς τεκοῦσιν εἰς δόμους</l>
+            <l n="50" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:50">πρὸς ἅρμ’ Ἀδράστου χερσὶν ἔστεφον, δάκρυ</l>
+            <l n="51" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:51">λείβοντες, οἶκτος δ’ οὔτις ἦν διὰ στόμα·</l>
+            <l n="52" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:52">σιδηρόφρων γὰρ θυμὸς ἀνδρείαι φλέγων</l>
+            <l n="53" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:53">ἔπνει λεόντων ὣς ἄρη δεδορκότων.</l>
+            <pb n="66"/>
+            <l n="54" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:54">καὶ τῶνδε πύστις οὐκ ὄκνωι χρονίζεται·</l>
+            <l n="55" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:55">κληρουμένους δ’ ἔλειπον, ὡς πάλωι λαχών</l>
+            <l n="56" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:56">ἕκαστος αὐτῶν πρὸς πύλας ἄγοι λόχον.</l>
+            <l n="57" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:57">πρὸς ταῦτ’ ἀρίστους ἄνδρας ἐκκρίτους πόλε͜ως</l>
+            <l n="58" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:58">πυλῶν ἐπ᾽ ἐξόδοισι τάγευσαι τάχος·</l>
+            <l n="59" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:59">ἐγγὺς γὰρ ἤδη πάνοπλος Ἀργείων στρατός</l>
+            <l n="60" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:60">χωρεῖ, κονίει, πεδία δ᾽ ἀργηστὴς ἀφρός</l>
+            <l n="61" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:61">χραίνει σταλαγμοῖς ἱππικῶν ἐκ πλευμόνων.</l>
+            <l n="62" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:62">σὺ δ᾽ ὥστε ναὸς κεδνὸς οἰακοστρόφος</l>
+            <l n="63" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:63">φάρξαι πόλισμα, πρὶν καταιγίσαι πνοάς</l>
+            <l n="64" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:64">Ἄρε͜ως· βοᾶι γὰρ κῦμα χερσαῖον στρατοῦ·</l>
+            <l n="65" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:65">καὶ τῶνδε καιρὸν ὅστις ὤκιστος λαβέ·</l>
+            <l n="66" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:66">κἀγὼ τὰ λοιπὰ πιστὸν ἡμεροσκόπον</l>
+            <l n="67" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:67">ὀφθαλμὸν ἕξω, καὶ σαφηνείαι λόγου</l>
+            <l n="68" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:68">εἰδὼς τὰ τῶν θύραθεν ἀβλαβὴς ἔσηι.</l>
+          </sp>
+          <sp>
+            <speaker>ΕΤ.</speaker>
+            <l n="69" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:69">ὦ Ζεῦ τε καὶ Γῆ καὶ πολισσοῦχοι θεοί</l>
+            <l n="70" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:70">Ἀρά τ᾽ Ἐρινὺς πατρὸς ἡ μεγασθενής,</l>
+            <l n="71" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:71">μή μοι πόλιν γε πρυμνόθεν πανώλεθρον</l>
+            <l n="72" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:72">ἐκθαμνίσητε δηιάλωτον Ἑλλάδος</l>
+            <l n="73" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:73"><del rend="braces" type="editorial" resp="#west">φθόγγον χέουσαν καὶ δόμους ἐφεστίους</del>·</l>
+            <pb n="67"/>
+            <l n="74" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:74">ἐλευθέραν δὲ γῆν τε καὶ Κάδμου πόλιν</l>
+            <l n="75" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:75">ζεύγλησι δουλίοισι μήποτε σχεθεῖν·</l>
+            <l n="76" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:76">γένεσθε δ᾽ ἀλκή· ξυνὰ δ᾽ ἐλπίζω λέγειν·</l>
+            <l n="77" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:77">πόλις γὰρ εὖ πράσσουσα δαίμονας τίει.</l>
+          </sp>
+          <sp>
+            <speaker>ΧΟΡΟΣ</speaker>
+            <milestone unit="card" n="78" resp="Smyth"/>
+            <l n="78" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:78"><supplied reason="omitted" resp="#west"> </supplied> θρέομαι φοβερὰ μεγάλ᾽ ἄχη·</l>
+            <l n="79" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:79">μεθεῖται στρατὸς στρατόπεδον λιπών·</l>
+            <l n="80" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:80">ῥεῖ πολὺς ὅδε λεὼς πρόδρομος ἱππότας·</l>
+            <l n="81" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:81">αἰθερία κόνῑς με πείθει φανεῖσ’,</l>
+            <l n="82" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:82">ἄναυδος σαφὴς ἔτυμος ἄγγελος.</l>
+            <l n="83">†ἐλεδεμνὰς†</l>
+            <pb n="68"/>
+            <l n="84">πεδί’ ὁπλόκτυπ’ ὠτὶ χρίμπτει βοάν·</l>
+            <l n="85" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:84">ποτᾶται, βρέμει δ’ ἀμαχέτου δίκαν</l>
+            <l n="86" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:85">ὕδατος ὀροτύπου.</l>
+            <l n="87" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:87">ἰὼ ἰὼ θεοὶ θεαί τ’, ὀρόμενον</l>
+            <l n="88" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:87">κακὸν ἀλεύσατε.</l>
+            <l n="89">βοᾶι <supplied reason="omitted" resp="#west">⏖ ⏑ ⏖</supplied> ὑπὲρ τειχέων·</l>
+            <l n="90">ὁ λεύκασπις ὄρνυται λαὸς εὐ-</l>
+            <l n="91" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:90">πρεπὴς ἐπὶ πόλιν διώκων <supplied reason="omitted" resp="#west">⏑ –</supplied>.</l>
+            <l n="92" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:91">τίς ἄρα ῥύσεται, τίς ἄρ’ ἐπαρκέσει</l>
+            <l n="93" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:91">θεῶν ἢ θεᾶν;</l>
+            <l n="95" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:93">πότερα δῆτ’ ἐγὼ <supplied reason="omitted" resp="#west">πάτρια</supplied> ποτιπέσω</l>
+            <l n="96" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:93">βρέτη δαιμόνων;</l>
+            <pb n="69"/>
+            <l n="97" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:96">ἰώ, μάκαρες εὔεδροι·</l>
+            <l n="98" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:97">ἀκμάζει βρετέ͜ων ἔχεσθαι· τί μέλλομεν ἀγάστονοι;</l>
+            <l n="100" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:100">ἀκούετ’ ἢ͜ οὐκ ἀκούετ’ ἀσπίδων κτύπον;</l>
+            <l n="101" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:101">πέπλων καὶ στεφέ͜ων <supplied reason="omitted" resp="#west">πότε</supplied> πότ’ εἰ μὴ νῦν</l>
+            <l n="102" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:101">ἀμφὶ λιταν<supplied reason="omitted" resp="#west">ὰ βαλεῖν χρείαν</supplied> ἕξομεν;</l>
+            <l n="103" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:103">κτύπον δέδορκα· πάταγος οὐχ ἑνὸς δορός.</l>
+            <l n="104" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:105">τί ῥέξεις; προδώσεις, παλαίχθων</l>
+            <l n="105" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:105">Ἄρης, γᾶν τεάν;</l>
+            <l n="106" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:106">ὦ χρυσοπήληξ δαῖμον, ἔπιδ’ ἔπιδε πόλιν</l>
+            <l n="107" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:107">ἅν ποτ’ εὐφιλήταν ἔθου.</l>
+            <milestone unit="stanza" n="str. 1"/>
+            <milestone unit="card" n="109" resp="Smyth"/>
+            <l n="108" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:109">θε͜οὶ πολιάοχοι χθονὸς †ἴθ’ ἴτε πάντες†·</l>
+            <l n="109" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:111">ἴδετε παρθένων</l>
+            <l n="110" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:111">ἱκέσιον λόχον δουλοσύνας ὕπερ.</l>
+            <l n="112" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:112">κῦμα περὶ πτόλιν δοχμολόφων ἀνδρῶν</l>
+            <pb n="70"/>
+            <l n="115" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:115">καχλάζει πνοαῖς Ἄρεος ὀρόμενον.</l>
+            <l n="116" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:116">ἀλλ’ ὦ Ζεῦ πάτερ, παντὸς ἔχων τέλος,</l>
+            <l n="117" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:117">πάντως ἄρηξον δαΐων ἅλωσιν.</l>
+            <l n="120" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:120">Ἀργέϊοι δὲ πόλισμα Κάδμου</l>
+            <l n="121" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:121">κυκλοῦνται· φόβος δ’ ἀρείων ὅπλων·</l>
+            <l corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:122">διάδετοι δὲ <supplied reason="omitted" resp="#west">–</supplied> γενυ̯ῶν ἱππίων</l>
+            <l corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:123">μινύρονται φόνον χαλινοί·</l>
+            <l n="125" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:124">ἑπτὰ δ’ ἀγήνορες πρέποντες στρατοῦ</l>
+            <l n="126" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:125">δορυσσοῖς σαγαῖς πύλαις ἑβδόμαις</l>
+            <l n="127" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:127">προσίστανται πάλωι λαχόντες.</l>
+            <milestone unit="stanza" n="ant. 1"/>
+            <milestone unit="card" n="128" resp="Smyth"/>
+            <l n="129" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:128">σύ τ’ ὦ Διογενὲς φιλόμαχον κράτος</l>
+            <l n="130" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:130">ῥυσίπολις γενοῦ</l>
+            <l n="131" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:130">Παλλάς, ὅ θ’ ἵππιος ποντομέδων ἄναξ</l>
+            <l corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:131">ἰχθυβόλωι <supplied reason="omitted" resp="#west">⏑ – ⏒ ⏔</supplied> μαχαναῖ <del rend="braces" type="editorial" resp="#west">Ποσειδᾶν</del>·</l>
+            <pb n="71"/>
+            <l n="135" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:132">ἐπίλυσιν φόβων, ἐπίλυσιν δίδου·</l>
+            <l corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:135">σύ τ’ Ἄ̄ρης †φεῦ φεῦ ἐπώνυμον Κάδμου†</l>
+            <l n="137" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:136">πόλιν φύλαξον κήδεσαί τ’ ἐναργῶς·</l>
+            <l n="140" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:140">καὶ Κύπρις, ἅτε γένους προμάτωρ,</l>
+            <l n="141" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:141">ἄλευσον· σέθεν γὰρ ἐξ αἵματος</l>
+            <l n="142" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:142">γεγόναμεν, λιταῖσι δέ σε θεοκλύτοις</l>
+            <l n="145" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:143">ἀϋτοῦσαι πελαζόμεσθα·</l>
+            <l n="146" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:145">καὶ σὺ Λύκει’ ἄναξ, Λύκειος γενοῦ</l>
+            <l n="147" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:147">στρατῶι δαΐωι <del rend="braces" type="editorial" resp="#west">στόνων ἀϋτᾶς</del>· σύ τ’ ὦ Λατογένει-</l>
+            <l>α κούρα, τόξον εὐτυκάζου. <del rend="braces" type="editorial" resp="#west">Ἄρτεμι φίλα</del></l>
+            <milestone unit="stanza" n="str. 2"/>
+            <l n="150">ἐέ· ἐέ·</l>
+            <milestone unit="card" n="149" resp="Smyth"/>
+            <l n="151" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:150">ὄτοβον ἁρμάτων ἀμφὶ πόλιν κλύω·</l>
+            <l n="152" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:151">ὦ πότνι’ Ἥρα·</l>
+            <l n="153" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:152">ἔλακον ἀξόνων βριθομένων χνόαι·</l>
+            <l n="154">Ἄρτεμι φίλα· <del rend="braces" type="editorial" resp="#west">ἒ ἒ ἒ ἒ·</del></l>
+            <pb n="72"/>
+            <l n="155">δορυτίνακτος <del rend="braces" type="editorial" resp="#west">δ’</del> αἰθὴρ ἐ⸥πιμαίνε⸤ται·</l>
+            <l n="156" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:156">τί πόλις ἄμμι πάσχει;⸥ τί γενήσετα⸤ι;</l>
+            <milestone unit="card" n="158" resp="Smyth"/>
+            <l n="157" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:157">ποῖ δ’ ἔτι τέλος ἐπάγε⸥ι θεός;</l>
+            <milestone unit="stanza" n="ant. 2"/>
+            <l n="158">ἐέ· ἐέ·</l>
+            <l n="159">ἀκροβόλος δ’ ἐπάλξε͡⸥ων λιθὰς ⸤ἔρχεται·</l>
+            <l n="160" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:159">ὦ φίλ’ Ἄπολλον·</l>
+            <l n="161" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:160">κόναβος ἐν πύλαις χαλκο⸥δέτων ⸤σακέ͜ων·</l>
+            <l n="162" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:161">†καὶ Διόθεν†</l>
+            <l n="163" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:162">πολεμόκραντον ἁγνὸν⸥ τέλος ἐν μ⸤άχαι,</l>
+            <l n="164" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:163">σύ τε μάκαιρ’ ἄνασσ’ Ὄ⸥γκα πρὸ πό⸤λεως,</l>
+            <l n="165" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:165">ἑπτάπυλον ἕδος ἐπιρρύου.</l>
+            <milestone unit="stanza" n="str. 3"/>
+            <milestone unit="card" n="166" resp="Smyth"/>
+            <l n="166" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:166">ἰὼ παναρκεῖς θεοί,</l>
+            <l n="167" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:167">ἰὼ τέλειοι τέλειαί τε γᾶς</l>
+            <l n="168" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:168">τᾶσδε πυργοφύλακες,</l>
+            <l n="169" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:169">πόλιν δορίπονον</l>
+            <l n="170" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:169">μὴ προδῶθ’ ἑτεροφώνωι στρατῶι·</l>
+            <pb n="73"/>
+            <l n="172" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:171">κλύετε παρθένων κλύετε πανδίκως</l>
+            <l n="173" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:171">χειροτόνους λιτάς.</l>
+            <milestone unit="stanza" n="ant. 3"/>
+            <milestone unit="card" n="174" resp="Smyth"/>
+            <l n="174" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:174">ἰὼ φίλοι δαίμονες,</l>
+            <l n="175" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:175">λυτήριοί <supplied reason="omitted" resp="#west">τ’</supplied> ἀμφιβάντες πόλιν</l>
+            <l n="176" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:176">δείξαθ’ ὡς φιλοπόλεις,</l>
+            <l n="177" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:177">μέλεσθέ θ’ ἱερῶν</l>
+            <l n="178" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:178">δαμίων, μελόμενοι δ’ ἀρήξατε·</l>
+            <l n="180" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:179">φιλοθύτων δέ τοι πόλεος ὀργίων</l>
+            <l n="181" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:179">μνήστορες ἔστέ μοι.</l>
+          </sp>
+          <sp>
+            <speaker>ΕΤ.</speaker>
+            <milestone unit="card" n="181" resp="Smyth"/>
+            <l n="182" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:181">ὑμᾶς ἐρωτῶ, θρέμματ’ οὐκ ἀνασχετά,</l>
+            <l n="183" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:182">ἦ ταῦτ’ ἄριστα καὶ πόληι σωτήρια</l>
+            <l n="184" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:183">στρατῶι τε θάρσος τῶιδε πυργηρουμένωι,</l>
+            <l n="185" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:185">βρέτη πεσούσας πρὸς πολισσούχων θεῶν</l>
+            <l n="186" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:186">αὔειν, λακάζειν, σωφρόνων μισήματα;</l>
+            <l n="187" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:187">μήτ’ ἐν κακοῖσι μήτ’ ἐν εὐεστοῖ φίληι</l>
+            <l n="188" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:188">ξύνοικος εἴην τῶι γυναικείωι γένει·</l>
+            <l n="189" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:189">κρατοῦσα μὲν γὰρ οὐχ ὁμιλητὸν θράσος,</l>
+            <l n="190" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:190">δείσασα δ’ οἴκωι καὶ πόληι πλέον κακόν.</l>
+            <l n="191" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:191">καὶ νῦν πολίταις τάσδε διαδρόμους φυγάς</l>
+            <l n="192" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:192">θεῖσαι διερροθήσατ’ ἄψυχον κάκην,</l>
+            <l n="193" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:193">τὰ τῶν θύραθεν δ’ ὡς ἄριστ’ ὀφέλλετε,</l>
+            <l n="194" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:194">αὐτοὶ δ’ ὑπ’ αὐτῶν ἔνδοθεν πορθούμεθα.</l>
+            <pb n="74"/>
+            <l n="195">τοιαῦτά τἂν γυναιξὶ συνναίων ἔχοις.</l>
+            <l n="196" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:196">κεἰ μή τις ἀρχῆς τῆς ἐμῆς ἀκούσεται,</l>
+            <l n="197" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:197">ἀνὴρ γυνή τε χὤτι τῶν μεταίχμιον,</l>
+            <l n="198" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:198">ψῆφος κατ’ αὐτῶν ὀλεθρία βουλεύσεται,</l>
+            <l n="199" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:199">λευστῆρα δήμου δ’ οὔ τι μὴ φύγηι μόρον.</l>
+            <l n="200" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:200">μέλει γὰρ ἀνδρί, μὴ γυνὴ βουλευέτω,</l>
+            <l n="201" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:201">τἄξωθεν· ἔνδον δ’ οὖσα μὴ βλάβην τίθει.</l>
+            <l n="202" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:202">ἤκουσας, ἢ‿οὐκ ἤκουσας; ἢ κωφῆι λέγω;</l>
+          </sp>
+          <sp>
+            <speaker>ΧΟ.</speaker>
+            <milestone unit="stanza" n="str. 1"/>
+            <milestone unit="card" n="203" resp="Smyth"/>
+            <l n="203" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:203">ὦ φίλον Οἰδίπου τέκος, ἔδεισ’ ἀκού-</l>
+            <l n="204" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:204">σασα τὸν ἁρματόκτυπον ὄτοβον ὄτοβον,</l>
+            <l n="205" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:205">ὅτε τε σύριγγες ἔκλαγξαν ἑλίτ’ροχοι,</l>
+            <l n="206" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:206">ἱππικῶν τ’ ἄπυεν</l>
+            <l n="207" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:206">πηδαλίων διαστόμια, πυριγενετᾶν χαλινῶν.</l>
+          </sp>
+          <sp>
+            <speaker>ΕΤ.</speaker>
+            <l n="208" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:208">τί οὖν; ὁ ναύτης ἆρα μὴ ’ς πρῶιραν φυγών</l>
+            <l n="209" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:209">πρύμνηθεν ηὗρε μηχανὴν σωτηρίας</l>
+            <l n="210" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:210">νεὼς καμούσης ποντίωι πρὸς κύματι;</l>
+            <pb n="75"/>
+          </sp>
+          <sp>
+            <speaker>ΧΟ.</speaker>
+            <milestone unit="stanza" n="ant. 1"/>
+            <milestone unit="card" n="211" resp="Smyth"/>
+            <l n="211" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:211">ἀλλ᾽ ἐπὶ δαιμόνων πρόδρομος ἦλθον ἀρ-</l>
+            <l n="212" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:212">χαῖα βρέτη, θεοῖσι πίσυνος, νιφάδος</l>
+            <l n="213" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:213">ὅτ᾽ ὀλοᾶς νειφομένας βρόμος ἐν πύλαις·</l>
+            <l n="214" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:214">δὴ τότ’ ἤρθην φόβωι</l>
+            <l n="215" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:215">πρὸς μακάρων λιτάς, πόλεος ἵν᾽ ὑπερέχοιεν ἀλκάν.</l>
+            <l n="216" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:216">πύργον στέγειν εὔχεσθε πολέμιον δόρυ;</l>
+          </sp>
+          <sp>
+            <speaker>ΕΤ.</speaker>
+            <l n="217" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:217">οὐκοῦν τάδ᾽ ἔσται πρὸς θεῶν· ἀλλ᾽ οὖν θεούς</l>
+            <l n="218" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:218">τοὺς τῆς ἁλούσης πόλεος ἐκλείπειν λόγος.</l>
+          </sp>
+          <sp>
+            <speaker>ΧΟ.</speaker>
+            <milestone unit="stanza" n="str. 2"/>
+            <milestone unit="card" n="219" resp="Smyth"/>
+            <l n="219" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:219">μήποτ᾽ ἐμὸν κατ᾽ αἰῶνα λίποι θεῶν</l>
+            <l n="220" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:220">ἅδε πανάγυρις, μηδ᾽ ἐπίδοιμι τάνδ᾽</l>
+            <l n="221" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:221">ἀστυδρομουμέναν πόλιν καὶ †στράτευμ᾽</l>
+            <l n="222" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:222">ἁπτόμενον† πυρὶ δαΐωι.</l>
+          </sp>
+          <sp>
+            <speaker>ΕΤ.</speaker>
+            <l n="223" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:223">μή μοι θεοὺς καλοῦσα βουλεύου κακῶς·</l>
+            <l n="224" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:224">Πειθαρχία γάρ ἐστι, τῆς Εὐπραξίας</l>
+            <l n="225" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:225">μήτηρ, γυνὴ Σωτῆρος· ὧδ᾽ ἔχει λόγος.</l>
+          </sp>
+          <sp>
+            <speaker>ΧΟ.</speaker>
+            <milestone unit="stanza" n="ant. 2"/>
+            <milestone unit="card" n="226" resp="Smyth"/>
+            <l n="226" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:226">ἔστι· θεοῦ δ᾽ ἔτ᾽ ἰσχὺς καθυπερτέρα·</l>
+            <l n="227" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:227">πολλάκι δ᾽ ἐν κακοῖσιν τὸν ἀμήχανον</l>
+            <pb n="76"/>
+            <l n="228" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:228">κἀκ χαλεπᾶς δύας ὕπερθ’ ὀμμάτων</l>
+            <l n="229" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:229">κριμναμενᾶν νεφελᾶν ὀρθοῖ.</l>
+          </sp>
+          <sp>
+            <speaker>ΕΤ.</speaker>
+            <l n="230" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:230">ἀνδρῶν τάδ’ ἐστί, σφάγια καὶ χρηστήρια</l>
+            <l n="231" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:231">θεοῖσιν ἔρδειν πολεμίων πειρωμένους·</l>
+            <l n="232" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:232">σὸν δ’ αὖ τὸ σιγᾶν καὶ μένειν εἴσω δόμων.</l>
+          </sp>
+          <sp>
+            <speaker>ΧΟ.</speaker>
+            <milestone unit="stanza" n="str. 3"/>
+            <milestone unit="card" n="233" resp="Smyth"/>
+            <l n="233" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:233">διὰ θεῶν πόλιν νεμόμεθ’ ἀδάματον,</l>
+            <l n="234" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:234">δυσμενέων δ’ ὄχλον πύργος ἀποστέγει.</l>
+            <l n="235" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:235">τίς τάδε νέμεσις στυγεῖ;</l>
+          </sp>
+          <sp>
+            <speaker>ΕΤ.</speaker>
+            <l n="236" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:236">οὔτοι φθονῶ σοι δαιμόνων τιμᾶν γένος·</l>
+            <l n="237" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:237">ἀλλ’ ὡς πολίτας μὴ κακοσπλάγχνους τιθῆις,</l>
+            <l n="238" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:238">εὔκηλος ἴσθι μηδ’ ἄγαν ὑπερφοβοῦ.</l>
+          </sp>
+          <sp>
+            <speaker>ΧΟ.</speaker>
+            <milestone unit="stanza" n="ant. 3"/>
+            <milestone unit="card" n="239" resp="Smyth"/>
+            <l n="239" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:239">ποτανὸν κλυοῦσα πάταγον ἅμ’ ἰᾶι</l>
+            <l n="240" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:240">ταρβοσύνωι φόβωι τάνδ’ ἐς ἀκρόπτολιν,</l>
+            <l n="241" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:241">τίμιον ἕδος, ἱκόμαν.</l>
+          </sp>
+          <sp>
+            <speaker>ΕΤ.</speaker>
+            <l n="242" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:242">μή νυν, ἐὰν θνήισκοντας ἢ τετρωμένους</l>
+            <l n="243" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:243">πύθησθε, κωκυτοῖσιν ἁρπαλίζετε·</l>
+            <l n="244" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:244">τούτωι γὰρ Ἄρης βόσκεται, φόνωι βροτῶν.</l>
+          </sp>
+          <sp>
+            <speaker>ΧΟ.</speaker>
+            <milestone unit="card" n="245" resp="Smyth"/>
+            <l n="245" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:245">καὶ μὴν ἀκούω γ’ ἱππικῶν φρυαγμάτων.</l>
+          </sp>
+          <sp>
+            <speaker>ΕΤ.</speaker>
+            <l n="246" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:246">μή νυν ἀκούουσ’ ἐμφανῶς ἄκου’ ἄγαν.</l>
+            <pb n="77"/>
+          </sp>
+          <sp>
+            <speaker>ΧΟ.</speaker>
+            <l n="247" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:247">στένει πόλισμα γῆθεν, ὡς κυκλουμένων.</l>
+          </sp>
+          <sp>
+            <speaker>ΕΤ.</speaker>
+            <l n="248" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:248">οὐκοῦν ἔμ’ ἀρκεῖ τῶνδε βουλεύειν πέρι.</l>
+          </sp>
+          <sp>
+            <speaker>ΧΟ.</speaker>
+            <l n="249" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:249">δέδοικ’· ἀραγμὸς δ’ ἐν πύλαις ὀφέλλεται.</l>
+          </sp>
+          <sp>
+            <speaker>ΕΤ.</speaker>
+            <l n="250" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:250">οὐ σῖγα μηδὲν τῶνδ’ ἐρεῖς κατὰ πτόλιν;</l>
+          </sp>
+          <sp>
+            <speaker>ΧΟ.</speaker>
+            <l n="251" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:251">ὦ ξυντέλεια, μὴ προδῶις πυργώματα.</l>
+          </sp>
+          <sp>
+            <speaker>ΕΤ.</speaker>
+            <l n="252" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:252">οὐκ εἰς φθόρον σιγῶσ’ ἀνασχήσηι τάδε;</l>
+          </sp>
+          <sp>
+            <speaker>ΧΟ.</speaker>
+            <l n="253" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:253">θεοὶ πολῖται, μή με δουλείας τυχεῖν.</l>
+          </sp>
+          <sp>
+            <speaker>ΕΤ.</speaker>
+            <l n="254" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:254">αὐτή σε δουλοῖς κἀμὲ καὶ πᾶσαν πόλιν.</l>
+          </sp>
+          <sp>
+            <speaker>ΧΟ.</speaker>
+            <l n="255" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:255">ὦ παγκρατὲς Ζεῦ, τρέψον εἰς ἐχθροὺς βέλος.</l>
+          </sp>
+          <sp>
+            <speaker>ΕΤ.</speaker>
+            <l n="256" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:256">ὦ Ζεῦ, γυναικῶν οἷον ὤπασας γένος.</l>
+          </sp>
+          <sp>
+            <speaker>ΧΟ.</speaker>
+            <l n="257" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:257">μοχθηρόν – ὥσπερ ἄνδρας ὧν ἁλῶι πόλις.</l>
+          </sp>
+          <sp>
+            <speaker>ΕΤ.</speaker>
+            <l n="258" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:258">παλινστομεῖς αὖ θιγγάνουσ’ ἀγαλμάτων;</l>
+          </sp>
+          <sp>
+            <speaker>ΧΟ.</speaker>
+            <l n="259" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:259">ἀψυχίαι γὰρ γλῶσσαν ἁρπάζει φόβος.</l>
+          </sp>
+          <sp>
+            <speaker>ΕΤ.</speaker>
+            <l n="260" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:260">αἰτουμένωι μοι κοῦφον εἰ δοίης τέλος.</l>
+          </sp>
+          <sp>
+            <speaker>ΧΟ.</speaker>
+            <l n="261" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:261">λέγοις ἂν ὡς τάχιστα, καὶ τάχ’ εἴσομαι.</l>
+          </sp>
+          <sp>
+            <speaker>ΕΤ.</speaker>
+            <l n="262" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:262">σίγησον ὦ τάλαινα, μὴ φίλους φόβει.</l>
+          </sp>
+          <sp>
+            <speaker>ΧΟ.</speaker>
+            <l n="263" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:263">σιγῶ. ξὺν ἄλλοις πείσομαι τὸ μόρσιμον.</l>
+          </sp>
+          <sp>
+            <speaker>ΕΤ.</speaker>
+            <l n="264" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:264">τοῦτ’ ἀντ’ ἐκείνων τοὔπος αἱροῦμαι σέθεν·</l>
+            <l n="265" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:265">καὶ πρός γε τούτοις ἐκτὸς οὖσ’ ἀγαλμάτων</l>
+            <l n="266" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:266">εὔχου τὰ κρείσσω, ξυμμάχους εἶναι θεούς·</l>
+            <l n="267" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:267">κἀμῶν ἀκούσασ’ εὐγμάτων ἔπειτα σύ</l>
+            <l n="268" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:268">ὀλολυγμὸν ἱερὸν εὐμενῆ παιώνισον,</l>
+            <pb n="78"/>
+            <l n="269" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:269">Ἑλληνικὸν νόμισμα θυστάδος βοῆς,</l>
+            <l n="270" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:270">θάρσος φίλοις, λύουσα πολέμιον φόβον.</l>
+            <l n="271" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:271">ἐγὼ δὲ χώρας τοῖς πολισσούχοις θεοῖς,</l>
+            <l n="272" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:272">πεδιονόμοις τε κἀγορᾶς ἐπισκόποις,</l>
+            <l n="273" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:273">Δίρκης τε πηγαῖς ὕδατί θ’ Ἱσμηνοῦ λέγω,</l>
+            <l n="274" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:274">εὖ ξυντυχόντων καὶ πόλε͜ως σεσωμένης</l>
+            <l n="275" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:275">μήλοισιν αἱμάσσοντας ἑστίας θεῶν</l>
+            <l n="276" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:276">
+              <del rend="braces" type="editorial" resp="#west">ταυροκτονοῦντας θε͜οῖσιν ὧδ’ ἐπεύχομαι</del>
+            </l>
+            <l n="277" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:277">θήσειν τρόπαια †πολεμίων δʼ ἐσθήμασι†</l>
+            <l n="278" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:278">λάφυρα δάιων δουρίπληχθ’ ἁγνοῖς δόμοις.</l>
+            <l n="278a" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:279">
+              <del rend="braces" type="editorial" resp="#west">στέψω πρὸ ναῶν πολεμίων δʼ ἐσθήματα</del>
+            </l>
+            <l n="279" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:280">τοιαῦτʼ ἐπεύχου μὴ φιλοστόνως θεοῖς,</l>
+            <l n="280" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:281">μηδʼ ἐν ματαίοις κἀγρίοις ποιφύγμασιν·</l>
+            <l n="281" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:282">οὐ γάρ τι μᾶλλον μὴ φύγηις τὸ μόρσιμον.</l>
+            <l n="282" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:283">ἐγὼ δέ γʼ ἄνδρας ἓξ ἐμοὶ ξὺν ἑβδόμωι</l>
+            <l n="283" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:284">ἀντηρέτας ἐχθροῖσι τὸν μέγαν τρόπον</l>
+            <l n="284" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:285">εἰς ἑπτατειχεῖς ἐξόδους τάξω μολών,</l>
+            <l n="285" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:286">πρὶν ἀγγέλους σπερχνούς τε καὶ ταχυρρόθους</l>
+            <l n="286" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:287">λόγους ἱκέσθαι καὶ φλέγειν χρείας ὕπο.</l>
+            <pb n="79"/>
+          </sp>
+          <sp>
+            <speaker>ΧΟ.</speaker>
+            <milestone unit="stanza" n="str. 1"/>
+            <milestone unit="card" n="288" resp="Smyth"/>
+            <l n="287" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:288">μέλει, φόβωι δ’ οὐχ ὑπνώσσει κέαρ·</l>
+            <l n="288" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:289">γείτονες δὲ καρδι̯ᾶς</l>
+            <l n="289" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:290">μέριμναι ζωπυροῦσι τάρβος</l>
+            <l n="290" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:292">τὸν ἀμφιτειχῆ λεών,</l>
+            <l n="291" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:292">δράκοντας ὥς τις τέκνων</l>
+            <l n="292_293" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:293">ὑπερδέδοικεν λεχαίων δυσευνάτορας</l>
+            <l n="293" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:294">πάντρομος πελειάς.</l>
+            <l n="295" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:295">τοὶ μὲν γὰρ ποτὶ πύργους</l>
+            <l n="296" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:296">πανδαμεὶ πανομιλεί</l>
+            <l n="297" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:297">στείχουσιν – τί γένωμαι; –</l>
+            <l n="298" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:298">τοὶ δ’ ἐπ’ ἀμφιβόλοισιν</l>
+            <l n="299" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:299">ἰάπτουσι πολίταις</l>
+            <l n="300" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:300">χερμάδ’ ὀκριόεσσαν.</l>
+            <l n="301" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:302">παντὶ τρόπωι, Δῑογενεῖς</l>
+            <l n="302" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:302">θεοί, πόλιν καὶ στρατὸν</l>
+            <l n="303" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:303">Καδμογενῆ ῥύεσθε.</l>
+            <milestone unit="stanza" n="ant. 1"/>
+            <milestone unit="card" n="304" resp="Smyth"/>
+            <l n="304" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:304">ποῖον δ’ ἀμείψεσθε γαίας πέδον</l>
+            <l n="305" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:305">τᾶσδ’ ἄρειον, ἐχθροῖς</l>
+            <pb n="80"/>
+            <l n="307" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:306">ἀφέντες τὰν βαθύχθον᾽ αἶαν</l>
+            <l n="308" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:307">ὕδωρ τε Διρκαῖον, εὐ-</l>
+            <l n="309">τραφέστατον πωμάτων</l>
+            <l n="310" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:310">ὅσων ἵησιν Ποσειδὰν ὁ γαιάοχος</l>
+            <l n="311" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:311">Τηθύος τε παῖδες;</l>
+            <l n="312" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:312">πρὸς τάδ᾽ ὦ πολιοῦχοι</l>
+            <l n="313" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:313">θεοὶ τοῖσι μὲν ἔξω</l>
+            <l n="314" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:314">πύργων ἀνδρολέτειραν</l>
+            <l n="315" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:315">κάκαν, ῥίψοπλον ἄταν,</l>
+            <l n="316" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:316">ἐμβαλόντες ἄροισθε</l>
+            <l n="317" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:317">κῦδος τοῖσδε πολίταις,</l>
+            <l n="318" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:318">καὶ πόλεως ῥύτορες <supplied reason="omitted" resp="#west">ἔστ᾽</supplied></l>
+            <l n="319" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:318">εὔεδροί τε στάθητ᾽</l>
+            <l n="320" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:320">ὀξυγόοις λιταῖσιν.</l>
+            <milestone unit="stanza" n="str. 2"/>
+            <milestone unit="card" n="321" resp="Smyth"/>
+            <l n="321" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:321">οἰκτρὸν γὰρ πόλιν ὧδ᾽ ὠγυγίαν</l>
+            <l n="322" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:322">Ἀΐδαι προϊάψαι, δορὸς ἄγ᾽ραν</l>
+            <l n="323" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:323">δουλίαν, ψαφαρᾶι σποδῶι</l>
+            <l n="324" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:324">ὑπ᾽ ἀνδρὸς Ἀχαιοῦ θεόθεν</l>
+            <l n="325" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:325">περθομέναν ἀτίμως,</l>
+            <l n="326" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:326">τὰς δὲ κεχειρωμένας ἄγεσθαι, ἐέ,</l>
+            <l n="327" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:327">νέ͜ας τε καὶ παλαιάς</l>
+            <pb n="81"/>
+            <l n="328" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:328">ἱππηδὸν πλοκάμων, περιρ-</l>
+            <l n="329" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:329">ρηγνυμένων φαρέ͜ων· βοᾶι δ’</l>
+            <l n="330" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:330">ἐκκενουμένα πόλις,</l>
+            <l n="331" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:331">λαΐδος ὀλλυμένας μειξοθρόου.</l>
+            <l n="332" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:332">βαρείας τοι τύχας προταρβῶ.</l>
+            <milestone unit="stanza" n="ant. 2"/>
+            <milestone unit="card" n="333" resp="Smyth"/>
+            <l n="333" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:333">κλαυτὸν δ’ ἀρτιτρόφους ὠμοδρόπους</l>
+            <l n="334" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:334">νομίμων προπάροιθεν διαμεῖψαι</l>
+            <l n="335" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:335">δωμάτων στυγερὰν ὁδόν·</l>
+            <l n="336" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:336">ἦ τὸν φθίμενον γὰρ προλέγω</l>
+            <l n="337" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:337">βέλτερα τῶνδε πράσσειν.</l>
+            <l n="338" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:338">πολλὰ γάρ, εὖτε πτόλις δαμασθῆι, ἐἕ,</l>
+            <l n="339" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:339">δυστυχῆ τε πράσσει·</l>
+            <l n="340" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:340">ἄλλος δ’ ἄλλον ἄγει, φονεύ-</l>
+            <l n="341" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:341">ει, τὰ δὲ πυρφορεῖ· καπνῶι</l>
+            <l n="342" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:342"><del rend="braces" type="editorial" resp="#west">δὲ</del> χραίνεται πόλισμ’ ἅπαν·</l>
+            <l n="343" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:343">μαινόμενος δ’ ἐπιπνεῖ λαοδάμας</l>
+            <l n="344" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:344">μιαίνων εὐσέβειαν Ἄ̄ρης.</l>
+            <pb n="82"/>
+            <milestone unit="stanza" n="str. 3"/>
+            <milestone unit="card" n="345" resp="Smyth"/>
+            <l n="345" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:345">κορκορυγαὶ δ’ ἀν’ ἄστυ, ποτὶ <del rend="braces" type="editorial" resp="#west">πτόλιν</del> δ’ ὁρκάνα</l>
+            <l n="346" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:346">πυργῶτις, πρὸς ἀνδρὸς δ᾽ ἀνὴρ</l>
+            <l n="347" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:346"><supplied reason="omitted" resp="#west">– ⏑</supplied> δορὶ καίνεται·</l>
+            <l n="348" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:348">βλαχαὶ δ᾽ αἱματόεσσαι</l>
+            <l n="349" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:349">τῶν ἐπιμαστιδίων</l>
+            <l n="350" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:350">ἀρτιτρεφεῖς βρέμονται.</l>
+            <l n="351" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:351">ἁρπαγαὶ δέ, διαδρομᾶν ὁμαίμονες·</l>
+            <l n="352" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:352">ξυμβολεῖ φέρων φέροντι</l>
+            <l n="353" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:353">καὶ κενὸς κενὸν καλεῖ</l>
+            <l n="354" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:354">ξύννομον θέλων ἔχειν,</l>
+            <l n="355" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:355">οὔτε μεῖον οὔτ᾽ ἴσον λελιμμένοι·</l>
+            <l n="356" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:356">τὰ δ᾽ ἐκ τῶνδ᾽ εἰκάσαι λόγος πάρα.</l>
+            <milestone unit="stanza" n="ant. 3"/>
+            <milestone unit="card" n="357" resp="Smyth"/>
+            <l n="357" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:357">παντοδαπὸς δὲ καρπὸς χαμάδις πεσὼν</l>
+            <l n="358" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:357">ἀλγύνει κυρήσας πικρῶν</l>
+            <l n="359">ὄμμα θαλαμηπόλων,</l>
+            <l n="360" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:360">πολλὰ δ᾽ ἀκριτόφυρτος</l>
+            <l n="361" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:361">γᾶς δόσις οὐτιδανοῖς</l>
+            <l n="362" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:362">ἐν ῥοθίοις φορεῖται.</l>
+            <pb n="83"/>
+            <milestone unit="stanza" n="str. 3"/>
+            <l n="363" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:363">δμωΐδες δὲ καινοπήμονες νέαι</l>
+            <l n="364" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:364">†τλήμονες εὐνὰν αἰχμάλωτον</l>
+            <l n="365" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:365">ἀνδρὸς εὐτυχοῦντος†, ὡς</l>
+            <l n="366" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:366">δυσμενοῦς ὑπερτέρου</l>
+            <l n="367" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:367">ἐλπίς ἐστι νύκτερον τέλος μολεῖν</l>
+            <l n="368" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:368">παγκλαύτων ἀλγέων ἐπίρροθον.</l>
+          </sp>
+          <sp>
+            <speaker>—</speaker>
+            <milestone unit="card" n="369" resp="Smyth"/>
+            <l n="369" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:369">ὅ τοι κατόπτης, ὡς ἐμοὶ δοκεῖ, στρατοῦ</l>
+            <l n="370" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:370">πευθώ τιν’ ἥμιν ὦ φίλαι νέαν φέρει,</l>
+            <l n="371" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:371">σπουδῆι διώκων πομπίμους χνόας ποδῶν.</l>
+            <l n="372" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:372">καὶ μὴν ἄναξ ὅδ’ αὐτὸς Οἰδίπου τόκος</l>
+            <l n="373" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:373">εἰς ἀρτίκολλον, ἀγγέλου λόγον μαθεῖν·</l>
+            <l n="374" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:374">σπουδὴ δὲ καὶ τοῦδ’ οὐκ ἀπαρτίζει πόδα.</l>
+          </sp>
+          <sp>
+            <speaker>ΑΓ.</speaker>
+            <milestone unit="stanza" n="ant. 3"/>
+            <l n="375" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:375">λέγοιμ’ ἂν εἰδὼς εὖ τὰ τῶν ἐναντίων,</l>
+            <l n="376" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:376">ὥς τ’ ἐν πύλαις ἕκαστος εἴληχεν πάλον.</l>
+            <l n="377" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:377">Τυδεὺς μὲν ἤδη πρὸς πύλησι Προιτίσιν</l>
+            <l n="378" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:378">βρέμει· πόρον δ’ Ἰσμηνὸν οὐκ ἐᾶι περᾶν</l>
+            <l n="379" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:379">ὁ μάντις· οὐ γὰρ σφάγια γίγνεται καλά.</l>
+            <l n="380" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:380">Τυδεὺς δὲ μαργῶν καὶ μάχης λελιμμένος</l>
+            <l n="381" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:381">μεσημβριναῖς κλαγγῆσιν ὡς δράκων βοᾶι·</l>
+            <pb n="84"/>
+            <l n="382" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:382">θείνει δ᾽ ὀνείδει μάντιν Οἰκλείδην σοφόν,</l>
+            <l n="383" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:383">σαίνειν μόρον τε καὶ μάχην ἀψυχίαι.</l>
+            <l n="384" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:384">τοιαῦτ’ ἀϋτῶν τρεῖς κατασκίους λόφους</l>
+            <l n="385" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:385">σείει, κράνους χαίτωμ᾽, ὑπ᾽ ἀσπίδος δὲ τῶι</l>
+            <l n="386" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:386">χαλκήλατοι κλάζουσι κώδωνες φόβον·</l>
+            <l n="387" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:387">ἔχει δ᾽ ὑπέρφρον σῆμ᾽ ἐπ᾽ ἀσπίδος τόδε,</l>
+            <l n="388" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:388">φλέγονθ᾽ ὑπ᾽ ἄστροις οὐρανὸν τετυγμένον·</l>
+            <l n="389" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:389">λαμπρὰ δὲ πανσέληνος ἐν μέσωι σάκει,</l>
+            <l n="390" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:390">πρέσβιστον ἄστρων, νυκτὸς ὀφθαλμός, πρέπει.</l>
+            <l n="391" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:391">τοιαῦτ᾽ ἀλύων ταῖς ὑπερκόμποις σαγαῖς</l>
+            <l n="392" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:392">βοᾶι παρ᾽ ὄχθαις ποταμίαις, μάχης ἐρῶν,</l>
+            <l n="393" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:393">ἵππος χαλινῶν ὣς κατασθμαίνων μένει,</l>
+            <l n="394" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:394">ὅστις βοὴν σάλπιγγος ὁρμαίνει μένων.</l>
+            <l n="395" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:395">τίν᾽ ἀντιτάξεις τῶιδε; τίς Προίτου πυλῶν</l>
+            <l n="396" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:396">κλήιθρων λυθέντων προστατεῖν φερέγγυος;</l>
+          </sp>
+          <sp>
+            <speaker>ΕΤ.</speaker>
+            <l n="397" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:397">κόσμον μὲν ἀνδρὸς οὔτιν᾽ ἂν τρέσαιμ᾽ ἐγώ,</l>
+            <l n="398" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:398">οὐδ᾽ ἑλκοποιὰ γίγνεται τὰ σήματα·</l>
+            <l n="399" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:399">λόφοι δὲ κώδων τ᾽ οὐ δάκνουσ᾽ ἄνευ δορός.</l>
+            <l n="400" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:400">καὶ νύκτα ταύτην ἣν λέγεις ἐπ᾽ ἀσπίδος</l>
+            <l n="401" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:401">ἄστροισι μαρμαίρουσαν οὐρανοῦ κυρεῖν,</l>
+            <l n="402" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:402">τάχ’ ἂν γένοιτο μάντις ἁνοία τινί.</l>
+            <pb n="85"/>
+            <l n="403" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:403">εἰ γὰρ θανόντι νὺξ ἐπ’ ὄμμασιν πέσοι,</l>
+            <l n="404" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:404">τῶι τοι φέροντι σῆμ’ ὑπέρκομπον τόδε</l>
+            <l n="405" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:405">γένοιτ’ ἂν ὀρθῶς ἐνδίκως τ’ ἐπώνυμον,</l>
+            <l n="406" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:406">καὐτὸς κατ’ αὐτοῦ τήνδ’ ὕβριν μαντεύσεται.</l>
+            <l n="407" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:407">ἐγὼ δὲ Τυδεῖ κεδνὸν Ἀστακοῦ τόκον</l>
+            <l n="408" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:408">τῶνδ’ ἀντιτάξω προστάτην πυλωμάτων,</l>
+            <l n="409" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:409">μάλ’ εὐγενῆ τε καὶ τὸν Αἰσχύνης θρόνον</l>
+            <l n="410" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:410">τιμῶντα καὶ στυγοῦνθ’ ὑπέρφρονας λόγους.</l>
+            <l n="411" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:411">αἰσχρῶν γὰρ ἀργός, μὴ κακὸς δ’ εἶναι φιλεῖ.</l>
+            <l n="412" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:412">σπαρτῶν δ’ ἀπ’ ἀνδρῶν, ὧν Ἄρης ἐφείσατο,</l>
+            <l n="413" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:413">ῥίζωμ’ ἀνεῖται, κάρτα δ’ ἔστ’ ἐγχώριος,</l>
+            <l n="414" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:414">Μελάνιππος· ἔργον δ’ ἐν κύβοις Ἄρης κρινεῖ·</l>
+            <l n="415" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:415">Δίκη δ’ ὁμαίμων κάρτά νιν προστέλλεται</l>
+            <l n="416" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:416">εἴργειν τεκούσηι μητρὶ πολέμιον δόρυ.</l>
+          </sp>
+          <sp>
+            <speaker>ΧΟ.</speaker>
+            <milestone unit="stanza" n="str. 1"/>
+            <milestone unit="card" n="417" resp="Smyth"/>
+            <l n="417" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:417">τὸν ἁμόν νυν ἀντίπαλον εὐτυχεῖν</l>
+            <l n="418" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:418">θεοὶ δοῖεν, ὡς δικαίως πόλε͜ως</l>
+            <l n="419" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:419">πρόμαχος ὄρνυται· τρέμω δ’ αἱματη-</l>
+            <l n="420" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:420">φόρους μόρους ὑπὲρ φίλων</l>
+            <l n="421" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:420">ὀλομένων ἰδέσθαι.</l>
+          </sp>
+          <sp>
+            <speaker>ΑΓ.</speaker>
+            <milestone unit="card" n="422" resp="Smyth"/>
+            <l n="422" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:422">τούτωι μὲν οὕτως εὐτυχεῖν δοῖεν θεοί.</l>
+            <l n="423" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:423">Καπανεὺς δ’ ἐπ’ Ἠλέκτρασιν εἴληχεν πύλαις·</l>
+            <l n="424" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:424">γίγας ὅδ’ ἄλλος, τοῦ πάρος λελεγμένου</l>
+            <pb n="86"/>
+            <l n="425" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:425">μείζων, ὁ κόμπος δ’ οὐ κατ’ ἄνθρωπον φρονεῖ·</l>
+            <l n="426" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:426">
+              <del rend="braces" type="editorial" resp="#west">πύργοις δ᾽ ἀπειλεῖ δείν᾽, ἃ μὴ κραίνοι τύχη·</del>
+            </l>
+            <l n="427" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:427">θεοῦ τε γὰρ θέλοντος ἐκπέρσειν πόλιν</l>
+            <l n="428" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:428">καὶ μὴ θέλοντός φησιν, οὐδὲ τὴν Διός</l>
+            <l n="429" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:429">ἔριν πέδοι σκήψασαν ἐμποδὼν σχεθεῖν·</l>
+            <l n="430" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:430">τὰς δ᾽ ἀστραπάς τε καὶ κεραυνίους βολάς</l>
+            <l n="431" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:431">μεσημβρινοῖσι θάλπεσιν προσήικασεν.</l>
+            <l n="432" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:432">ἔχει δὲ σῆμα γυμνὸν ἄνδρα πυρφόρον,</l>
+            <l n="433" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:433">φλέγει δὲ λαμπὰς διὰ χερῶν ὡπλισμένη·</l>
+            <l n="434" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:434">χρυσοῖς δὲ φωνεῖ γράμμασιν “πρήσω πόλιν”.</l>
+            <l n="435" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:435">τοιῶιδε φωτί, πέμπε, τίς ξυστήσεται,</l>
+            <l n="436" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:436">τίς ἄνδρα κομπάζοντα μὴ τρέσας μενεῖ;</l>
+          </sp>
+          <sp>
+            <speaker>ΕΤ.</speaker>
+            <l n="437" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:437">καὶ τῶιδε κέρδει κέρδος ἄλλο τίκτεται.</l>
+            <l n="438" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:438">τῶν τοι ματαίων ἀνδράσιν φρονημάτων</l>
+            <l n="439" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:439">ἡ γλῶσσ’ ἀληθὴς γίγνεται κατήγορος.</l>
+            <l n="440" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:440">Καπανεὺς δ’ ἀπειλεῖ δρᾶν παρεσκευασμένοις·</l>
+            <l n="441" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:441">θεοὺς ἀτίζων κἀπογυμνάζων στόμα</l>
+            <l n="442" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:442">χαρᾶι ματαίαι θνητὸς ὢν εἰς οὐρανόν</l>
+            <l n="443" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:443">πέμπει γεγωνὰ Ζηνὶ κυμαίνοντ᾽ ἔπη·</l>
+            <pb n="87"/>
+            <l n="444" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:444">πέποιθα δ᾽ αὐτῶι ξὺν δίκηι τὸν πυρφόρον</l>
+            <l n="445" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:445">ἥξειν κεραυνόν, οὐδὲν ἐξεικασμένον.</l>
+            <l n="446" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:446">
+              <del rend="braces" type="editorial" resp="#west">μεσημβρινοῖσι θάλπεσιν τοῖς ἡλίου.</del>
+            </l>
+            <l n="447" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:447">ἀνὴρ δ’ ἐπ’ αὐτῶι, κεἰ στόμαργός ἐστ’ ἄγαν,</l>
+            <l n="448" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:448">αἴθων τέτακται λῆμα, Πολυφόντου βία,</l>
+            <l n="449" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:449">φερέγγυον φρούρημα, προστατηρίας</l>
+            <l n="450" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:450">Ἀρτέμιδος εὐνοίαισι σύν τ᾽ ἄλλοις θεοῖς.</l>
+            <l n="451" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:451">λέγ᾽ ἄλλον ἄλλαις ἐν πύλαις εἰληχότα.</l>
+          </sp>
+          <sp>
+            <speaker>ΧΟ.</speaker>
+            <milestone unit="stanza" n="ant. 1"/>
+            <milestone unit="card" n="452" resp="Smyth"/>
+            <l n="452" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:452">ὄλοιθ᾽ ὃς πόληι μεγάλ᾽ ἐπεύχεται,</l>
+            <l n="453" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:453">κεραυνοῦ δέ νιν βέλος ἐπισχέθοι</l>
+            <l n="454" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:454">πρὶν ἐμὸν εἰσθορεῖν δόμον πωλικῶν θ᾽</l>
+            <l n="455">ἑδωλίων ὑπερκόπωι</l>
+            <l n="456" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:456">δορί ποτ᾽ ἐκλαπάξαι.</l>
+          </sp>
+          <sp>
+            <speaker>ΑΓ.</speaker>
+            <milestone unit="card" n="457" resp="Smyth"/>
+            <l n="457" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:457">
+              <del rend="braces" type="editorial" resp="#west">καὶ μὴν τὸν ἐντεῦθεν λαχόντα πρὸς πύλαις</del>
+            </l>
+            <l n="458" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:458">λέξω· τρίτωι γὰρ Ἐτεόκλωι τρίτος πάλος</l>
+            <l n="459" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:459">ἐξ ὑπτίου ’πήδησεν εὐχάλκου κράνους,</l>
+            <l n="460" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:460">πύλησι Νηΐστησι προσβαλεῖν λόχον.</l>
+            <pb n="88"/>
+            <l n="461" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:461">ἵππους δ’ ἐν ἀμπυκτῆρσιν ἐμβριμωμένας</l>
+            <l n="462" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:462">δινεῖ, θελούσας πρὸς πύλαις πεπτωκέναι·</l>
+            <l n="463" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:463">φιμοὶ δὲ συρίζουσι βάρβαρον τρόπον</l>
+            <l n="464" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:464">μυκτηροκόμποις πνεύμασιν πληρούμενοι.</l>
+            <l n="465" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:465">ἐσχημάτισται δ’ ἀσπὶς οὐ σμικρὸν τρόπον·</l>
+            <l n="466" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:466">ἀνὴρ δ’ ὁπλίτης κλίμακος προσαμβάσεις</l>
+            <l n="467" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:467">στείχει πρὸς ἐχθρῶν πύργον, ἐκπέρσαι θέλων·</l>
+            <l n="468" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:468">βοᾶι δὲ χοὖτος γραμμάτων ἐν ξυλλαβαῖς,</l>
+            <l n="469" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:469">ὡς οὐδ’ ἂν Ἄρης σφ’ ἐκβάλοι πυργωμάτων.</l>
+            <l n="470" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:470">καὶ τῶιδε φωτὶ πέμπε τὸν φερέγγυον</l>
+            <l n="471" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:471">πόλε͜ως ἀπείργειν τῆσδε δούλιον ζυγόν.</l>
+          </sp>
+          <sp>
+            <speaker>ΕΤ.</speaker>
+            <l n="472">
+              <del rend="braces" type="editorial" resp="#west">πέμποιμ’ ἂν ἤδη τόνδε, σὺν τύχηι δέ τωι·</del>
+            </l>
+            <l n="473">καὶ δὴ πέπεμπται, κόμπον ἐν χεροῖν ἔχων,</l>
+            <l n="474" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:474">Μεγαρεύς, Κρέοντος σπέρμα τοῦ σπαρτῶν γένους,</l>
+            <l n="475" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:475">ὃς οὔ τι μάργων ἱππικῶν φρυαγμάτων</l>
+            <l n="476" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:476">βρόμον φοβηθεὶς ἐκ πυλῶν χωρήσεται,</l>
+            <l n="477" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:477">ἀλλ’ ἢ θανὼν τροφεῖα πληρώσει χθονί</l>
+            <l n="478" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:478">ἢ καὶ δύ’ ἄνδρε καὶ πόλισμ’ ἐπ’ ἀσπίδος</l>
+            <l n="479" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:479">ἑλὼν λαφύροις δῶμα κοσμήσει πατρός.</l>
+            <l n="480" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:480">κόμπαζ’ ἐπ’ ἄλλωι, μηδέ μοι φθόνει λέγων.</l>
+            <pb n="89"/>
+          </sp>
+          <sp>
+            <speaker>ΧΟ.</speaker>
+            <milestone unit="stanza" n="str. 2"/>
+            <milestone unit="card" n="481" resp="Smyth"/>
+            <l n="481" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:481">ἐπεύχομαι δὴ σὲ μὲν εὐτυχεῖν, ἰὼ</l>
+            <l n="482" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:482">πρόμαχ’ ἐμῶν δόμων, τοῖσι δὲ δυστυχεῖν·</l>
+            <l n="483" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:483">ὡς δ’ ὑπέραυχα βάζουσιν ἐπὶ πτόληι</l>
+            <l n="484" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:484">μαινομέναι φρενί, τώς νιν</l>
+            <l n="485" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:485">Ζεὺς νεμέτωρ ἐπίδοι κοταίνων.</l>
+          </sp>
+          <sp>
+            <speaker>ΑΓ.</speaker>
+            <milestone unit="card" n="486" resp="Smyth"/>
+            <l n="486" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:486">τέταρτος ἄλλος γείτονας πύλας ἔχων</l>
+            <l n="487" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:487">Ὄγκας Ἀθάνας ξὺν βοῆι παρίσταται,</l>
+            <l n="488" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:488">Ἱππομέδοντος σχῆμα καὶ μέγας τύπος·</l>
+            <l n="489" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:489">ἅλω<supplied reason="omitted" resp="#west">ν</supplied> δὲ πολλήν, ἀσπίδος κύκλον λέγω,</l>
+            <l n="490" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:490">ἔφρῑξα δινήσαντος· οὐκ ἄλλως ἐρῶ.</l>
+            <l n="491" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:491">ὁ σηματουργὸς δ’ οὔ τις εὐτελὴς ἄρ’ ἦν,</l>
+            <l n="492" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:492">ὅστις τόδ’ ἔργον ὤπασεν πρὸς ἀσπίδι,</l>
+            <l n="493" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:493">Τυφῶν ἱέντα πυρπνόον διὰ στόμα</l>
+            <l n="494" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:494">λιγνὺν μέλαιναν, αἰόλην πυρὸς κάσιν·</l>
+            <l n="495" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:495">ὄφε͜ων δὲ πλεκτάνησι περίδρομον κύτος</l>
+            <l n="496" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:496">προσηδάφισται κοιλογάστορος κύκλου.</l>
+            <l n="497" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:497">αὐτὸς δ’ ἐπηλάλαξεν, ἔνθεος δ’ Ἄρει</l>
+            <l n="498" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:498">βακχᾶι πρὸς ἀλκὴν θυιὰς ὥς, φόβον βλέπ⸥ων.</l>
+            <pb n="90"/>
+            <l n="499" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:499">τοιοῦδε φωτὸς πεῖραν εὖ φυλακτέον·⸥</l>
+            <l n="500">Φόβος γὰρ ἤδη πρὸς πύλαις κομπάζεται.⸥</l>
+          </sp>
+          <sp>
+            <speaker>ΕΤ.</speaker>
+            <l n="501" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:501">πρῶτον μὲν Ὄγκα Παλλάς, ἥτ’ ἀγχί⸥πτολ⸤ι⸥ς</l>
+            <l n="502" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:502">πύλησι γείτων, ἀνδρὸς⸥ ἐχθαίρουσ’ ὕβριν</l>
+            <l n="503" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:503">εἴρξει, νεοσσῶν ὣς δράκοντα δύσχιμ⸥ον·</l>
+            <l n="504" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:504">Ὑπέρβιος δέ, κεδνὸς Οἴνοπος τόκος,</l>
+            <l n="505" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:505">ἀνὴρ κατ’ ἄνδρα τοῦτον ἡιρέθη, θέλων</l>
+            <l n="506" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:506">ἐξιστορῆσαι μοῖραν ἐν χρείαι τύχης,</l>
+            <l n="507" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:507">οὔτ’ εἶδος οὔτε θυμὸν οὐδ’ ὅπλων σχέσιν</l>
+            <l n="508" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:508">μωμητός. Ἑρμῆς δ’ εὐλόγως ξυνήγαγεν·</l>
+            <l n="509" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:509">ἐχθρὸς γὰρ ἀνὴρ ἀνδρὶ τῶι ξυστήσεται,</l>
+            <l n="510" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:510">ξυνοίσετον δὲ πολεμίους ἐπ’ ἀσπίδων</l>
+            <l n="511" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:511">θεούς· ὃ μὲν γὰρ πυρπνόον Τυφῶν ἔχει,</l>
+            <l n="512" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:512">Ὑπερβίωι δὲ Ζεὺς πατὴρ ἐπ’ ἀσπίδος</l>
+            <l n="513" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:513">σταδαῖος ἧσται, διὰ χερὸς βέλος φλέγων.</l>
+            <l n="514" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:514">
+              <del rend="braces" type="editorial" resp="#west">κοὔπώ τις εἶδε Ζῆνά που νικώμενον.</del>
+            </l>
+            <l n="515">τοιάδε μέν τοι προσφίλεια δαιμόνων·</l>
+            <l n="516">πρὸς τῶν κρατούντων δ’ ἐσμέν, οἳ δ’ ἡσσωμένων,</l>
+            <l n="517">εἰ Ζεύς γε Τυφῶ καρτερώτερος μάχηι·</l>
+            <l n="519">εἰκὸς δὲ πράξειν ἄνδρας ὧδ’ ἀντιστάτας,</l>
+            <l n="518">Ὑπερβίωι τε πρὸς λόγον τοῦ σήματος</l>
+            <l n="520">σωτὴρ γένοιτ’ ἂν Ζεὺς ἐπ’ ἀσπίδος τυχών.</l>
+            <pb n="91"/>
+          </sp>
+          <sp>
+            <speaker>ΧΟ.</speaker>
+            <milestone unit="stanza" n="ant. 2"/>
+            <milestone unit="card" n="521" resp="Smyth"/>
+            <l n="521" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:521">πέποιθά <supplied reason="omitted" resp="#west">τοι</supplied> τὸν Διὸς ἀντίτυπον ἔχοντ᾽</l>
+            <l n="522" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:522">ἄφιλον ἐν σάκει τοῦ χθονίου δέμας</l>
+            <l n="523" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:523">δαίμονος, ἐχθρὸν εἴκασμα βροτοῖς τε καὶ</l>
+            <l n="524" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:524">δαροβίοισι θεοῖσιν,</l>
+            <l n="525" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:525">πρόσθε πυλᾶν κεφαλὰν ἰάψειν.</l>
+          </sp>
+          <sp>
+            <speaker>ΑΓ.</speaker>
+            <milestone unit="card" n="526" resp="Smyth"/>
+            <l n="526" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:526">οὕτω γένοιτο. τὸν δὲ πέμπτον αὖ λέγω,</l>
+            <l n="527" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:527">πέμπτησι προσταχθέντα Βορραίαις πύλαις</l>
+            <l n="528" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:528">τύμβον κατ᾽ αὐτὸν Διογενοῦς Ἀμφίονος·</l>
+            <l n="529" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:529">ὄ⸤μνυσι δ’ αἰχμὴν ἣν ἔχει, μᾶλλον θεοῦ</l>
+            <l n="530" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:530">σ⸤έβειν πεποιθὼς ὀμμάτων θ’ ὑπέρτερον,</l>
+            <l n="531" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:531">ἦ μ⸤ὴν λαπάξειν ἄστυ Καδμείων βίαι.</l>
+            <l n="532" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:532">Ἄρε͜ως τόδ’ αὐδᾶι μητρὸς ἐξ ὀρεσκόου</l>
+            <l n="533" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:533">βλάστημ⸤α καλλίπρωιρον, ἀνδρόπαις ἀνήρ·</l>
+            <l n="534" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:534">στείχει δ’ ἴ⸤ουλος ἄρτι διὰ παρηΐδων,</l>
+            <l n="535" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:535">Ὥρας φυο⸤ύσης, ταρφὺς ἀντέλλουσα θρίξ·</l>
+            <l n="536" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:536">ὁ δ’ ὠμόν, ⸤οὔ τι παρθένων ἐπώνυμον</l>
+            <pb n="92"/>
+            <l n="537" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:537">φρόνημα, ⸤γοργὸν δ’ ὄμμ’ ἔχων, προσίσταται.</l>
+            <l n="538" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:538">οὐ μὴν ἀκ⸤όμπαστός γ’ ἐφίσταται πύλαις·</l>
+            <l n="539" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:539">τ⸥ὸ γὰρ πόλε͡⸤ως ὄνειδος ἐν χαλκηλάτωι</l>
+            <l n="540" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:540">σάκ⸥ει, κυκ⸤λωτῶι σώματος προβλήματι,</l>
+            <l n="541" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:541">Σφί⸥γγ’ ὠμ⸤όσιτον προσμεμηχανημένην</l>
+            <l n="542" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:542">γόμ⸥φοις ἐν⸤ώμα, λαμπρὸν ἔκκρουστον δέμας,</l>
+            <l n="543" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:543">φέρει δ’ ὑφ’ α⸤ὑτῆι φῶτα Καδμείων ἕνα,</l>
+            <l n="544" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:544">ὡς πλεῖστ’ ⸤ἐπ’ ἀνδρὶ τῶιδ’ ἰάπτεσθαι βέλη.</l>
+            <l n="545" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:545">ἐλθὼν δ’ ἔο⸤ικεν οὐ καπηλεύσειν μάχην,</l>
+            <l n="546">μακρᾶς κελ⸤εύθου δ’ οὐ καταισχυνεῖν πόρον,</l>
+            <l n="547">Παρθενοπ⸤αῖος Ἀρκάς. ὅδε τοιόσδ’, ἀνήρ</l>
+            <l n="548">μέτοικο⸤ς, Ἄργει δ’ ἐκτίνων καλὰς τροφάς</l>
+            <l n="549">πύργοις ⸤ἀπειλεῖ τοῖσδ’ ἃ μὴ κραίνοι θεός.</l>
+          </sp>
+          <sp>
+            <speaker>ΕΤ.</speaker>
+            <l n="550">εἰ γὰρ τ⸤ύχοιεν ὧν φρονοῦσι πρὸς θεῶν</l>
+            <l n="551" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:551">αὐτοῖ⸤ς ἐκείνοις ἀνοσίοις κομπάσμασιν·</l>
+            <l n="552">ἦ τἂν ⸤πανώλεις παγκάκως τ’ ὀλοίατο.</l>
+            <l n="553" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:553">ἔστιν δὲ καὶ τῶιδ᾽ ὃν λέγεις τὸν Ἀρκάδα</l>
+            <l n="554" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:554">ἀνὴρ ἄκομπος, χεὶρ δ᾽ ὁρᾶι τὸ δράσιμον,</l>
+            <l n="555" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:555">Ἄκτωρ, ἀδελφὸς τοῦ πάρος λελεγμένου·</l>
+            <l n="556" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:556">ὃς οὐκ ἐάσει γλῶσσαν ἐργμάτων ἄτερ</l>
+            <l n="557" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:557">εἴσω πυλῶν ῥέουσαν ἀλδαίνειν κακά,</l>
+            <pb n="93"/>
+            <l n="558" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:558">οὐδ᾽ εἰσαμεῖψαι θηρὸς ἐχθίστου δάκος</l>
+            <l n="559" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:559">
+              <del rend="braces" type="editorial" resp="#west">εἰκὼ φέροντα πολεμίας ἐπ᾽ ἀσπίδος</del>
+            </l>
+            <l n="560" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:560">ἔξωθεν εἴσω. τῶι φέροντι μέμψεται,</l>
+            <l n="561" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:561">πυκνοῦ κροτησμοῦ τυγχάνουσ᾽ ὑπὸ πτόλιν.</l>
+            <l n="562" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:562">θεῶν θελόντων τἂν ἀληθεύσαιμ᾽ ἐγώ.</l>
+          </sp>
+          <sp>
+            <speaker>ΧΟ.</speaker>
+            <milestone unit="stanza" n="str. 3"/>
+            <milestone unit="card" n="563" resp="Smyth"/>
+            <l n="563" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:563">ἱκνεῖται λόγος διὰ στηθέων,</l>
+            <l n="564" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:564">τριχὸς δ᾽ ὀρθίας πλόκαμος ἵσταται</l>
+            <l n="565" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:565">μεγάλα μεγαληγόρων κλυούσαι</l>
+            <l n="566" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:566">ἀνοσίων ἀνδρῶν· εἰ θεοὶ θεοί,</l>
+            <l n="567" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:567">τούσδ᾽ ὀλέσειαν ἐν γᾶι.</l>
+          </sp>
+          <sp>
+            <speaker>ΑΓ.</speaker>
+            <milestone unit="card" n="568" resp="Smyth"/>
+            <l n="568" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:568">ἕκτον λέγοιμ᾽ ἂν ἄνδρα σωφρονέστατον,</l>
+            <l n="569" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:569">ἀλκὴν ἄριστον μάντιν, Ἀμφιάρε͜ω βίαν·</l>
+            <l n="570" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:570">Ὁμολωΐσιν δὲ πρὸς πύλαις τεταγμένος</l>
+            <l n="571" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:571">κακοῖσι βάζει πολλὰ Τυδέως βίαν,</l>
+            <l n="572" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:572">τὸν ἀνδροφόντην, τὸν πόλε͜ως ταράκτορα,</l>
+            <l n="573" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:573">μέγιστον Ἄργει τῶν κακῶν διδάσκαλον,</l>
+            <l n="574" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:574">Ἐρινύος κλητῆρα, πρόσπολον Φόνου,</l>
+            <pb n="94"/>
+            <l n="575" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:575">κακῶν δ’ Ἀδράστωι τῶνδε βουλευτήριον·</l>
+            <l n="576" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:576">καὶ τὸν σὸν αὖθις †πρὸς μόραν ἀδελφεόν†,</l>
+            <l n="577" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:577">ἐξυπτιάζων ὄμμα, Πολυνείκους βίαν,</l>
+            <l n="578" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:578">δισσῆι τελευτῆι τοὔνομ’ ἐνδατούμενος</l>
+            <l n="579" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:579">καλεῖ· λέγει δὲ τοῦτ’ ἔπος διὰ στόμα·</l>
+            <l n="580" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:580">“ἦ τοῖον ἔργον καὶ θεοῖσι προσφιλές</l>
+            <l n="581" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:581">καλόν τ’ ἀκοῦσαι καὶ λέγειν μεθυστέροις,</l>
+            <l n="582" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:582">πόλιν πατρώιαν καὶ θεοὺς τοὺς ἐγγενεῖς</l>
+            <l n="583" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:583">πορθεῖν, στράτευμ’ ἐπακτὸν ἐμβεβληκότα;</l>
+            <l n="584" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:584">μητρός τε πηγὴν τίς κατασβέσει δίκη,</l>
+            <l n="585" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:585">πατρίς τε γαῖα σῆς ὑπὸ σπουδῆς δορί</l>
+            <l n="586" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:586">ἁλοῦσα πῶς σοι ξύμμαχος γενήσεται;</l>
+            <l n="587" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:587">ἔγωγε μὲν δὴ τήνδε πιανῶ χθόνα,</l>
+            <l n="588" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:588">μάντις κεκευθὼς πολεμίας ὑπὸ χθονός·</l>
+            <l n="589" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:589">μαχώμεθ’· οὐκ ἄτιμον ἐλπίζω μόρον.”</l>
+            <l n="590" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:590">τοιαῦθ’ ὁ μάντις ἀσπίδ’ εὔκηλος νέμων</l>
+            <pb n="95"/>
+            <l n="591" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:591">πάγχαλκον ηὔδα. σῆμα δ’ οὐκ ἐπῆν κύκλωι·</l>
+            <l n="592" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:592">οὐ γὰρ δοκεῖν ἄριστος ἀλλ᾽ εἶναι θέλει,</l>
+            <l n="593" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:593">βαθεῖαν ἄλοκα διὰ φρενὸς καρπούμενος,</l>
+            <l n="594" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:594">ἐξ ἧς τὰ κεδνὰ βλαστάνει βουλεύματα.</l>
+            <l n="595" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:595">τούτωι σοφούς τε κἀγαθοὺς ἀντηρέτας</l>
+            <l n="596" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:596">πέμπειν ἐπαινῶ· δεινός, ὃς θεοὺς σέβει.</l>
+          </sp>
+          <sp>
+            <speaker>ΕΤ.</speaker>
+            <l n="597" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:597">φεῦ τοῦ ξυναλλάσσοντος ὄρνιθος βροτοῖς</l>
+            <l n="598" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:598">δίκαιον ἄνδρα τοῖσι δυσσεβεστέροις.</l>
+            <l n="599" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:599">ἐν παντὶ πράγει δ’ ἔσθ’ ὁμιλίας κακῆς</l>
+            <l n="600" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:600">κάκιον οὐδέν, καρπὸς οὐ κομιστέος·</l>
+            <l n="601">
+              <del rend="braces" type="editorial" resp="#west">ἄτης ἄρουρα θάνατον ἐκκαρπίζεται.</del>
+            </l>
+            <l n="602" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:602">ἢ γὰρ ξυνεισβὰς πλοῖον εὐσεβὴς ἀνήρ</l>
+            <l n="603" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:603">ναύτησι θερμοῖς καὶ πανουργίαι τινί</l>
+            <l n="604" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:604">ὄλωλεν ἀνδρῶν ξὺν θεοπτύστωι γένει,</l>
+            <l n="605" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:605">ἢ ξὺν πολίταις ἀνδράσιν δίκαιος ὤν</l>
+            <l n="606" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:606">ἐχθροξένοις τε καὶ θεῶν ἀμνήμοσιν</l>
+            <pb n="96"/>
+            <l n="607">ταὐτοῦ κυρήσας ἐκδίκως ἀγρεύματος</l>
+            <l n="608" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:608">πληγεὶς θεοῦ μάστιγι παγκοίνωι δάμη.</l>
+            <l n="609" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:609">οὕτω δ’ ὁ μάντις, υἱὸν Οἰκλέους λέγω,</l>
+            <l n="610" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:610">σώφρων δίκαιος ἀγαθὸς εὐσεβὴς ἀνήρ,</l>
+            <l n="611" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:611">μέγας προφήτης, ἀνοσίοισι συμμιγείς</l>
+            <l n="612" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:612">θρασυστόμοισιν ἀνδράσιν βίαι φρενῶν</l>
+            <l n="613" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:613">τείνουσι πομπὴν τὴν μακρὰν πάλιν μολεῖν</l>
+            <l n="614" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:614">Διὸς θέλοντος ξυγκαθελκυσθήσεται.</l>
+            <l n="615" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:615">δοκῶ μὲν οὖν σφε μηδὲ προσβαλεῖν πύλαις,</l>
+            <l n="616" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:616">οὐχ ὡς ἄθυμον οὐδὲ λήματος κάκηι,</l>
+            <l n="617" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:617">ἀλλ’ οἶδεν ὥς σφε χρὴ τελευτῆσαι μάχηι,</l>
+            <l n="618" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:618">εἰ καρπὸς ἔσται θεσφάτοισι Λοξίου·</l>
+            <l n="619" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:619">φιλεῖ δὲ σιγᾶν ἢ λέγειν τὰ καίρια.</l>
+            <l n="620" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:620">ὅμως δ’ ἐπ’ αὐτῶι φῶτα, Λᾱσθένους βίαν,</l>
+            <l n="621" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:621">ἐχθρόξενον πυλωρὸν ἀντιτά⸥ξομεν·</l>
+            <l n="622" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:622">γέροντα τὸν νοῦν, σάρκα δ’ ἡβῶσαν⸥ φύε⸤ι·</l>
+            <l n="623">ποδῶκες ὄμμα· χεῖρα δ’ οὐ βραδύνετ⸥αι</l>
+            <l n="624" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:624">παρ’ ἀσπίδος γυμνωθὲν ἁρπ⸥άσαι δο⸤ρ⸥ί·</l>
+            <l n="625" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:625">θεοῦ δὲ δῶρόν ἐστιν εὐτυχεῖ⸥ν βροτούς.</l>
+            <pb n="97"/>
+          </sp>
+          <sp>
+            <speaker>ΧΟ.</speaker>
+            <milestone unit="stanza" n="ant. 3"/>
+            <milestone unit="card" n="626" resp="Smyth"/>
+            <l n="626" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:626">κλυόντες θεοὶ δικαί⸥ους λιτὰς</l>
+            <l n="627" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:627">ἁμετέρας τελεῖθ’, ὡς πό⸥λις εὐ⸤τυχ⸥ῆι,</l>
+            <l n="628" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:628">δορίπονα κάκ’ ἐκτρέποντες <supplied reason="omitted" resp="#west">εἰς</supplied> γᾶς</l>
+            <l n="629" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:629">ἐπιμόλους· πύργων δ’⸥ ἔκτοθεν ⸤βαλὼν</l>
+            <l n="630" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:630">Ζεύς σφε κάνοι κεραυ⸥νῶι.</l>
+          </sp>
+          <sp>
+            <speaker>ΑΓ.</speaker>
+            <milestone unit="card" n="631" resp="Smyth"/>
+            <l n="631" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:631">τὸν ἕβδομον δὴ τόνδ’ ἐφ’ ἑβδόμαις πύλ⸥αι⸤ς</l>
+            <l n="632" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:632">λέξω, τὸν αὐτοῦ σὸν κασίγνητον, πόληι⸥</l>
+            <l n="633" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:633">οἵας ἀρᾶται καὶ κατεύχεται τύχας ⸥</l>
+            <l n="634" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:634">
+              <del rend="braces" type="editorial" resp="#west">πύργοις ἐπεμβὰς κἀπιγηρυθεὶς χθον⸥ί</del>
+            </l>
+            <l n="635" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:635">ἁλώσιμον παιῶν’ ἐπεξιακ⸥χάσα⸤ς·</l>
+            <l n="636" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:636">σοὶ ξυμφέρεσθαι καὶ κταν⸥ὼ⸤ν⸥ θανεῖν ⸤πέ⸥λας</l>
+            <l n="637" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:637">ἢ ζῶντ’ ἀτιμαστῆρα τὼς ἀ⸥νδρηλάτην</l>
+            <l n="638" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:638">φυγῆι τὸν αὐτὸν τόνδε τείσ⸥ασθαι τρόπ⸤ο⸥ν.</l>
+            <l n="639" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:639">τοιαῦτ’ ἀϋτεῖ, καὶ θεοὺς γενεθλίους</l>
+            <l n="640" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:640">καλεῖ πατρώιας γῆς ἐποπτῆρας λιτῶν</l>
+            <l n="641" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:641">τῶν ὧν γενέσθαι πάγχυ Πολυνείκους βία.</l>
+            <pb n="98"/>
+            <l n="642" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:642">ἔχει δὲ καινοπηγὲς εὔκυκλον σάκος,</l>
+            <l n="643" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:643">διπλοῦν τε σῆμα προσμεμηχανημένον·</l>
+            <l n="644" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:644">χρυσήλατον γὰρ ἄνδρα τ⸥ευχ⸤ηστὴν ἰδεῖν</l>
+            <l n="645" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:645">ἄγει γυνή τις σωφρ⸥όν⸤ω⸥ς ἡγ⸤ουμένη·</l>
+            <l n="646" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:646">Δίκη δ’ ἄρ’ εἶναί φησ⸥ιν, ὡς τὰ γράμμα⸤τα</l>
+            <l n="647" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:647">λέγει, “κατάξω δ’ ἄνδ⸥ρα τόνδε, κα⸤ὶ⸥ πόλ⸤ιν</l>
+            <l n="648">ἕξει πατρώιαν δω⸥μάτων τ’ ἐπ⸤ι⸥στροφ⸤άς”.</l>
+            <l n="649">τοιαῦτ’ ἐκείνων ἐσ⸥τὶ τἀξευρήματα·</l>
+            <l n="650">σὺ δ’ αὐτὸς ἤδη γνῶ⸥θι τ⸤ί⸥να πέμπειν δοκεῖ·</l>
+            <l n="651" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:651">ὡς οὔποτ’ ἀνδρὶ τῶιδε⸥ κη⸤ρ⸥υκευμάτων</l>
+            <l n="652" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:652">μέμψηι· σὺ δ’ αὐτὸς γν⸥ῶθι ναυκληρεῖν πό⸤λιν.</l>
+          </sp>
+          <sp>
+            <speaker>ΕΤ.</speaker>
+            <l n="653" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:653">ὦ θεομανές τε καὶ⸥ θεῶν ⸤μ⸥έγα στύγος,</l>
+            <l n="654" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:654">ὦ πανδάκρυτον ἁμ⸥ὸν Οἰδίπου γένος·</l>
+            <l n="655" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:655">ὤιμοι, πατρὸς δὴ νῦ⸥ν ἀραὶ τελεσφόρο⸤ι.</l>
+            <l n="656" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:656">ἀλλ’ οὔτε κλαίειν οὔτ’⸥ ὀδύρεσθαι π⸤ρέπει,</l>
+            <l n="657" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:657">μὴ καὶ τεκνωθῆι δυσφορώτερος γόος.</l>
+            <l n="658" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:658">ἐπωνύμωι δὲ κάρτα, Πολυνείκει λέγω,</l>
+            <l n="659" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:659">τάχ᾽ εἰσόμεσθα τοὐπίσημ᾽ ὅποι τελεῖ,</l>
+            <l n="660" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:660">εἴ νιν κατάξει χρυσότευκτα γράμματα</l>
+            <pb n="99"/>
+            <l n="661" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:661">ἐπ᾽ ἀσπίδος φλύοντα σὺν φοίτωι φρενῶν.</l>
+            <l n="662" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:662">εἰ δ᾽ ἡ Διὸς παῖς παρθένος Δίκη παρῆν</l>
+            <l n="663" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:663">ἔργοις ἐκείνου καὶ φρεσίν, τάχ᾽ ἂν τόδ᾽ ἦν·</l>
+            <l n="664" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:664">ἀλλ᾽ οὔτέ νιν φυγόντα μητρόθεν σκότον</l>
+            <l n="665" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:665">οὔτ᾽ ἐν τροφῆσιν οὔτ᾽ ἐφηβήσαντά πω</l>
+            <l n="666" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:666">οὔτ᾽ ἐν γενείου ξυλλογῆι τριχώματος</l>
+            <l n="667" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:667">Δίκη προσεῖδε καὶ κατηξιώσατο·</l>
+            <l n="668" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:668">οὐδ᾽ ἐν πατρώιας μὴν χθονὸς κακουχίαι</l>
+            <l n="669" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:669">οἶμαί νιν αὐτῶι νῦν παραστατεῖν πέλας·</l>
+            <l n="670" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:670">ἦ δῆτ᾽ ἂν εἴη πανδίκως ψευδώνυμος</l>
+            <l n="671" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:671">Δίκη, ξυνοῦσα φωτὶ παντόλμωι φρένας.</l>
+            <l n="672" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:672">τούτοις πεποιθὼς εἶμι καὶ ξυστήσομαι</l>
+            <l n="673" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:673">αὐτός· τίς ἄλλος μᾶλλον ἐνδικώτερος;</l>
+            <l n="674">ἄρχοντί τ᾽ ἄρχων καὶ κασιγνήτωι κάσις,</l>
+            <l n="675">ἐχθρὸς ξὺν ἐχθρῶι στήσομαι. φέρ᾽ ὡς τάχος</l>
+            <l n="676">κνημῖδας, αἰχμῆς καὶ πτερῶν προβλήματα.</l>
+          </sp>
+          <sp>
+            <speaker>ΧΟ.</speaker>
+            <l n="677" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:677">μή, φίλτατ᾽ ἀνδρῶν, Οἰδίπου τέκος, γένηι</l>
+            <l n="678" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:678">ὀργὴν ὅμοιος τῶι κάκιστ᾽ αὐδωμένωι·</l>
+            <l n="679" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:679">ἀλλ᾽ ἄνδρας Ἀργείοισι Καδμείους ἅλις</l>
+            <l n="680" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:680">εἰς χεῖρας ἐλθεῖν· αἷμα γὰρ καθάρσιον·</l>
+            <l n="681" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:681">ἀνδροῖν δ᾽ ὁμαίμοιν θάνατος ὧδ᾽ αὐτοκτόνος,</l>
+            <l n="682" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:682">οὐκ ἔστι γῆρας τοῦδε τοῦ μιάσματος.</l>
+            <pb n="100"/>
+          </sp>
+          <sp>
+            <speaker>ΕΤ.</speaker>
+            <l n="683" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:683">εἴπερ κακὸν φέροι τις, αἰσχύνης ἄτερ</l>
+            <l n="684" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:684">ἔστω· μόνον γὰρ κέρδος ἐν τεθνηκόσιν·</l>
+            <l n="685" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:685">κακῶν δὲ καἰσχρῶν οὔτιν’ εὐκλείαν ἐρεῖς.</l>
+          </sp>
+          <sp>
+            <speaker>ΧΟ.</speaker>
+            <milestone unit="stanza" n="str. 1"/>
+            <milestone unit="card" n="686" resp="Smyth"/>
+            <l n="686" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:686">τί μέμονας τέκνον; μή τί σε θυμοπλη-</l>
+            <l n="687" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:687">θὴς δορίμαργος ἄτα φερέτω· κακοῦ δ’</l>
+            <l n="688" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:688">ἔκβαλ’ ἔρωτος ἀρχάν.</l>
+          </sp>
+          <sp>
+            <speaker>ΕΤ.</speaker>
+            <l n="689" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:689">ἐπεὶ τὸ πρᾶγμα κάρτ’ ἐπισπέρχει θεός,</l>
+            <l n="690" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:690">ἴτω κατ’ οὖρον, κῦμα Κωκυτοῦ λαχόν,</l>
+            <l n="691" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:691">Φοίβωι στυγηθὲν πᾶν τὸ Λαΐου γένος.</l>
+          </sp>
+          <sp>
+            <speaker>ΧΟ.</speaker>
+            <milestone unit="stanza" n="ant. 1"/>
+            <milestone unit="card" n="692" resp="Smyth"/>
+            <l n="692" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:692">ὠμοδακής σ’ ἄγαν ἵμερος ἐξοτρύ-</l>
+            <l n="693" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:693">νει πικρόκαρπον ἀνδροκτασίαν τελεῖν</l>
+            <l n="694" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:694">αἵματος οὐ θεμιστοῦ.</l>
+          </sp>
+          <sp>
+            <speaker>ΕΤ.</speaker>
+            <l n="695" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:695">φίλου γὰρ ἐχθρά μοι πατρὸς †τελεῖ† ἀρά</l>
+            <l n="696" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:696">ξηροῖς ἀκλαύτοις ὄμμασιν προσιζάνει,</l>
+            <l n="697" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:697">λέγουσα κέρδος πρότερον ὑστέρου μόρου.</l>
+          </sp>
+          <sp>
+            <speaker>ΧΟ.</speaker>
+            <milestone unit="stanza" n="str. 2"/>
+            <milestone unit="card" n="698" resp="Smyth"/>
+            <l n="698" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:698">ἀλλὰ σὺ μὴ ’ποτρύνου· κακὸς οὐ κεκλή-</l>
+            <l n="699" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:699">σηι βίον εὖ κυρήσας· μελάναιγις <del rend="braces" type="editorial" resp="#west">δ’</del> ἔξ-</l>
+            <l n="700" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:700">εισι δόμων Ἐρινύς, ὅταν ἐκ χερῶν</l>
+            <l n="701" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:701">θε͜οὶ θυσίαν δέχωνται.</l>
+            <pb n="101"/>
+          </sp>
+          <sp>
+            <speaker>ΕΤ.</speaker>
+            <l n="702" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:702">θεοῖς μὲν ἤδη πως παρημελήμεθα,</l>
+            <l n="703" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:703">χάρις δ’ ἀφ’ ἡμῶν ὀλομένων θαυμάζεται·</l>
+            <l n="704" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:704">τί οὖν ἔτ’ ἂν σαίνοιμεν ὀλέθριον μόρον;</l>
+          </sp>
+          <sp>
+            <speaker>ΧΟ.</speaker>
+            <milestone unit="stanza" n="ant. 2"/>
+            <milestone unit="card" n="705" resp="Smyth"/>
+            <l n="705" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:705">μίμν’ ὅτε σοι παρέστακεν, ἐπεὶ δαίμων</l>
+            <l n="706" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:706">λήματος ἂν τροπαίαι χρονίαι μεταλ-</l>
+            <l n="707" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:707">λακτὸς ἴσως ἂν ἔλθοι θελεμωτέρωι</l>
+            <l n="708" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:708">πνεύματι· νῦν δ’ ἔτι ζεῖ.</l>
+          </sp>
+          <sp>
+            <speaker>ΕΤ.</speaker>
+            <l n="709" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:709">ἐξέζεσεν γὰρ Οἰδίπου κατεύγματα·</l>
+            <l n="710" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:710">ἄγαν δ’ ἀληθεῖς ἐνυπνίων φαντασμάτων</l>
+            <l n="711" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:711">ὄψεις, πατρώιων χρημάτων δατήριοι.</l>
+          </sp>
+          <sp>
+            <speaker>ΧΟ.</speaker>
+            <milestone unit="card" n="712" resp="Smyth"/>
+            <l n="712" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:712">πείθου γυναιξί, καίπερ οὐ στέργων ὅμως.</l>
+          </sp>
+          <sp>
+            <speaker>ΕΤ.</speaker>
+            <l n="713" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:713">λέγοιτ’ ἂν ὧν ἄνη τις· οὐδὲ χρὴ μακράν.</l>
+          </sp>
+          <sp>
+            <speaker>ΧΟ.</speaker>
+            <l n="714" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:714">μὴ‿ἔλθηις ὁδοὺς σὺ τάσδ’ ἐφ’ ἑβδόμαις πύλαις.</l>
+          </sp>
+          <sp>
+            <speaker>ΕΤ.</speaker>
+            <l n="715" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:715">τεθηγμένον τοί μ’ οὐκ ἀπαμβλυνεῖς λόγωι.</l>
+          </sp>
+          <sp>
+            <speaker>ΧΟ.</speaker>
+            <l n="716" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:716">νίκην γε μέντοι καὶ κακὴν τιμᾶι θεός.</l>
+          </sp>
+          <sp>
+            <speaker>ΕΤ.</speaker>
+            <l n="717" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:717">οὐκ ἄνδρ’ ὁπλίτην τοῦτο χρὴ στέργειν ἔπος.</l>
+            <pb n="102"/>
+          </sp>
+          <sp>
+            <speaker>ΧΟ.</speaker>
+            <l n="718" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:718">ἀλλ᾽ αὐτάδελφον αἷμα δρέψασθαι θέλεις;</l>
+          </sp>
+          <sp>
+            <speaker>ΕΤ.</speaker>
+            <l n="719" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:719">θεῶν διδόντων οὐκ ἂν ἐκφύγοις κακά.</l>
+          </sp>
+          <sp>
+            <speaker>ΧΟ.</speaker>
+            <milestone unit="stanza" n="str. 1"/>
+            <milestone unit="card" n="720" resp="Smyth"/>
+            <l n="720" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:721">πέφρικα τὰν ὠλεσίοικον</l>
+            <l n="721" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:721">θεὸν οὐ θεοῖς ὁμοίαν,</l>
+            <l n="722" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:723">παναλαθῆ κακόμαντιν</l>
+            <l n="723" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:723">πατρὸς εὐκταίαν Ἐρινύν,</l>
+            <l n="724" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:725">τελέσαι τὰς περιθύμους</l>
+            <l n="725" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:725">κατάρας Οἰδιπόδα βλα-</l>
+            <l n="726" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:726">ψίφρονος· παιδολέτωρ δ᾽ ἔρις ἅδ᾽ ὀτρύνει.</l>
+            <milestone unit="stanza" n="ant. 1"/>
+            <milestone unit="card" n="727" resp="Smyth"/>
+            <l n="727" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:727">ξένος δὲ κλήρους ἐπινωμᾶι,</l>
+            <l n="728" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:727">Χάλυβος Σκυθᾶν ἄποικος,</l>
+            <l n="729" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:730">κτεάνων χρηματοδαίτας</l>
+            <l n="730" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:730">πικρός, ὠμόφρων Σίδαρος,</l>
+            <l n="731" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:731">χθόνα ναίειν διαπήλας</l>
+            <l n="732" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:731">ὁπόσαν καὶ φθιμένοισιν</l>
+            <l n="733" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:733">κατέχειν, τῶν μεγάλων πεδίων ἀμοίρους.</l>
+            <milestone unit="stanza" n="str. 2"/>
+            <milestone unit="card" n="734" resp="Smyth"/>
+            <l n="734" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:734">ἐπεὶ δ᾽ ἂν αὐτοκτόνως</l>
+            <l n="735" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:735">αὐτοδάϊκτοι θάνωσι καὶ γαῖα κόνῑς</l>
+            <l n="736" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:737">πίηι μελαμπᾱγὲς αἷμα φοίνιον,</l>
+            <pb n="103"/>
+            <l n="738" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:738">τίς ἂν καθαρμοὺς πόροι;</l>
+            <l n="739" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:739">τίς ἄν σφε λύσειεν; ὢ πόνοι δόμων</l>
+            <l n="740" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:740">νέοι παλαιοῖσι συμμιγεῖς κακοῖς.</l>
+            <milestone unit="stanza" n="ant. 2"/>
+            <milestone unit="card" n="742" resp="Smyth"/>
+            <l n="741" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:742">παλαιγενῆ γὰρ λέγω</l>
+            <l n="742" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:744">παρβασίαν ὠκύποινον, αἰῶνα δ᾽ εἰς τρίτον</l>
+            <l n="745" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:745">μένει<supplied reason="omitted" resp="#west">ν</supplied>, Ἀπόλλωνος εὖτε Λάϊος</l>
+            <l n="746" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:746">βίαι, τρὶς εἰπόντος ἐν</l>
+            <l n="747" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:747">μεσομφάλοις Πυθικοῖς χρηστηρίοις</l>
+            <l n="748" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:749">θνάισκοντα γέννας ἄτερ σώιζειν πόλιν,</l>
+            <milestone unit="stanza" n="str. 3"/>
+            <milestone unit="card" n="750" resp="Smyth"/>
+            <l n="750" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:750">κρατηθεὶς ἐκ φίλων ἀβουλιᾶν</l>
+            <l n="751" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:751">ἐγείνατο μὲν μόρον αὑτῶι</l>
+            <l n="752" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:753">πατροκτόνον Οἰδιπόδαν,</l>
+            <l n="753" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:753">ὅστε ματρὸς ἁγνάν</l>
+            <l n="754" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:754">σπείρας ἄρουραν ἵν᾽ ἐτράφη,</l>
+            <l n="755" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:755">ῥίζαν αἱματόεσσαν,</l>
+            <l n="756" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:756">ἔτλα· παράνοια συνᾶγε</l>
+            <l n="757" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:757">νυμφίους φρενώλης·</l>
+            <pb n="104"/>
+            <milestone unit="stanza" n="ant. 3"/>
+            <milestone unit="card" n="758" resp="Smyth"/>
+            <l n="758" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:758">κακῶν δ’ ὥσπερ θάλασσα κῦμ’ ἄγει</l>
+            <l n="759" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:759">τὸ μὲν πίτνον, ἄλλο δ’ ἀείρει</l>
+            <l n="760" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:760">τρίχαλον, ὃ καὶ περὶ πρύμ-</l>
+            <l n="761" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:760">ναν πόλε͜ως καχλάζει.</l>
+            <l n="762" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:762">μεταξὺ δ’ ἄλκαρ ὅδ’ ὀλίγωι</l>
+            <l n="763" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:763">τείνει πύργος ἐν εὔρει,</l>
+            <l n="764" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:764">δέδοικα δὲ σὺν βασιλεῦσι</l>
+            <l n="765" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:765">μὴ πόλις δαμασθῆι.</l>
+            <milestone unit="stanza" n="str. 4"/>
+            <milestone unit="card" n="766" resp="Smyth"/>
+            <l n="766" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:766">τελειᾶν γὰρ παλαιφάτων ἀρᾶν</l>
+            <l n="767" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:767">βαρεῖαι καταλλαγαί,</l>
+            <l n="768" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:768">τὰ δ’ ὀλο(ὰ) <del rend="braces" type="editorial" resp="#west">τελούμεν’</del> οὐ παρέρχεται·</l>
+            <l n="769" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:769">πρόπρυμνα δ’ ἐκβολὰν φέρει</l>
+            <l n="770" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:771">ἀνδρῶν ἀλφηστᾶν</l>
+            <l n="771" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:771">ὄλβος ἄγαν παχυνθείς.</l>
+            <milestone unit="stanza" n="ant. 4"/>
+            <milestone unit="card" n="772" resp="Smyth"/>
+            <l n="772" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:772">τίν’ ἀνδρῶν γὰρ τοσόνδ’ ἐθαύμασαν</l>
+            <l n="773" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:773">θεοί τε ξυνέστιοι <del rend="braces" type="editorial" resp="#west">πόλεως</del></l>
+            <l n="774" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:774">πολύβατός τ’ ἀγὼν βροτῶν,</l>
+            <pb n="105"/>
+            <l n="775" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:775">ὅσον τότ’ Οἰδίπουν τίον</l>
+            <l n="776" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:776">τὰν ἁρπαξάνδραν</l>
+            <l n="777" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:777">κῆρ’ ἀφελόντα χώρας;</l>
+            <milestone unit="stanza" n="str. 5"/>
+            <milestone unit="card" n="778" resp="Smyth"/>
+            <l n="778" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:778">ἐπεὶ δ’ ἀρτίφρων ἐγένετο</l>
+            <l n="779" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:779">μέλεος ἀθλίων γάμων,</l>
+            <l n="780" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:780">ἐπ’ ἄλγει δυσφορῶν</l>
+            <l n="781" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:781">μαινομέναι κραδίαι</l>
+            <l n="782" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:782">δίδυμ’ ἃ κάκ’ ἐτέλεσεν</l>
+            <l n="783" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:783">πατροφόνωι χερί, τῶν κρεισσοτέρων</l>
+            <l n="784" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:784">γνωμάτων ἐπλάγχθη,</l>
+            <milestone unit="stanza" n="ant. 5"/>
+            <milestone unit="card" n="785" resp="Smyth"/>
+            <l n="785" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:785">τέκνοις δ’ †ἀραίας† ἐφῆκεν</l>
+            <l n="786" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:786">ἐπίκοτος τροφᾶς, αἰαῖ,</l>
+            <l n="787" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:787">πικρογλώσσους ἀράς,</l>
+            <l n="788" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:788">καί σφε σιδαρονόμωι</l>
+            <l n="789" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:789">διὰ χερί ποτε λαχεῖν</l>
+            <l n="790" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:790">κτήματα· νῦν δὲ τρέω μὴ τελέσηι</l>
+            <l n="791" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:791">καμψίπους Ἐρινύς.</l>
+            <pb n="106"/>
+          </sp>
+          <sp>
+            <speaker>ΑΓ.</speaker>
+            <milestone unit="card" n="792" resp="Smyth"/>
+            <l n="792" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:792">θαρσεῖτε παῖδες †μητέρων† τεθραμμέναι·</l>
+            <l n="793" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:793">πόλις πέφευγεν ἥδε δούλιον ζυγόν.</l>
+            <l n="794" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:794">πέπτωκεν ἀνδρῶν ὀβρίμων κομπάσματα,</l>
+            <l n="795" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:795">πόλις δ’ ἐν εὐδίαι τε καὶ κλυδωνίου</l>
+            <l n="796" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:796">πολλῆσι πληγαῖς ντλον οὐκ ἐδέξατο.</l>
+            <l n="797" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:797">στέγει δὲ πύργος, καὶ πύλας φερεγγύοις</l>
+            <l n="798" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:798">ἐφαρξάμεσθα μονομάχοισι προστάταις.</l>
+            <l n="799" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:799">καλῶς ἔχει τὰ πλεῖστ’, ἐν ἓξ πυλώμασιν·</l>
+            <l n="800" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:800">τὰς δ’ ἑβδόμας ὁ σεμνὸς ἑβδομαγέτας</l>
+            <l n="801" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:801">ἄναξ Ἀπόλλων εἵλετ’, Οἰδίπου γένει</l>
+            <l n="802" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:802">κραίνων παλαιὰς Λαΐου δυσβουλίας.</l>
+          </sp>
+          <sp>
+            <speaker>ΧΟ.</speaker>
+            <l n="803" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:803">τί δ’ ἐστι πρᾶγμα νεόκοτον πόληι πλέον;</l>
+          </sp>
+          <sp>
+            <speaker>ΑΓ.</speaker>
+            <l n="804">
+              <del rend="braces" type="editorial" resp="#west">πόλις σέσωσται· βασιλεῖς δ’ ὁμόσποροι</del>
+            </l>
+            <l n="805" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:804">ἄνδρες τεθνᾶσιν ἐκ χερῶν αὐτοκτόνων.</l>
+          </sp>
+          <sp>
+            <speaker>ΧΟ.</speaker>
+            <l n="806" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:805">τίνες; τί δ’ εἶπας; παραφρονῶ φόβωι λόγου.</l>
+          </sp>
+          <sp>
+            <speaker>ΑΓ.</speaker>
+            <l n="807" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:806">φρονοῦσά νυν ἄκουσον· Οἰδίπου γένος –</l>
+          </sp>
+          <sp>
+            <speaker>ΧΟ.</speaker>
+            <l n="808" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:807">οἴ ’γὼ τάλαινα· μάντις εἰμι τῶν κακῶν.</l>
+            <pb n="107"/>
+          </sp>
+          <sp>
+            <speaker>ΑΓ.</speaker>
+            <l n="809" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:808">οὐδ᾽ ἀμφιλέκτως μὴν κατεσποδημένοι –</l>
+          </sp>
+          <sp>
+            <speaker>ΧΟ.</speaker>
+            <l n="810" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:809">ἐκεῖθι κεῖσθον; βαρέα δ’ οὖν ὅμως φράσον.</l>
+          </sp>
+          <sp>
+            <speaker>ΑΓ.</speaker>
+            <l n="811" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:811">οὕτως ὁμαίμοις χερσὶν ἠναίροντ’ ἄγαν</l>
+            <l n="812" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:812">αὑτούς· ὁ δαίμων κοινὸς ἦν ἀμφοῖν ἅμα·</l>
+            <l n="813" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:813">αὐτὸς δ᾽ ἀναλοῖ δῆτα δύσποτμον γένος.</l>
+            <l n="814" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:814">τοιαῦτα χαίρειν καὶ δακρύεσθαι πάρα,</l>
+            <l n="815" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:815">πόλιν μὲν εὖ πράσσουσαν, οἱ δ᾽ ἐπιστάται,</l>
+            <l n="816" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:816">δισσὼ στρατηγώ, διέλαχον σφυρηλάτωι</l>
+            <l n="817" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:817">Σκύθηι σιδήρωι κτημάτων παμπησίαν·</l>
+            <l n="818" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:818">ἕξουσι δ’ ἣν λάβωσιν ἐν ταφῆι χθονός,</l>
+            <l n="819" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:819">πατρὸς κατ᾽ εὐχὰς δυσπότμως φορούμενοι.</l>
+            <l n="820" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:820">
+              <del rend="braces" type="editorial" resp="#west">πόλις σέσωται· βασιλέοιν δ’ ὁμοσπόροιν</del>
+            </l>
+            <l n="821" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:821">
+              <del rend="braces" type="editorial" resp="#west">πέπωκεν αἷμα γαῖ᾽ ὑπ᾽ ἀλλήλων φόνωι.</del>
+            </l>
+            <pb n="108"/>
+          </sp>
+          <sp>
+            <speaker>ΧΟ.</speaker>
+            <milestone unit="card" n="822" resp="Smyth"/>
+            <l n="822" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:822">ὦ μεγάλε Ζεῦ καὶ πολιοῦχοι</l>
+            <l n="823" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:823">δαίμονες, οἳ δὴ Κάδμου πύργους</l>
+            <l n="824" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:824">τούσδε ῥύεσθαι <supplied reason="omitted" resp="#west"> </supplied>,</l>
+            <l n="825" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:825">πότερον χαίρω κἀπολολύξω</l>
+            <l n="826" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:826">πόλεως ἀσινεῖ †σωτῆρι†</l>
+            <l n="827" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:827">ἢ τοὺς μογεροὺς καὶ δυσδαίμονας</l>
+            <l n="828" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:830">ἀτέκνους κλαύσω πολεμάρχους,</l>
+            <l n="829" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:831">οἳ δῆτ᾽ ὀρθῶς κατ᾽ ἐπωνυμίαν</l>
+            <l n="830" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:832"><supplied reason="omitted" resp="#west">ἐτεοκλειεῖς</supplied> καὶ πολυνεικεῖς</l>
+            <l n="831" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:832b">ὤλοντ᾽ ἀσεβεῖ διανοίαι;</l>
+            <milestone unit="stanza" n="str. 1"/>
+            <milestone unit="card" n="833" resp="Smyth"/>
+            <l n="832" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:833">ὦ μέλαινα καὶ τελεία</l>
+            <l n="833" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:833b">γένεος Οἰδίπου τ᾽ ἀρά,</l>
+            <l n="834" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:834">κακόν με καρδίαν τι περιπίτνει κρύος.</l>
+            <l n="835" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:835">ἔτευξα τύμβωι μέλος</l>
+            <l n="836" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:836">θυιὰς αἱματοσταγεῖς</l>
+            <pb n="109"/>
+            <l n="837" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:837">νεκροὺς κλυοῦσα δυσμόρως</l>
+            <l n="838" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:837">θανόντας· ἦ δύσoρνις ἅ-</l>
+            <l n="839" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:839">δε ξυναυλία δορός.</l>
+            <milestone unit="stanza" n="ant. 1"/>
+            <milestone unit="card" n="840" resp="Smyth"/>
+            <l n="840" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:840">ἐξέπραξεν, οὐδ’ ἀπεῖπεν</l>
+            <l n="841" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:841">πατρόθεν εὐκταία φάτις·</l>
+            <l n="842" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:842">βουλαὶ δ’ ἄπιστοι Λαΐου διήρκεσαν.</l>
+            <l n="843" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:843">μέριμνα δ’ ἀμφὶ πτόλιν·</l>
+            <l n="844" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:844">θέσφατ’ οὐκ ἀμβλύνεται.</l>
+            <l n="845" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:847">ἰὼ πολύστονοι, τόδ’ ἠρ-</l>
+            <l n="846" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:847">γάσασθ’ ἄπιστον· ἦλθε δ’ αἰ-</l>
+            <l n="847" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:847">ακτὰ πήματ’ οὐ λόγωι.</l>
+            <milestone unit="stanza" n="mesod. 1"/>
+            <milestone unit="card" n="848" resp="Smyth"/>
+            <l n="848" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:848">τάδ’ αὐτόδηλα· πρεπτὸς ἀγγέλου λόγος·</l>
+            <l n="849" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:849">διπλαῖν μερίμναιν δίδυμ’ †ἀνορέα† κακά·</l>
+            <l n="850" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:851">αὐτοφόνα δίμορα τέλεα τάδε πάθη. τί φῶ;</l>
+            <l n="851" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:852">τί δ’ ἄλλό γ’ ἢ πόνοι πόνων <del rend="braces" type="editorial" resp="#west">δόμων</del> ἐφέστιοι;</l>
+            <pb n="110"/>
+            <l n="854" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:854">ἀλλὰ γόων ὦ φίλαι κατ᾽ οὖρον</l>
+            <l n="855" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:855">ἐρέσσετ᾽ ἀμφὶ κρατὶ πόμπιμον χεροῖν</l>
+            <l n="856" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:856">πίτυλον, ὃς αἰὲν δι᾽ Ἀχέροντ᾽ ἀμείβεται,</l>
+            <l n="857" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:857"><del rend="braces" type="editorial" resp="#west">τὰν</del> ἄνοστον μελάγκροκον</l>
+            <l n="858">ναυστολῶν θεωρίδα</l>
+            <l n="859" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:858">τὰν ἀστιβῆ Παιῶνι, τὰν ἀνάλιον</l>
+            <l n="860" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:860">πανδόκον εἰς ἀφανῆ τε χέρσον.</l>
+            <l n="861" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:861">
+              <del rend="braces" type="editorial" resp="#west">ἀλλὰ γὰρ ἥκουσ’ αἵδ’ ἐπὶ πρᾶγος</del>
+            </l>
+            <l n="862" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:862">πικρὸν Ἀντιγόνη τ᾽ ἠδ᾽ Ἰσμήνη·</l>
+            <l n="863" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:863">θρῆνον ἀδελφοῖν οὐκ ἀμφιλόγως</l>
+            <l n="864" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:864">οἶμαί σφ᾽ ἐρατῶν ἐκ βαθυκόλπων</l>
+            <l n="865" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:865">στηθέ͜ων ἥσειν· ἄλγος ἐπάξιον·</l>
+            <l n="866" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:866">ἡμᾶς δὲ δίκη πρότερον φήμης</l>
+            <l n="867" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:867">τὸν δυσκέλαδόν θ᾽ ὕμνον Ἐρινύος</l>
+            <l n="868" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:868">ἰαχεῖν Ἀΐδα τ᾽</l>
+            <l n="869" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:870">ἐχθρὸν παιᾶν᾽ ἐπιμέλπειν.</l>
+            <pb n="111"/>
+            <l n="870" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:871">ἰώ</l>
+            <l n="871" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:871">δυσαδελφόταται πασῶν ὁπόσαι</l>
+            <l n="872" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:872">στρόφον ἐσθῆσιν περιβάλλονται·</l>
+            <l n="873" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:873">κλαίω, στένομαι, καὶ δόλος οὐδεὶς</l>
+            <l corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:874">
+              <del rend="braces" type="editorial" resp="#west">μὴ ’κ φρενὸς ὀρθῶς με λιγαίνειν.</del>
+            </l>
+          </sp>
+          <sp>
+            <speaker>ΗΜΙΧΟΡΙΟΝ Αʹ</speaker>
+            <milestone unit="stanza" n="str. 2"/>
+            <milestone unit="card" n="875" resp="Smyth"/>
+            <l corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:875">ἰώ, ἰὼ δύσφρονες,</l>
+            <l n="875" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:876">φίλων ἄπιστοι καὶ κακῶν ἀτρύμονες,</l>
+            <l n="876" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:877">δόμους ἑλόντες πατρώιους μέλεοι ξὺν ἀλκᾶι.</l>
+          </sp>
+          <sp>
+            <speaker>ΗΜΙΧΟΡΙΟΝ Βʹ</speaker>
+            <l n="877" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:879">μέλεοι δῆθ’, οἳ μελέους θανάτους</l>
+            <l n="878" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:880">ηὕροντο δόμων ἐπὶ λύμηι.</l>
+          </sp>
+          <sp>
+            <speaker>—</speaker>
+            <milestone unit="stanza" n="ant. 2"/>
+            <milestone unit="card" n="881" resp="Smyth"/>
+            <l n="880" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:881">ἰώ, ἰὼ δωμάτων</l>
+            <l n="881" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:882">ἐρειψίτοιχοι καὶ πικρὰς μοναρχίας</l>
+            <l n="882" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:885">ἰδόντες, ἤδη διήλλαχθε σὺν σιδάρωι.</l>
+            <l n="886" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:886">κάρτα δ’ ἀληθῆ πατρὸς Οἰδιπόδα</l>
+            <l n="887" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:887">πότνι’ Ἐρινὺς ἐπέκρανεν.</l>
+            <milestone unit="stanza" n="str. 3"/>
+            <milestone unit="card" n="888" resp="Smyth"/>
+            <l n="888" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:888">δι’ εὐωνύμων τετυμμένοι,</l>
+            <l n="889" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:890">τετυμμένοι δῆθ’, ὁμο-</l>
+            <l n="890" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:890">σπλάγχνων τε πλευρωμάτων</l>
+            <pb n="112"/>
+            <l n="891">
+              <supplied reason="omitted" resp="#west">⏑ ⏔ ⏔ ⏑ –</supplied>
+            </l>
+            <l n="892" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:892">αἰαῖ δαιμόνιοι,</l>
+            <l n="893" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:894">αἰαῖ δὴ θανάτων ἀντιφόνων ἀραί.</l>
+            <l n="895" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:895">διανταίαν λέγεις <del rend="braces" type="editorial" resp="#west">πλαγὰν</del> δόμοισι καὶ</l>
+            <l n="896" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:896">σώμασιν πεπληγμένους <del rend="braces" type="editorial" resp="#west">ἐννέπω</del></l>
+            <l n="897" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:897">ἀναυδάτωι μένει</l>
+            <l n="898" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:898">ἀραίωι τ' ἐκ πατρός</l>
+            <l n="899" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:899"><supplied reason="omitted" resp="#west">οὐ</supplied> διχόφρονι πότμωι.</l>
+            <milestone unit="stanza" n="ant. 3"/>
+            <milestone unit="card" n="900" resp="Smyth"/>
+            <l n="900" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:900">διήκει δὲ καὶ πόλιν στόνος·</l>
+            <l n="901" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:902">στένουσι πύργοι, στένει</l>
+            <l n="902" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:902">πέδον φίλανδρον· μένει</l>
+            <l n="903" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:903">κτέανα δ' ἐπιγόνοις,</l>
+            <l n="904" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:904">δι' ὧν αἰνομόροις,</l>
+            <l n="905" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:905">δι' ὧν νεῖκος ἔβα καὶ θανάτου τέλος.</l>
+          </sp>
+          <sp>
+            <speaker>
+              <supplied reason="omitted" resp="#west">—</supplied>
+            </speaker>
+            <l n="906" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:907">ἐμοιράσαντο δ’ ὀξυκάρδιοι</l>
+            <l n="907" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:909">κτήμαθ' ὥστ' ἴσον λαχεῖν·</l>
+            <l n="908">διαλλακτῆρι δ' οὐκ</l>
+            <l n="909" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:909b">ἀμεμφεία φίλοις,</l>
+            <l n="910" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:910">οὐδ’ ἐπίχαρις Ἄ̄ρης.</l>
+            <pb n="113"/>
+          </sp>
+          <sp>
+            <speaker>—</speaker>
+            <milestone unit="stanza" n="str. 4"/>
+            <milestone unit="card" n="911" resp="Smyth"/>
+            <l n="911" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:911">σιδαρόπληκτοι μὲν ὧδ’ ἔχουσιν,</l>
+            <l n="912" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:912">σιδαρόπληκτοι δὲ τοὺς μένουσιν</l>
+            <l n="913" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:913">(τάχ’ ἄν τις εἴποι) τινές</l>
+            <l n="914" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:914">τάφων πατρώιων λαχαί.</l>
+            <l n="915" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:916">ἀχάεις δόμων μάλ’ αὐτούς</l>
+            <l n="916" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:916">προπέμπει δαϊκτήρ</l>
+            <l n="917" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:917">γόος αὐτόστονος, αὐτοπήμων,</l>
+            <l n="918" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:919">δαϊ<supplied reason="omitted" resp="#west">ό</supplied>φρων, οὐ φιλογαθής,</l>
+            <l n="919" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:919">ἐτύμως δακρυχέων ἐκ</l>
+            <l n="920" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:919">φρενός, ἃ κλαιομένας μου</l>
+            <l n="921" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:921">μινύθει τοῖνδε δυοῖν ἀνάκτοιν.</l>
+            <milestone unit="stanza" n="ant. 4"/>
+            <milestone unit="card" n="922" resp="Smyth"/>
+            <l n="922" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:922">πάρεστι δ’ εἰπεῖν ἐπ’ ἀθλίοισιν</l>
+            <l n="923" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:923">ὡς ἐρξάτην πολλὰ μὲν πολίτας</l>
+            <l n="924" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:924">ξένων τ’ ἐπακτῶν στίχας</l>
+            <l n="925" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:925">πολυφθόρους ἐν δαΐ.</l>
+            <pb n="114"/>
+            <l n="926" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:926">δυσδαίμων σφιν ἁ τεκοῦσα</l>
+            <l n="927" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:927">πρὸ πασᾶν γυναικῶν</l>
+            <l n="928" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:927">ὁπόσαι τεκνογόνοι κέκληνται·</l>
+            <l n="929" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:929">παῖδα τὸν αὐτᾶς πόσιν αὐτὰ</l>
+            <l n="930" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:929">θεμένα τούσδ’ ἔτεχ’, οἳ δ’ ὧδ’</l>
+            <l n="931" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:932">ἐτελεύτασαν ὑπ’ ἀλλα-</l>
+            <l n="932" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:932">λοφόνοις χερσὶν ὁμοσπόροισιν.</l>
+            <milestone unit="stanza" n="str. 5"/>
+            <milestone unit="card" n="933" resp="Smyth"/>
+            <l n="933" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:933">ὁμόσποροι δῆτα καὶ πανώλεθροι</l>
+            <l n="934" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:934">διατομαῖσ<supplied reason="omitted" resp="#west">ιν</supplied> οὐ φίλαις</l>
+            <l n="935">ἔριδι μαινομέναι</l>
+            <l n="936" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:936">νείκεος ἐν τελευτᾶι.</l>
+          </sp>
+          <sp>
+            <speaker>
+              <supplied reason="omitted" resp="#west">—</supplied>
+            </speaker>
+            <l n="937" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:937">πέπαυται δ’ ἔχθος, ἐν δὲ γαίαι</l>
+            <l n="938" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:938">ζόα φονορύτωι</l>
+            <l n="940" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:939">μέμικται· κάρτα δ’ εἴσ’ ὅμαιμοι.</l>
+            <l n="941" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:940">πικρὸς λυτὴρ νεικέων ὁ πόντιος</l>
+            <l n="942" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:941">ξεῖνος ἐκ πυρὸς συθείς,</l>
+            <l n="943_944" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:942">θηκτὸς Σίδαρος· πικρὸς δὲ χρημάτων</l>
+            <l n="945" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:943">κακὸς δατητὰς Ἄρης,</l>
+            <l n="946" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:944">ἀρὰν πατρώιαν τιθεὶς ἀλαθῆ.</l>
+            <pb n="115"/>
+          </sp>
+          <sp>
+            <speaker>—</speaker>
+            <milestone unit="stanza" n="ant. 5"/>
+            <milestone unit="card" n="945" resp="Smyth"/>
+            <l n="947" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:945">ἔχουσι μοῖραν λαχόντες, ὢ μέλε͜οι,</l>
+            <l n="948" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:946"><supplied reason="omitted" resp="#west">διὰ</supplied> διοσδότων ἀχέ͜ων·</l>
+            <l n="949" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:947">ὑπὸ δὲ σώματι γᾶς</l>
+            <l n="950" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:947">πλοῦτος ἄβυσσος ἔσται.</l>
+            <l n="951" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:949">ἰὼ πολλοῖς ἐπανθίσαντες</l>
+            <l n="952" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:950">πόνοισι γενεάν· <del rend="braces" type="editorial" resp="#west">πόνοισί γε δόμους</del></l>
+            <l n="953" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:951">τελευτᾶι δ’ αἵδ’ ἐπηλάλαξαν</l>
+            <l n="955" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:952">Ἀραὶ τὸν ὀξὺν νόμον, τετραμμένου</l>
+            <l n="956" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:953">παντρόπωι φυγᾶι γένους·</l>
+            <l n="957" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:954">ἕστακε δ’ Ἄτας τρόπαιον ἐν πύλαις</l>
+            <l n="958" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:955">ἐν αἷς ἐθείνοντο, καὶ</l>
+            <milestone unit="card" n="957" resp="Smyth"/>
+            <l n="960" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:957">δυοῖν κρατήσας ἔληξε δαίμων.</l>
+            <milestone unit="stanza" n="mesod. 2"/>
+            <l n="961" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:957b">παιθεὶς ἔπαισας. — σὺ δ’ ἔθανες κατακτανών.</l>
+            <l n="962" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:958">δορὶ δ’ ἔκανες. — δορὶ δ’ ἔθανες.</l>
+            <pb n="116"/>
+            <l n="963" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:960">μελεοπόνος — μελεοπαθής</l>
+            <l n="964" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:962">(ἴτω γόος) — (ἴτω δάκρυ)</l>
+            <l n="965" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:964">πρόκεισαι. — κατακτάς.</l>
+            <milestone unit="stanza" n="str. 6"/>
+            <l n="966" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:965">ἠέ· — ἠέ·</l>
+            <milestone unit="card" n="966" resp="Smyth"/>
+            <l n="967" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:967">μαίνεται γόοισι φρήν.</l>
+            <l n="968" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:968">ἐντὸς δὲ καρδία στένει.</l>
+            <l n="969" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:969">ἰώ, ἰὼ πάνδυρτε σύ.</l>
+            <l n="970" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:970">σὺ δ’ αὖτε καὶ πανάθλιε.</l>
+            <l n="971" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:971">πρὸς φίλου ἔφθισο.</l>
+            <l corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:972">καὶ φίλον ἔκτανες.</l>
+            <l corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:974">διπλᾶ λέγειν — διπλᾶ δ’ ὁρᾶν</l>
+            <l corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:975">ἄχεα †τοίων† τάδ’ ἐγγύθεν.</l>
+            <l n="974" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:976">πέσεα δ’ ἀδέλφ’ ἀδελφεῶν.</l>
+            <l n="975" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:977">ἰώ</l>
+            <l corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:977">Μοῖρα βαρυδότειρα μογερὰ</l>
+            <l corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:978">πότνιά τ’ Οἰδίπου σκιά,</l>
+            <pb n="117"/>
+            <l n="976" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:979">μέλαιν’ Ἐρινύς, ἦ μεγασθενής τις εἶ.</l>
+            <milestone unit="stanza" n="ant. 6"/>
+            <l n="977">ἠέ· — ἠέ·</l>
+            <milestone unit="card" n="980" resp="Smyth"/>
+            <l n="978" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:981">δυσθέατα πήματα</l>
+            <l n="979" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:982">ἐδείξατ’ ἐκ φυγᾶς ἐμοί.</l>
+            <l n="980" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:983">οὐδ’ ἵκεθ’ ὡς κατέκτανεν.</l>
+            <l n="981" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:984">σωθεὶς δὲ πνεῦμ’ ἀπώλεσεν.</l>
+            <l part="I" n="982_I">ὤλεσε δῆτα, ναί.</l>
+            <l part="I" n="983_I">τόν<supplied reason="omitted" resp="#west">δε</supplied> δ’ ἐνόσφισεν.</l>
+            <l n="993">ὀλοὰ λέγειν — ὀλοὰ δ’ ὁρᾶν</l>
+            <l n="984" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:989">†δύστονα κήδε’ ὁμώνυμα†</l>
+            <l n="985">διερὰ τρίπαλτα πήματα.</l>
+            <l>
+              <del rend="braces" type="editorial" resp="#west">ὀλοὰ λέγειν — ὀλοὰ δ᾽ ὁρᾶν</del>
+            </l>
+            <l n="986" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:991">ἰώ</l>
+            <l n="987" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:991">Μοῖρα βαρυδότειρα μογερὰ</l>
+            <l corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:992">πότνιά τ’ Οἰδίπου σκιά,</l>
+            <l n="988" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:993">μέλαιν’ Ἐρινύς, ἦ μεγασθενής τις εἶ.</l>
+            <milestone unit="stanza" n="epod."/>
+            <milestone unit="card" n="994" resp="Smyth"/>
+            <l n="989" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:994">σύ τοί νιν οἶσθα διαπερῶν</l>
+            <l n="990" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:995">σὺ δ’ οὐδὲν ὕστερος μαθών</l>
+            <pb n="118"/>
+            <l corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:996">ἐπεὶ κατῆλθες εἰς πόλιν</l>
+            <l part="F" n="982_F" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:997">δορός γε τῶιδ᾽ ἀντηρέτας.</l>
+            <l part="F" n="983_F">τάλαν γένος — τάλανα παθόν.</l>
+            <l n="994" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:1000">ἰὼ πόνος — ἰὼ κακά</l>
+            <l n="995" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:1002">δώμασιν — καὶ χθονί.</l>
+            <l n="996" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:1003">
+              <del rend="braces" type="editorial" resp="#west">πρὸ πάντων δ’ ἐμοί.</del>
+            </l>
+            <l n="997">
+              <del rend="braces" type="editorial" resp="#west">καὶ τὸ πρόσω γ’ ἐμοί.</del>
+            </l>
+            <l n="998" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:1005">ἰώ, ἰὼ δυστόνων κακῶν ἄναξ</l>
+            <l n="999">
+              <del rend="braces" type="editorial" resp="#west">Ἐτεόκλεις ἀρχηγέτα</del>
+            </l>
+            <l>
+              <supplied reason="omitted" resp="#west">ἰώ, ἰὼ . . . . .</supplied>
+            </l>
+            <l n="1000" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:1006">ἰώ ἰώ, πάντα πολυπονώτατοι:</l>
+            <l n="1001" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:1007">ἰώ ἰώ, δαιμονῶντες ἄται.</l>
+            <l n="1002" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:1008">ἰώ ἰώ, ποῦ σφε θήσομεν χθονός;</l>
+            <l n="1003" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:1009">ἰώ ἰώ, ἔνθα τιμιώτατον.</l>
+            <l n="1004" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:1010">ἰώ ἰώ, πῆμα πατρὶ πάρευνον.</l>
+            <l>
+              <supplied reason="omitted" resp="#west">ἰώ ἰώ, – ⏑ – ⏑ – –</supplied>
+            </l>
+            <pb n="119"/>
+          </sp>
+          <sp>
+            <speaker>
+              <del rend="braces" type="editorial" resp="#west">ΚΗΡΥΞ</del>
+            </speaker>
+            <milestone unit="card" n="1011" resp="Smyth"/>
+            <l n="1005" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:1011">δοκοῦντα καὶ δόξαντ’ ἀπαγγέλλειν με χρή</l>
+            <l n="1006" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:1012">δήμου προβούλοις τῆσδε Καδμείας πόλε͜ως·</l>
+            <l n="1007" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:1013">Ἐτεοκλέα μὲν τόνδ’ ἐπ’ εὐνοίαι χθονός</l>
+            <l n="1008" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:1014">θάπτειν ἔδοξε γῆς φίλαις κατασκαφαῖς·</l>
+            <l n="1009" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:1015">στέγων γὰρ ἐχθροὺς θάνατον εἵλετ’ ἐν πόλει,</l>
+            <l n="1010" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:1016">ἱερῶν πατρώιων δ’ ὅσιος ὢν μομφῆς ἄτερ</l>
+            <l n="1011" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:1017">τέθνηκεν οὗπερ τοῖς νέοις θνήισκειν καλόν.</l>
+            <l n="1012" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:1018">οὕτω μὲν ἀμφὶ τοῦδ’ ἐπέσταλται λέγειν·</l>
+            <l n="1013" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:1019">τούτου δ’ ἀδελφόν, τόνδε Πολυνείκους νεκρόν,</l>
+            <l n="1014" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:1020">ἔξω βαλεῖν ἄθαπτον, ἁρπαγὴν κυσίν,</l>
+            <l n="1015" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:1021">ὡς ὄντ’ ἀναστατῆρα Καδμείων χθονός</l>
+            <l n="1016" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:1022">εἰ μὴ θεῶν τις ἐμποδὼν ἔστη δορί</l>
+            <l n="1017" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:1023">τῶι τοῦδ’· ἄγος δὲ καὶ θανὼν κεκτήσεται</l>
+            <l n="1018" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:1024">θεῶν πατρώιων, οὓς ἀτιμάσας ὅδε</l>
+            <l n="1019" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:1025">στράτευμ’ ἐπακτὸν ἐμβαλὼν ἥιρει πόλιν.</l>
+            <l n="1020" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:1026">οὕτω πετηνῶν τόνδ’ ὑπ’ οἰωνῶν δοκεῖ</l>
+            <l n="1021" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:1027">ταφέντ’ ἀτίμως τοὐπιτίμιον λαβεῖν,</l>
+            <l n="1022" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:1028">καὶ μήθ’ ὁμαρτεῖν τυμβοχόα χειρώματα</l>
+            <l n="1023" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:1029">μήτ’ ὀξυμόλποις προσσέβειν οἰμώγμασιν,</l>
+            <l n="1024" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:1030">ἄτιμον εἶναι δ’ ἐκφορᾶς φίλων ὕπο.</l>
+            <l n="1025" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:1031">τοιαῦτ’ ἔδοξε τῶιδε Καδμείων τέλει.</l>
+            <pb n="120"/>
+          </sp>
+          <sp>
+            <speaker>ΑΝΤΙΓΟΝΗ</speaker>
+            <milestone unit="card" n="1032" resp="Smyth"/>
+            <l n="1026" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:1032">ἐγὼ δὲ Καδμείων γε προστάταις λέγω·</l>
+            <l n="1027" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:1033">ἢν μή τις ἄλλος τόνδε συνθάπτειν θέληι,</l>
+            <l n="1028" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:1034">ἐγώ σφε θάψω κἀνὰ κίνδυνον βαλῶ</l>
+            <l n="1029" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:1035">θάψασ’ ἀδελφὸν τὸν ἐμόν· οὐδ’ αἰσχύνομαι</l>
+            <l n="1030" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:1036">ἔχουσ’ ἄπιστον τήνδ’ ἀναρχίαν πόλει.</l>
+            <l n="1031" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:1037">δεινὸν τὸ κοινὸν σπλάγχνον οὗ πεφύκαμεν,</l>
+            <l n="1032" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:1038">μητρὸς ταλαίνης κἀπὸ δυστήνου πατρός.</l>
+            <l n="1033" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:1039">τοιγὰρ θέλουσ’ ἄκοντι κοινώνει κακῶν</l>
+            <l n="1034" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:1040">ψυχή, θανόντι ζῶσα συγγόνωι φρενί.</l>
+            <l n="1035" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:1041">τούτου δὲ σάρκας <supplied reason="omitted" resp="#west">οὐ . . . .</supplied></l>
+            <l corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:1041"><supplied reason="omitted" resp="#west">. . . . .</supplied> οὐδὲ κοιλογάστορες</l>
+            <l n="1036" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:1042">λύκοι σπάσονται· μὴ δοκησάτω τινί·</l>
+            <l n="1037" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:1043">τάφον γὰρ αὐτῶι καὶ κατασκαφὰς ἐγώ</l>
+            <l n="1038" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:1044">γυνή περ οὖσα τῶιδε μηχανήσομαι</l>
+            <l n="1039" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:1045">κόλπωι φέρουσα βυσσίνου πεπλώματος,</l>
+            <l n="1040" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:1046">καὐτὴ καλύψω· μηδέ τωι δόξηι πάλιν·</l>
+            <l n="1041" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:1047">θάρσει παρέσται μηχανὴ δραστήριος.</l>
+          </sp>
+          <sp>
+            <speaker>ΚΗ.</speaker>
+            <milestone unit="card" n="1048" resp="Smyth"/>
+            <l n="1042" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:1048">αὐδῶ πόλιν σε μὴ βιάζεσθαι τάδε.</l>
+          </sp>
+          <sp>
+            <speaker>ΑΝ.</speaker>
+            <l n="1043" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:1049">αὐδῶ σὲ μὴ περισσὰ κηρύσσειν ἐμοί.</l>
+          </sp>
+          <sp>
+            <speaker>ΚΗ.</speaker>
+            <l n="1044" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:1050">τραχύς γε μέντοι δῆμος ἐκφυγὼν κακά.</l>
+          </sp>
+          <sp>
+            <speaker>ΑΝ.</speaker>
+            <l n="1045" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:1051">τραχύν’· ἄθαπτος δ’ οὗτος οὐ γενήσεται.</l>
+          </sp>
+          <sp>
+            <speaker>ΚΗ.</speaker>
+            <l n="1046" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:1052">ἀλλ’ ὃν πόλις στυγεῖ, σὺ τιμήσεις τάφωι;</l>
+            <pb n="121"/>
+          </sp>
+          <sp>
+            <speaker>ΑΝ.</speaker>
+            <l n="1047" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:1053">εἰ δὴ τὰ τοῦδ’ οὐ διατετίμηται θεοῖς.</l>
+          </sp>
+          <sp>
+            <speaker>ΚΗ.</speaker>
+            <l n="1048" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:1054">οὔ, πρίν γε χώραν τήνδε κινδύνωι βαλεῖν.</l>
+          </sp>
+          <sp>
+            <speaker>ΑΝ.</speaker>
+            <l n="1049" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:1055">παθὼν κακῶς κακοῖσιν ἀντημείβετο.</l>
+          </sp>
+          <sp>
+            <speaker>ΚΗ.</speaker>
+            <l n="1050" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:1056">ἀλλ’ εἰς ἅπαντας ἀνθ’ ἑνὸς τόδ’ ἔργον ἦν.</l>
+          </sp>
+          <sp>
+            <speaker>ΑΝ.</speaker>
+            <l n="1051" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:1057">Ἔρις περαίνει μῦθον ὑστάτη θεῶν·</l>
+            <l n="1052" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:1058">ἐγὼ δὲ θάψω τόνδε· μὴ μακρηγόρει.</l>
+          </sp>
+          <sp>
+            <speaker>ΚΗ.</speaker>
+            <l n="1053" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:1059">ἀλλ’ αὐτόβουλος ἴσθ’· ἀπεννέπω δ’ ἐγώ.</l>
+          </sp>
+          <sp>
+            <speaker>ΗΜΙΧ. Αʹ</speaker>
+            <l n="1054" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:1059b">φεῦ φεῦ.</l>
+            <l n="1055" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:1060">ὦ μεγάλαυχοι καὶ φθερσιγενεῖς Κῆρες Ἐρινύες,</l>
+            <l n="1056" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:1062">αἵτ’ Οἰδιπόδα γένος ὠλέσατε πʹρυμνόθεν οὕτως.</l>
+            <l n="1057" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:1063">τί πάθω; τί δὲ δρῶ; τί δὲ μήσωμαι;</l>
+            <l n="1058" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:1064">πῶς τολμήσω μήτέ σε κλαίειν</l>
+            <l n="1059" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:1065">μήτε προπέμπειν ἐπὶ τύμβωι;</l>
+          </sp>
+          <sp>
+            <speaker>ΗΜΙΧ. Βʹ</speaker>
+            <l n="1060" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:1066">ἀλλὰ φοβοῦμαι κἀποτʹρέπομαι λῆμα πολιτῶν.</l>
+            <l corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:1068">σύ γε μὴν πολλῶν πενθητήρων</l>
+            <l n="1062" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:1069">τεύξηι· κεῖνος δ’ ὁ τάλας ἄγοος</l>
+            <l n="1063" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:1070">μονόκλαυτον ἔχων θρῆνον ἀδελφῆς</l>
+            <l n="1065" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:1071">εἶσιν. τίς ἂν οὖν τὰ πίθοιτο;</l>
+            <pb n="122"/>
+          </sp>
+          <sp>
+            <speaker>—</speaker>
+            <l n="1066" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:1072">δράτω <supplied reason="omitted" resp="#west">τι</supplied> πόλις καὶ μὴ δράτω</l>
+            <l n="1067" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:1073">τοὺς κλαίοντας Πολυνείκη·</l>
+            <l n="1068" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:1074">ἡμεῖς γὰρ ἴμεν καὶ συνθάψομεν αἵδε προπομποί.</l>
+            <l n="1070" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:1076">καὶ γὰρ γενεᾶι κοινὸν τόδ᾽ ἄχος,</l>
+            <l n="1071" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:1077">καὶ πόλις ἄλλως ἄλλοτ᾽ ἐπαινεῖ τὰ δίκαια.</l>
+            <l n="1072" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:1078">ἡμεῖς δ᾽ ἅμα τῶιδ᾽, ὥσπέρ τε πόλις</l>
+            <l n="1073" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:1079">καὶ τὸ δίκαιον ξυνεπαινεῖ·</l>
+            <l n="1074" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:1080">μετὰ γὰρ μάκαρας καὶ Διὸς ἰσχὺν</l>
+            <l n="1075" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:1081">ὅδε Καδμείων ἤρῡξε πόλιν μὴ‿ἀνατραπῆναι</l>
+            <l n="1076" corresp="urn:cts:greekLit:tlg0085.tlg004.perseus-grc2:1083">μηδ᾽ ἀλλοδαπῶι κύματι φωτῶν</l>
+            <l n="1077">
+              <del rend="braces" type="editorial" resp="#west">κατακλυσθῆναι τὰ μάλιστα.</del>
+            </l>
+          </sp>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>
