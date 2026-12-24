@@ -1,6 +1,5 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<?xml-model href="https://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
-<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<?xml-model href="https://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
     <teiHeader xml:lang="eng">
       <fileDesc>
          <titleStmt>
@@ -35,7 +34,7 @@
                   <biblScope unit="volume">2</biblScope>
                </monogr>
                <ref target="https://www.hathitrust.org/">HathiTrust OCR and page images; Greek text page-image reviewed and manually corrected by Gregory Crane, with Qwen4 Max used as a vision-language assistant.</ref>
-            </biblStruct>
+            <ref target="https://babel.hathitrust.org/cgi/pt?id=hvd.hxjh9p">HathiTrust page images for Hermann's 1852 text volume; @facs sequence numbers reproduce the source-PDF mapping used for page-image review.</ref></biblStruct>
          </sourceDesc>
       </fileDesc>
       <encodingDesc>
@@ -53,14 +52,14 @@
          </langUsage>
       </profileDesc>
       <revisionDesc>
-         <change when="2026-12-15" who="Gregory Crane">Harmonized source and CTS metadata to identify this Greek text as a page-image-reviewed, manually corrected transcription rather than an OCR draft.</change>
+         <change when="2026-12-23">Added stable HathiTrust @facs links to all 58 encoded pb page milestones, using scan hvd.hxjh9p and the page-to-sequence mapping from the page-image review workflow; no textual readings were changed.</change><change when="2026-12-15" who="Gregory Crane">Harmonized source and CTS metadata to identify this Greek text as a page-image-reviewed, manually corrected transcription rather than an OCR draft.</change>
          <change when="2026-12-10" who="Gregory Crane">Completed the Qwen4-Max-assisted page-image review of Hermann's 1852 Agamemnon; applied all 413 explicit reviewer decisions, including orthographic, substantive, speaker, lyric-label, markup, and lineation decisions.</change><change when="2026-08-14" who="Gregory Crane">Regularized Hermann's 1852 Agamemnon in TEI/EpiDoc format using the Hermann Eumenides structure (URN: urn:cts:greekLit:tlg0085.tlg005.hermann1852-grc2).</change></revisionDesc>
    </teiHeader>
 
-    <text xml:lang="grc"><front><pb n="168"/><div type="textpart" subtype="dramatis-personae" xml:lang="grc"><head>Τὰ τοῦ δράματος πρόσωπα</head><list type="cast"><item xml:id="phylax"><persName role="speaker">Φύλαξ</persName></item><item xml:id="choros"><persName role="speaker">Χορὸς Πρεσβυτῶν</persName></item><item xml:id="klytaimnestra"><persName role="speaker">Κλυταιμνήστρα</persName></item><item xml:id="talthybios"><persName role="speaker">Ταλθύβιος Κῆρυξ</persName></item><item xml:id="agamemnon"><persName role="speaker">Ἀγαμέμνων</persName></item><item xml:id="kassandra"><persName role="speaker">Κασσάνδρα</persName></item><item xml:id="aigisthos"><persName role="speaker">Αἴγισθος</persName></item></list></div></front>
+    <text xml:lang="grc"><front><pb n="168" facs="https://babel.hathitrust.org/cgi/pt?id=hvd.hxjh9p&amp;seq=197"/><div type="textpart" subtype="dramatis-personae" xml:lang="grc"><head>Τὰ τοῦ δράματος πρόσωπα</head><list type="cast"><item xml:id="phylax"><persName role="speaker">Φύλαξ</persName></item><item xml:id="choros"><persName role="speaker">Χορὸς Πρεσβυτῶν</persName></item><item xml:id="klytaimnestra"><persName role="speaker">Κλυταιμνήστρα</persName></item><item xml:id="talthybios"><persName role="speaker">Ταλθύβιος Κῆρυξ</persName></item><item xml:id="agamemnon"><persName role="speaker">Ἀγαμέμνων</persName></item><item xml:id="kassandra"><persName role="speaker">Κασσάνδρα</persName></item><item xml:id="aigisthos"><persName role="speaker">Αἴγισθος</persName></item></list></div></front>
         
         <body xml:base="urn:cts:greekLit:tlg0085.tlg005.hermann1852-grc2"><div type="edition" n="urn:cts:greekLit:tlg0085.tlg005.hermann1852-grc2" xml:lang="grc">
-            <pb n="169"/>
+            <pb n="169" facs="https://babel.hathitrust.org/cgi/pt?id=hvd.hxjh9p&amp;seq=198"/>
             <milestone unit="card" n="1" resp="Smyth"/><sp>
                 <speaker>Φύλαξ</speaker>
                 <l n="1" corresp="urn:cts:greekLit:tlg0085.tlg005.perseus-grc2:1">Θεοὺς μὲν αἰτῶ τῶνδ᾽ ἀπαλλαγὴν πόνων,</l>
@@ -87,7 +86,7 @@
                 <l n="22" ana="#unaligned">ἰοῦ, ἰοῦ.</l>
                 <l n="23" corresp="urn:cts:greekLit:tlg0085.tlg005.perseus-grc2:22">ὦ χαῖρε λαμπτὴρ νυκτός, ἡμερήσιον</l>
             </sp>
-            <pb n="170"/>
+            <pb n="170" facs="https://babel.hathitrust.org/cgi/pt?id=hvd.hxjh9p&amp;seq=199"/>
             <sp>
                 <speaker>Φύλαξ</speaker>
                 <l n="24" corresp="urn:cts:greekLit:tlg0085.tlg005.perseus-grc2:23">φάος πιφαύσκων καὶ χορῶν κατάστασιν</l>
@@ -127,7 +126,7 @@
                 <l n="55" corresp="urn:cts:greekLit:tlg0085.tlg005.perseus-grc2:55">ὕπατος δ᾽ ἀΐων ἤ τις Ἀπόλλων,</l>
                 <l n="56" corresp="urn:cts:greekLit:tlg0085.tlg005.perseus-grc2:56">ἢ Πάν, ἢ Ζεύς, οἰωνόθροον</l>
             </sp>
-            <pb n="171"/>
+            <pb n="171" facs="https://babel.hathitrust.org/cgi/pt?id=hvd.hxjh9p&amp;seq=200"/>
             <sp>
                 <speaker>Χορὸς Πρεσβυτῶν</speaker>
                 <l n="57" corresp="urn:cts:greekLit:tlg0085.tlg005.perseus-grc2:57">γόον ὀξυβόαν, τῶν δὲ μετοίκων</l>
@@ -165,7 +164,7 @@
                 <l n="89" corresp="urn:cts:greekLit:tlg0085.tlg005.perseus-grc2:89">ὑπάτων, χθονίων,</l>
                 <l n="90" corresp="urn:cts:greekLit:tlg0085.tlg005.perseus-grc2:90">τῶν τ᾽ οὐρανίων τῶν τ' ἀγοραίων,</l>
             </sp>
-            <pb n="172"/>
+            <pb n="172" facs="https://babel.hathitrust.org/cgi/pt?id=hvd.hxjh9p&amp;seq=201"/>
             <sp>
                 <speaker>Χορὸς Πρεσβυτῶν</speaker>
                 <l n="91" corresp="urn:cts:greekLit:tlg0085.tlg005.perseus-grc2:91">βωμοὶ δώροισι φλέγονται·</l>
@@ -202,7 +201,7 @@
                 <l n="120" corresp="urn:cts:greekLit:tlg0085.tlg005.perseus-grc2:124">πομπούς τ' ἀρχάς·</l>
                 <l n="121" corresp="urn:cts:greekLit:tlg0085.tlg005.perseus-grc2:125">οὕτω δ᾽ εἶπε τεράζων·</l>
             </sp>
-            <pb n="173"/>
+            <pb n="173" facs="https://babel.hathitrust.org/cgi/pt?id=hvd.hxjh9p&amp;seq=202"/>
             <sp>
                 <speaker>Χορὸς Πρεσβυτῶν</speaker>
                 <l n="122" corresp="urn:cts:greekLit:tlg0085.tlg005.perseus-grc2:127">χρόνῳ μὲν ἀγρεῖ Πριάμου πόλιν ἅδε κέλευθος,</l>
@@ -239,7 +238,7 @@
                 <l n="151" corresp="urn:cts:greekLit:tlg0085.tlg005.perseus-grc2:162">τοῦτό νιν προςεννέπω.</l>
                 <l n="152" corresp="urn:cts:greekLit:tlg0085.tlg005.perseus-grc2:163">οὐκ ἔχω προςεικάσαι,</l>
             </sp>
-            <pb n="174"/>
+            <pb n="174" facs="https://babel.hathitrust.org/cgi/pt?id=hvd.hxjh9p&amp;seq=203"/>
             <sp>
                 <speaker>Χορὸς Πρεσβυτῶν</speaker>
                 <l n="153" corresp="urn:cts:greekLit:tlg0085.tlg005.perseus-grc2:164">πάντ᾽ ἐπισταθμώμενος,</l>
@@ -277,7 +276,7 @@
                 <l n="181" corresp="urn:cts:greekLit:tlg0085.tlg005.perseus-grc2:194">βροτῶν ἄλαι,</l>
                 <l n="182" corresp="urn:cts:greekLit:tlg0085.tlg005.perseus-grc2:195">νεῶν τε καὶ πεισμάτων ἀφειδεῖς,</l>
             </sp>
-            <pb n="175"/>
+            <pb n="175" facs="https://babel.hathitrust.org/cgi/pt?id=hvd.hxjh9p&amp;seq=204"/>
             <sp>
                 <speaker>Χορὸς Πρεσβυτῶν</speaker>
                 <l n="183" corresp="urn:cts:greekLit:tlg0085.tlg005.perseus-grc2:196">παλιμμήκη χρόνον τιθεῖσαι</l>
@@ -314,7 +313,7 @@
                 <l n="212" corresp="urn:cts:greekLit:tlg0085.tlg005.perseus-grc2:226">γυναικοποίνων πολέμων ἀρωγὰν</l>
                 <l n="213" corresp="urn:cts:greekLit:tlg0085.tlg005.perseus-grc2:227">καὶ προτέλεια ναῶν··</l>
             </sp>
-            <pb n="176"/>
+            <pb n="176" facs="https://babel.hathitrust.org/cgi/pt?id=hvd.hxjh9p&amp;seq=205"/>
             <milestone unit="card" n="228" resp="Smyth"/><sp>
                 <speaker>Χορὸς Πρεσβυτῶν</speaker>
 <milestone unit="lyric" n="ἀντ. ε'."/>
@@ -352,7 +351,7 @@
                 <milestone unit="card" n="258" resp="Smyth"/><l n="243" corresp="urn:cts:greekLit:tlg0085.tlg005.perseus-grc2:258">ἥκω σεβίζων σόν, Κλυταιμνήστρα, κράτος·</l>
                 <l n="244" corresp="urn:cts:greekLit:tlg0085.tlg005.perseus-grc2:259">δίκη γάρ ἐστι φωτὸς ἀρχηγοῦ τίειν</l>
             </sp>
-            <pb n="177"/>
+            <pb n="177" facs="https://babel.hathitrust.org/cgi/pt?id=hvd.hxjh9p&amp;seq=206"/>
             <sp>
                 <speaker>Χορὸς Πρεσβυτῶν</speaker>
                 <l n="245" corresp="urn:cts:greekLit:tlg0085.tlg005.perseus-grc2:260">γυναῖκ᾽ ἐρημωθέντος ἄρσενος θρόνου.</l>
@@ -415,7 +414,7 @@
                 <speaker>Κλυταιμνήστρα</speaker>
                 <l n="264" corresp="urn:cts:greekLit:tlg0085.tlg005.perseus-grc2:279">τῆς νῦν τεκούσης φῶς τόδ᾽ εὐφρόνης λέγω.</l>
             </sp>
-            <pb n="178"/>
+            <pb n="178" facs="https://babel.hathitrust.org/cgi/pt?id=hvd.hxjh9p&amp;seq=207"/>
             <sp>
                 <speaker>Χορὸς Πρεσβυτῶν</speaker>
                 <l n="265" corresp="urn:cts:greekLit:tlg0085.tlg005.perseus-grc2:280">καὶ τίς τόδ᾽ ἐξίκοιτ' ἂν ἀγγέλων τάχος;</l>
@@ -454,7 +453,7 @@
                 <l n="295" corresp="urn:cts:greekLit:tlg0085.tlg005.perseus-grc2:310">κάπειτ' Ἀτρειδῶν ἐς τόδε σκήπτει στέγος</l>
                 <l n="296" corresp="urn:cts:greekLit:tlg0085.tlg005.perseus-grc2:311">φάος τόδ᾽ οὐκ ἄπαππον Ἰδαίου πυρός.</l>
             </sp>
-            <pb n="179"/>
+            <pb n="179" facs="https://babel.hathitrust.org/cgi/pt?id=hvd.hxjh9p&amp;seq=208"/>
             <sp>
                 <speaker>Κλυταιμνήστρα</speaker>
                 <l n="297" corresp="urn:cts:greekLit:tlg0085.tlg005.perseus-grc2:312">τοιοίδ᾽ ἕτοιμοι λαμπαδηφόρων νόμοι,</l>
@@ -497,7 +496,7 @@
                 <l n="328" corresp="urn:cts:greekLit:tlg0085.tlg005.perseus-grc2:343">δεῖ γὰρ πρὸς οἴκους νοστίμου σωτηρίας</l>
             </sp>
 
-<pb n="180"/>
+<pb n="180" facs="https://babel.hathitrust.org/cgi/pt?id=hvd.hxjh9p&amp;seq=209"/>
 <sp>
     <speaker>Κλυταιμνήστρα</speaker>
     <l n="329" corresp="urn:cts:greekLit:tlg0085.tlg005.perseus-grc2:344">κάμψαι διαύλου θάτερον κῶλον πάλιν·</l>
@@ -536,7 +535,7 @@
     <l n="358" corresp="urn:cts:greekLit:tlg0085.tlg005.perseus-grc2:373">πέφανται δ᾽ ἐκγόνοις</l>
     <l n="359" corresp="urn:cts:greekLit:tlg0085.tlg005.perseus-grc2:375">ἀτολμήτως Ἄρη</l>
 </sp>
-<pb n="181"/>
+<pb n="181" facs="https://babel.hathitrust.org/cgi/pt?id=hvd.hxjh9p&amp;seq=210"/>
 <sp>
     <speaker>Χορὸς Πρεσβυτῶν</speaker>
     <l n="360" corresp="urn:cts:greekLit:tlg0085.tlg005.perseus-grc2:376">πνεόντων μεῖζον᾽ ἢ δικαίως,</l>
@@ -574,7 +573,7 @@
     <l n="390" corresp="urn:cts:greekLit:tlg0085.tlg005.perseus-grc2:408">ἄτλητα τλᾶσα· πολλὰ δ᾽ ἔστενον</l>
     <l n="391" corresp="urn:cts:greekLit:tlg0085.tlg005.perseus-grc2:409">τάδ᾽ ἐννέποντες δόμων προφῆται·</l>
 </sp>
-<pb n="182"/>
+<pb n="182" facs="https://babel.hathitrust.org/cgi/pt?id=hvd.hxjh9p&amp;seq=211"/>
 <sp>
     <speaker>Χορὸς Πρεσβυτῶν</speaker>
     <l n="392" corresp="urn:cts:greekLit:tlg0085.tlg005.perseus-grc2:410">ἰώ, ἰὼ δῶμα, δῶμα καὶ πρόμοι,</l>
@@ -612,7 +611,7 @@
     <l n="422" corresp="urn:cts:greekLit:tlg0085.tlg005.perseus-grc2:442">ψῆγμα δυςδάκρυτον, ἀν-</l>
     <l n="423" corresp="urn:cts:greekLit:tlg0085.tlg005.perseus-grc2:443">τήνορος σποδοῦ γεμί-</l>
 </sp>
-<pb n="183"/>
+<pb n="183" facs="https://babel.hathitrust.org/cgi/pt?id=hvd.hxjh9p&amp;seq=212"/>
 <sp>
     <speaker>Χορὸς Πρεσβυτῶν</speaker>
     <l n="424" corresp="urn:cts:greekLit:tlg0085.tlg005.perseus-grc2:444">ζων λέβητας εὐθέτους·</l>
@@ -653,7 +652,7 @@
     <l n="454" corresp="urn:cts:greekLit:tlg0085.tlg005.perseus-grc2:475">πυρὸς δ᾽ ὑπ᾽ εὐαγγέλου</l>
     <l n="455" corresp="urn:cts:greekLit:tlg0085.tlg005.perseus-grc2:476">πόλιν διήκει θοὰ</l>
 </sp>
-<pb n="184"/>
+<pb n="184" facs="https://babel.hathitrust.org/cgi/pt?id=hvd.hxjh9p&amp;seq=213"/>
 <sp>
     <speaker>Χοροῦ Α</speaker>
     <l n="456" corresp="urn:cts:greekLit:tlg0085.tlg005.perseus-grc2:477">βάξις· εἰ δ᾽ ἐτήτυμος,</l>
@@ -704,7 +703,7 @@
     <l n="486" corresp="urn:cts:greekLit:tlg0085.tlg005.perseus-grc2:508">νῦν χαῖρε μὲν χθών, χαῖρε δ᾽ ἡλίου φάος,</l>
     <l n="487" corresp="urn:cts:greekLit:tlg0085.tlg005.perseus-grc2:509">ὕπατός τε χώρας Ζεύς, ὁ Πύθιός τ' ἄναξ,</l>
 </sp>
-<pb n="185"/>
+<pb n="185" facs="https://babel.hathitrust.org/cgi/pt?id=hvd.hxjh9p&amp;seq=214"/>
 <sp>
     <speaker>Κῆρυξ</speaker>
     <l n="488" corresp="urn:cts:greekLit:tlg0085.tlg005.perseus-grc2:510">τόξοις ἰάπτων μηκέτ' εἰς ἡμᾶς βέλη·</l>
@@ -748,7 +747,7 @@
     <speaker>Χορὸς Πρεσβυτῶν</speaker>
     <l n="518" corresp="urn:cts:greekLit:tlg0085.tlg005.perseus-grc2:540">ἔρως πατρῴας τῆσδε γῆς σ᾽ ἐγύμνασεν;</l>
 </sp>
-<pb n="186"/>
+<pb n="186" facs="https://babel.hathitrust.org/cgi/pt?id=hvd.hxjh9p&amp;seq=215"/>
 <sp>
     <speaker>Κῆρυξ</speaker>
     <l n="519" corresp="urn:cts:greekLit:tlg0085.tlg005.perseus-grc2:541">ὥςτ᾽ ἐκδακρύειν γ' ὄμμασιν χαρᾶς ὕπο.</l>
@@ -805,7 +804,7 @@
     <l n="540" corresp="urn:cts:greekLit:tlg0085.tlg005.perseus-grc2:562">ἐσθημάτων, τιθέντες ἔνθηρον τρίχα.</l>
     <l n="541" corresp="urn:cts:greekLit:tlg0085.tlg005.perseus-grc2:563">χειμῶνα δ᾽ εἰ λέγοι τις οἰωνοκτόνον,</l>
 </sp>
-<pb n="187"/>
+<pb n="187" facs="https://babel.hathitrust.org/cgi/pt?id=hvd.hxjh9p&amp;seq=216"/>
 <sp>
     <speaker>Κῆρυξ</speaker>
     <l n="542" corresp="urn:cts:greekLit:tlg0085.tlg005.perseus-grc2:564">οἷον παρεῖχ᾽ ἄφερτον Ἰδαία χιών,</l>
@@ -847,7 +846,7 @@
     <l n="572" corresp="urn:cts:greekLit:tlg0085.tlg005.perseus-grc2:594">ὅμως δ᾽ ἔθυον, καὶ γυναικείῳ νόμῳ</l>
     <l n="573" corresp="urn:cts:greekLit:tlg0085.tlg005.perseus-grc2:595">ὀλολυγμὸν ἄλλος ἄλλοθεν κατὰ πτόλιν</l>
 </sp>
-<pb n="188"/>
+<pb n="188" facs="https://babel.hathitrust.org/cgi/pt?id=hvd.hxjh9p&amp;seq=217"/>
 <sp>
     <speaker>Κλυταιμνήστρα</speaker>
     <l n="574" corresp="urn:cts:greekLit:tlg0085.tlg005.perseus-grc2:596">ἔλασκον εὐφημοῦντες, ἐν θεῶν ἕδραις</l>
@@ -893,7 +892,7 @@
     <l n="602" corresp="urn:cts:greekLit:tlg0085.tlg005.perseus-grc2:624">ἀνὴρ ἄφαντος ἐξ Ἀχαιϊκοῦ στρατοῦ,</l>
     <l n="603" corresp="urn:cts:greekLit:tlg0085.tlg005.perseus-grc2:625">αὐτός τε καὶ τὸ πλοῖον. οὐ ψευδῆ λέγω.</l>
 </sp>
-<pb n="189"/>
+<pb n="189" facs="https://babel.hathitrust.org/cgi/pt?id=hvd.hxjh9p&amp;seq=218"/>
 <sp>
     <speaker>Χορὸς Πρεσβυτῶν</speaker>
     <l n="604" corresp="urn:cts:greekLit:tlg0085.tlg005.perseus-grc2:626">πότερον ἀναχθεὶς ἐμφανῶς ἐξ Ἰλίου,</l>
@@ -940,7 +939,7 @@
     <l n="630" corresp="urn:cts:greekLit:tlg0085.tlg005.perseus-grc2:652">φθείροντε τὸν δύστηνον Ἀργείων στρατόν.</l>
     <l n="631" corresp="urn:cts:greekLit:tlg0085.tlg005.perseus-grc2:653">ἐν νυκτὶ δυςκύμαντα δ᾽ ὠρώρει κακά.</l>
 </sp>
-<pb n="190"/>
+<pb n="190" facs="https://babel.hathitrust.org/cgi/pt?id=hvd.hxjh9p&amp;seq=219"/>
 <sp>
     <speaker>Κῆρυξ</speaker>
     <l n="632" corresp="urn:cts:greekLit:tlg0085.tlg005.perseus-grc2:654">ναῦς γὰρ πρὸς ἀλλήλαισι Θρῇκιαι πνοαὶ</l>
@@ -982,7 +981,7 @@
     <l n="664" corresp="urn:cts:greekLit:tlg0085.tlg005.perseus-grc2:686">τὰν δορίγαμβρον ἀμφινεικῆ θ'</l>
 </sp>
 
-<pb n="191"/>
+<pb n="191" facs="https://babel.hathitrust.org/cgi/pt?id=hvd.hxjh9p&amp;seq=220"/>
 <sp>
     <speaker>Χορὸς Πρεσβυτῶν</speaker>
     <l n="665" corresp="urn:cts:greekLit:tlg0085.tlg005.perseus-grc2:687">Ἑλέναν, ἐπεὶ πρεπόντως</l>
@@ -1020,7 +1019,7 @@
     <l n="695" corresp="urn:cts:greekLit:tlg0085.tlg005.perseus-grc2:721">ἅμερον, εὐφιλόπαιδα,</l>
     <l n="696" corresp="urn:cts:greekLit:tlg0085.tlg005.perseus-grc2:722">καὶ γεραροῖς ἐπίχαρτον.</l>
 </sp>
-<pb n="192"/>
+<pb n="192" facs="https://babel.hathitrust.org/cgi/pt?id=hvd.hxjh9p&amp;seq=221"/>
 <sp>
     <speaker>Χορὸς Πρεσβυτῶν</speaker>
     <l n="697" corresp="urn:cts:greekLit:tlg0085.tlg005.perseus-grc2:723">πολέα δ᾽ ἔσχ᾽ ἐν ἀγκάλαις,</l>
@@ -1058,7 +1057,7 @@
     <l n="726" corresp="urn:cts:greekLit:tlg0085.tlg005.perseus-grc2:756">βλαστάνειν ἀκόρεστον οἰζύν.</l>
     <l n="727" corresp="urn:cts:greekLit:tlg0085.tlg005.perseus-grc2:757">δίχα δ᾽ ἄλλων μονόφρων εἰ-</l>
 </sp>
-<pb n="193"/>
+<pb n="193" facs="https://babel.hathitrust.org/cgi/pt?id=hvd.hxjh9p&amp;seq=222"/>
 <sp>
     <speaker>Χορὸς Πρεσβυτῶν</speaker>
     <l n="728" corresp="urn:cts:greekLit:tlg0085.tlg005.perseus-grc2:758">μί. τὸ δυςσεβὲς γὰρ ἔργον</l>
@@ -1095,7 +1094,7 @@
     <l n="757" corresp="urn:cts:greekLit:tlg0085.tlg005.perseus-grc2:792">οὐδὲν ἐφ’ ἧπαρ προςικνεῖται,</l>
     <l n="758" corresp="urn:cts:greekLit:tlg0085.tlg005.perseus-grc2:793">καὶ ξυγχαίρουσιν ὁμοιοπρεπεῖς</l>
 </sp>
-<pb n="194"/>
+<pb n="194" facs="https://babel.hathitrust.org/cgi/pt?id=hvd.hxjh9p&amp;seq=223"/>
 <sp>
     <speaker>Χορὸς Πρεσβυτῶν</speaker>
     <l n="759" corresp="urn:cts:greekLit:tlg0085.tlg005.perseus-grc2:794">ἀγέλαστα πρόςωπα βιαζόμενοι.</l>
@@ -1136,7 +1135,7 @@
     <l n="790" corresp="urn:cts:greekLit:tlg0085.tlg005.perseus-grc2:823">ἐφραξάμεσϑα, καὶ γυναικὸς οὕνεκα</l>
     <l n="791" corresp="urn:cts:greekLit:tlg0085.tlg005.perseus-grc2:824">πόλιν διημάθυνεν Ἀργεῖον δάκος,</l>
 </sp>
-<pb n="195"/>
+<pb n="195" facs="https://babel.hathitrust.org/cgi/pt?id=hvd.hxjh9p&amp;seq=224"/>
 <sp>
     <speaker>Ἀγαμέμνων</speaker>
     <l n="792" corresp="urn:cts:greekLit:tlg0085.tlg005.perseus-grc2:825">ἵππου νεοσσός, ἀσπιδηφόρος λεώς,</l>
@@ -1176,7 +1175,7 @@
     <l n="823" corresp="urn:cts:greekLit:tlg0085.tlg005.perseus-grc2:856">οὐκ αἰσχυνοῦμαι τοὺς φιλάνορας τρόπους</l>
     <l n="824" corresp="urn:cts:greekLit:tlg0085.tlg005.perseus-grc2:857">λέξαι πρὸς ὑμᾶς· ἐν χρόνῳ δ᾽ ἀποφθίνει</l>
 </sp>
-<pb n="196"/>
+<pb n="196" facs="https://babel.hathitrust.org/cgi/pt?id=hvd.hxjh9p&amp;seq=225"/>
 <sp>
     <speaker>Κλυταιμνήστρα</speaker>
     <l n="825" corresp="urn:cts:greekLit:tlg0085.tlg005.perseus-grc2:858">τὸ τάρβος ἀνθρώποισιν. οὐκ ἄλλων πάρα</l>
@@ -1214,7 +1213,7 @@
     <l n="857" corresp="urn:cts:greekLit:tlg0085.tlg005.perseus-grc2:890">τὰς ἀμφί σοι κλαίουσα λαμπτηρουχίας</l>
     <l n="858" corresp="urn:cts:greekLit:tlg0085.tlg005.perseus-grc2:891">ἀτημελήτους αἰέν. ἐν δ᾽ ὀνείρασιν</l>
 </sp>
-<pb n="197"/>
+<pb n="197" facs="https://babel.hathitrust.org/cgi/pt?id=hvd.hxjh9p&amp;seq=226"/>
 <sp>
     <speaker>Κλυταιμνήστρα</speaker>
     <l n="859" corresp="urn:cts:greekLit:tlg0085.tlg005.perseus-grc2:892">λεπταῖς ὑπαὶ κώνωπος ἐξηγειρόμην</l>
@@ -1254,7 +1253,7 @@
     <l n="890" corresp="urn:cts:greekLit:tlg0085.tlg005.perseus-grc2:923">ἐν ποικίλοις δὲ θνητὸν ὄντα κάλλεσιν</l>
     <l n="891" corresp="urn:cts:greekLit:tlg0085.tlg005.perseus-grc2:924">βαίνειν ἐμοὶ μὲν οὐδαμῶς ἄνευ φόβου.</l>
 </sp>
-<pb n="198"/>
+<pb n="198" facs="https://babel.hathitrust.org/cgi/pt?id=hvd.hxjh9p&amp;seq=227"/>
 <sp>
     <speaker>Ἀγαμέμνων</speaker>
     <l n="892" corresp="urn:cts:greekLit:tlg0085.tlg005.perseus-grc2:925">λέγω κατ' ἄνδρα, μὴ θεόν, σέβειν ἐμέ.</l>
@@ -1320,7 +1319,7 @@
     <speaker>Ἀγαμέμνων</speaker>
     <l n="911" corresp="urn:cts:greekLit:tlg0085.tlg005.perseus-grc2:944">ἀλλ᾽ εἰ δοκεῖ σοι ταῦθ', ὑπαί τις ἀρβύλας</l>
 </sp>
-<pb n="199"/>
+<pb n="199" facs="https://babel.hathitrust.org/cgi/pt?id=hvd.hxjh9p&amp;seq=228"/>
 <sp>
     <speaker>Ἀγαμέμνων</speaker>
     <l n="912" corresp="urn:cts:greekLit:tlg0085.tlg005.perseus-grc2:945">λύοι τάχος, πρόδουλον ἔμβασιν ποδός.</l>
@@ -1363,7 +1362,7 @@
     <l n="942" corresp="urn:cts:greekLit:tlg0085.tlg005.perseus-grc2:975">τίπτε μοι τόδ' ἐμπέδως</l>
     <l n="943" corresp="urn:cts:greekLit:tlg0085.tlg005.perseus-grc2:976">δεῖμα προστατήριον</l>
 </sp>
-<pb n="200"/>
+<pb n="200" facs="https://babel.hathitrust.org/cgi/pt?id=hvd.hxjh9p&amp;seq=229"/>
 <sp>
     <speaker>Χορὸς Πρεσβυτῶν</speaker>
     <l n="944" corresp="urn:cts:greekLit:tlg0085.tlg005.perseus-grc2:977">καρδίας τερασκόπου ποτᾶται,</l>
@@ -1401,7 +1400,7 @@
     <l n="974" corresp="urn:cts:greekLit:tlg0085.tlg005.perseus-grc2:1009">κτησίων ὄκνος βαλὼν</l>
     <l n="975" corresp="urn:cts:greekLit:tlg0085.tlg005.perseus-grc2:1010">σφενδόνας ἀπ' εὐμέτρου,</l>
 </sp>
-<pb n="201"/>
+<pb n="201" facs="https://babel.hathitrust.org/cgi/pt?id=hvd.hxjh9p&amp;seq=230"/>
 <sp>
     <speaker>Χορὸς Πρεσβυτῶν</speaker>
     <l n="976" corresp="urn:cts:greekLit:tlg0085.tlg005.perseus-grc2:1011">οὐκ ἔδυ πρόπας δόμος</l>
@@ -1439,7 +1438,7 @@
     <l n="1004" corresp="urn:cts:greekLit:tlg0085.tlg005.perseus-grc2:1045">ὠμοί τε δούλοις πάντα καὶ παρὰ στάθμην.</l>
     <l n="1005" corresp="urn:cts:greekLit:tlg0085.tlg005.perseus-grc2:1046">ἔχεις, παρ᾽ ἡμῶν οἷάπερ νομίζεται.</l>
 </sp>
-<pb n="202"/>
+<pb n="202" facs="https://babel.hathitrust.org/cgi/pt?id=hvd.hxjh9p&amp;seq=231"/>
 <sp>
     <speaker>Χορὸς Πρεσβυτῶν</speaker>
     <l n="1006" corresp="urn:cts:greekLit:tlg0085.tlg005.perseus-grc2:1047">σοί τοι λέγουσα παύεται σαφῆ λόγον.</l>
@@ -1492,7 +1491,7 @@
     <l n="1031" corresp="urn:cts:greekLit:tlg0085.tlg005.perseus-grc2:1072">ὀτοτοτοῖ πόποι δᾶ.</l>
 </sp>
 
-<pb n="203"/>
+<pb n="203" facs="https://babel.hathitrust.org/cgi/pt?id=hvd.hxjh9p&amp;seq=232"/>
 <sp>
     <speaker>Κασσάνδρα</speaker>
     <l n="1032" corresp="urn:cts:greekLit:tlg0085.tlg005.perseus-grc2:1073">Ἀπόλλων, Ἀπόλλων.</l>
@@ -1555,7 +1554,7 @@
     <l n="1054" corresp="urn:cts:greekLit:tlg0085.tlg005.perseus-grc2:1095">μαρτυρίοισι γὰρ τοῖςδ᾽ ἐπιπείθομαι·</l>
     <l n="1055" corresp="urn:cts:greekLit:tlg0085.tlg005.perseus-grc2:1096">κλαιόμενα τάδε βρέφη σφαγὰς</l>
 </sp>
-<pb n="204"/>
+<pb n="204" facs="https://babel.hathitrust.org/cgi/pt?id=hvd.hxjh9p&amp;seq=233"/>
 <sp>
     <speaker>Κασσάνδρα</speaker>
     <l n="1056" corresp="urn:cts:greekLit:tlg0085.tlg005.perseus-grc2:1097">ὀπτάς τε σάρκας πρὸς πατρὸς βεβρωμένας.</l>
@@ -1610,7 +1609,7 @@
     <l n="1081" corresp="urn:cts:greekLit:tlg0085.tlg005.perseus-grc2:1122">σταγών, ἅτε γᾷ δορὶ πτώσιμος</l>
     <l n="1082" corresp="urn:cts:greekLit:tlg0085.tlg005.perseus-grc2:1123">ξυνανύτει βίου δύντος αὐγαῖς.</l>
 </sp>
-<pb n="205"/>
+<pb n="205" facs="https://babel.hathitrust.org/cgi/pt?id=hvd.hxjh9p&amp;seq=234"/>
 <sp>
     <speaker>Χορὸς Πρεσβυτῶν</speaker>
     <l n="1083" corresp="urn:cts:greekLit:tlg0085.tlg005.perseus-grc2:1124">ταχεῖα δ᾽ ἄτα πέλει.</l>
@@ -1663,7 +1662,7 @@
     <l n="1109" corresp="urn:cts:greekLit:tlg0085.tlg005.perseus-grc2:1150">πόθεν ἐπισσύτους θεοφόρους ἔχεις</l>
     <l n="1110" corresp="urn:cts:greekLit:tlg0085.tlg005.perseus-grc2:1151">ματαίους δύας,</l>
 </sp>
-<pb n="206"/>
+<pb n="206" facs="https://babel.hathitrust.org/cgi/pt?id=hvd.hxjh9p&amp;seq=235"/>
 <sp>
     <speaker>Χορὸς Πρεσβυτῶν</speaker>
     <l n="1111" corresp="urn:cts:greekLit:tlg0085.tlg005.perseus-grc2:1152">τὰ δ᾽ ἐπίφοβα δυςφάτῳ κλαγγᾷ</l>
@@ -1713,7 +1712,7 @@
     <l n="1138" corresp="urn:cts:greekLit:tlg0085.tlg005.perseus-grc2:1179">ἔσται δεδορκὼς νεογάμου νύμφης δίκην·</l>
     <l n="1139" corresp="urn:cts:greekLit:tlg0085.tlg005.perseus-grc2:1180">λαμπρὸς δ᾽ ἔοικεν ἡλίου πρὸς ἀντολὰς</l>
 </sp>
-<pb n="207"/>
+<pb n="207" facs="https://babel.hathitrust.org/cgi/pt?id=hvd.hxjh9p&amp;seq=236"/>
 <sp>
     <speaker>Κασσάνδρα</speaker>
     <l n="1140" corresp="urn:cts:greekLit:tlg0085.tlg005.perseus-grc2:1181">πνέων ἐςήξειν, ὥςτε κύματος δίκην</l>
@@ -1765,7 +1764,7 @@
     <speaker>Χορὸς Πρεσβυτῶν</speaker>
     <l n="1166" corresp="urn:cts:greekLit:tlg0085.tlg005.perseus-grc2:1207">ἦ καὶ τέκνων εἰς ἔργον ἠλθέτην νόμῳ;</l>
 </sp>
-<pb n="208"/>
+<pb n="208" facs="https://babel.hathitrust.org/cgi/pt?id=hvd.hxjh9p&amp;seq=237"/>
 <sp>
     <speaker>Κασσάνδρα</speaker>
     <l n="1167" corresp="urn:cts:greekLit:tlg0085.tlg005.perseus-grc2:1208">ξυναινέσασα Λοξίαν ἐψευσάμην.</l>
@@ -1814,7 +1813,7 @@
     <l n="1192" corresp="urn:cts:greekLit:tlg0085.tlg005.perseus-grc2:1233">τύχοιμ᾽ ἄν; ἀμφίςβαιναν, ἢ Σκύλλαν τινὰ</l>
     <l n="1193" corresp="urn:cts:greekLit:tlg0085.tlg005.perseus-grc2:1234">οἰκοῦσαν ἐν πέτραισι, ναυτίλων βλάβην,</l>
 </sp>
-<pb n="209"/>
+<pb n="209" facs="https://babel.hathitrust.org/cgi/pt?id=hvd.hxjh9p&amp;seq=238"/>
 <sp>
     <speaker>Κασσάνδρα</speaker>
     <l n="1194" corresp="urn:cts:greekLit:tlg0085.tlg005.perseus-grc2:1235">θύουσαν Ἅιδου μητέρ', ἄσπονδόν τ' Ἄρη</l>
@@ -1876,7 +1875,7 @@
     <speaker>Κασσάνδρα</speaker>
     <l n="1215" corresp="urn:cts:greekLit:tlg0085.tlg005.perseus-grc2:1256">παπαῖ, τόδ᾽ οἷον πῦρ· ἐπέρχεται δέ μοι.</l>
 </sp>
-<pb n="210"/>
+<pb n="210" facs="https://babel.hathitrust.org/cgi/pt?id=hvd.hxjh9p&amp;seq=239"/>
 <sp>
     <speaker>Κασσάνδρα</speaker>
     <l n="1216" corresp="urn:cts:greekLit:tlg0085.tlg005.perseus-grc2:1257">ὀτοτοῖ, Λύκει᾽ Ἄπολλον, οἲ ἐγώ, ἐγώ.</l>
@@ -1914,7 +1913,7 @@
     <l n="1248" corresp="urn:cts:greekLit:tlg0085.tlg005.perseus-grc2:1289">οὕτως ἀπαλλάσσουσιν ἐν θεῶν κρίσει;</l>
     <l n="1249" corresp="urn:cts:greekLit:tlg0085.tlg005.perseus-grc2:1290">ἰοῦσα πράξω· τλήσομαι τὸ κατθανεῖν.</l>
 </sp>
-<pb n="211"/>
+<pb n="211" facs="https://babel.hathitrust.org/cgi/pt?id=hvd.hxjh9p&amp;seq=240"/>
 <sp>
     <speaker>Κασσάνδρα</speaker>
     <l n="1250" corresp="urn:cts:greekLit:tlg0085.tlg005.perseus-grc2:1291">Ἅιδου πύλας δὲ τάσδ᾽ ἐγὼ προςεννέπω·</l>
@@ -1977,7 +1976,7 @@
     <speaker>Χορὸς Πρεσβυτῶν</speaker>
     <l n="1269" corresp="urn:cts:greekLit:tlg0085.tlg005.perseus-grc2:1310">καὶ πῶς; τόδ᾽ ὄζει θυμάτων ἐφεστίων.</l>
 </sp>
-<pb n="212"/>
+<pb n="212" facs="https://babel.hathitrust.org/cgi/pt?id=hvd.hxjh9p&amp;seq=241"/>
 <sp>
     <speaker>Κασσάνδρα</speaker>
     <l n="1270" corresp="urn:cts:greekLit:tlg0085.tlg005.perseus-grc2:1311">ὅμοιος ἀτμὸς ὥςπερ ἐκ τάφου πρέπει.</l>
@@ -2024,7 +2023,7 @@
     <l n="1296" corresp="urn:cts:greekLit:tlg0085.tlg005.perseus-grc2:1336">μάκαρες Πριάμου, <gap extent="??" reason="omitted"/></l>
     <l n="1297" corresp="urn:cts:greekLit:tlg0085.tlg005.perseus-grc2:1337">θεοτίμητος δ᾽ οἴκαδ᾽ ἱκάνει.</l>
 </sp>
-<pb n="213"/>
+<pb n="213" facs="https://babel.hathitrust.org/cgi/pt?id=hvd.hxjh9p&amp;seq=242"/>
 <sp>
     <speaker>Χορὸς Πρεσβυτῶν</speaker>
     <l n="1298" corresp="urn:cts:greekLit:tlg0085.tlg005.perseus-grc2:1338">νῦν δ᾽ εἰ προτέρων αἷμ᾽ ἀποτίσει,</l>
@@ -2083,7 +2082,7 @@
     <l n="1318" corresp="urn:cts:greekLit:tlg0085.tlg005.perseus-grc2:1358">οὐκ οἶδα βουλῆς ἧςτινος τυχὼν λέγω.</l>
     <l n="1319" corresp="urn:cts:greekLit:tlg0085.tlg005.perseus-grc2:1359">τοῦ δρῶντός ἐστι καὶ τὸ βουλεῦσαι πέρα.</l>
 </sp>
-<pb n="214"/>
+<pb n="214" facs="https://babel.hathitrust.org/cgi/pt?id=hvd.hxjh9p&amp;seq=243"/>
 <sp>
     <speaker>Χοροῦ Ι</speaker>
     <l n="1320" corresp="urn:cts:greekLit:tlg0085.tlg005.perseus-grc2:1360">κἀγὼ τοιοῦτός εἰμ', ἐπεὶ δυςμηχανῶ</l>
@@ -2133,7 +2132,7 @@
     <l n="1346" corresp="urn:cts:greekLit:tlg0085.tlg005.perseus-grc2:1386">τρίτην ἐπενδίδωμι, τοῦ κατὰ χθονὸς</l>
 </sp>
 
-<pb n="215"/>
+<pb n="215" facs="https://babel.hathitrust.org/cgi/pt?id=hvd.hxjh9p&amp;seq=244"/>
 <sp>
     <speaker>Κλυταιμνήστρα</speaker>
     <l n="1347" corresp="urn:cts:greekLit:tlg0085.tlg005.perseus-grc2:1387">Ἅιδου νεκρῶν σωτῆρος εὐκταίαν χάριν.</l>
@@ -2180,7 +2179,7 @@
     <l n="1375" corresp="urn:cts:greekLit:tlg0085.tlg005.perseus-grc2:1414">οὐδὲν τόδ᾽ ἀνδρὶ τῷδ᾽ ἐναντίον φέρων·</l>
     <l n="1376" corresp="urn:cts:greekLit:tlg0085.tlg005.perseus-grc2:1415">ὃς οὐ προτιμῶν, ὡςπερεὶ βοτοῦ μόρον,</l>
 </sp>
-<pb n="216"/>
+<pb n="216" facs="https://babel.hathitrust.org/cgi/pt?id=hvd.hxjh9p&amp;seq=245"/>
 <sp>
     <speaker>Κλυταιμνήστρα</speaker>
     <l n="1377" corresp="urn:cts:greekLit:tlg0085.tlg005.perseus-grc2:1416">μήλων φλεόντων εὐπόκοις νομεύμασιν,</l>
@@ -2223,7 +2222,7 @@
     <l n="1407" corresp="urn:cts:greekLit:tlg0085.tlg005.perseus-grc2:1444">ὃ μὲν γὰρ οὕτως· ἡ δέ τοι κύκνου δίκην</l>
     <l n="1408" corresp="urn:cts:greekLit:tlg0085.tlg005.perseus-grc2:1445">τὸν ὕστατον μέλψασα θανάσιμον γόον</l>
 </sp>
-<pb n="217"/>
+<pb n="217" facs="https://babel.hathitrust.org/cgi/pt?id=hvd.hxjh9p&amp;seq=246"/>
 <sp>
     <speaker>Κλυταιμνήστρα</speaker>
     <l n="1409" corresp="urn:cts:greekLit:tlg0085.tlg005.perseus-grc2:1446">κεῖται φιλήτωρ τῷδ᾽, ἐμοὶ δ᾽ ἐπήγαγεν</l>
@@ -2282,7 +2281,7 @@
     <l n="1436" corresp="urn:cts:greekLit:tlg0085.tlg005.perseus-grc2:1468">δαῖμον, ὃς ἐμπίτνεις δώμασι καὶ διφυί-</l>
     <l n="1437" corresp="urn:cts:greekLit:tlg0085.tlg005.perseus-grc2:1469">οισι Τανταλίδαισιν,</l>
 </sp>
-<pb n="218"/>
+<pb n="218" facs="https://babel.hathitrust.org/cgi/pt?id=hvd.hxjh9p&amp;seq=247"/>
 <sp>
     <speaker>Ζυγὸς Α</speaker>
     <l n="1438" corresp="urn:cts:greekLit:tlg0085.tlg005.perseus-grc2:1470">κράτος τ' ἰσόψυχον ἐκ γυναικῶν</l>
@@ -2335,7 +2334,7 @@
     <l n="1465" corresp="urn:cts:greekLit:tlg0085.tlg005.perseus-grc2:1497">αὐχεῖς εἶναι τόδε τοὔργον ἐμόν.</l>
     <l n="1466" corresp="urn:cts:greekLit:tlg0085.tlg005.perseus-grc2:1498">μηκέτι λεχθῇ δ᾽</l>
 </sp>
-<pb n="219"/>
+<pb n="219" facs="https://babel.hathitrust.org/cgi/pt?id=hvd.hxjh9p&amp;seq=248"/>
 <sp>
     <speaker>Κλυταιμνήστρα</speaker>
     <l n="1467" corresp="urn:cts:greekLit:tlg0085.tlg005.perseus-grc2:1499">Ἀγαμεμνονίαν εἶναί μ' ἄλοχον·</l>
@@ -2385,7 +2384,7 @@
     <l n="1495" corresp="urn:cts:greekLit:tlg0085.tlg005.perseus-grc2:1529">ξιφοδηλήτῳ</l>
     <l n="1496" corresp="urn:cts:greekLit:tlg0085.tlg005.perseus-grc2:1529b">θανάτῳ τίσας ἅπερ ἦρξεν.</l>
 </sp>
-<pb n="220"/>
+<pb n="220" facs="https://babel.hathitrust.org/cgi/pt?id=hvd.hxjh9p&amp;seq=249"/>
 <milestone unit="card" n="1530" resp="Smyth"/><sp>
     <speaker>Ζυγὸς Ε</speaker>
 <milestone unit="lyric" n="στρ. θ'."/>
@@ -2432,7 +2431,7 @@
     <l n="1525" corresp="urn:cts:greekLit:tlg0085.tlg005.perseus-grc2:1558">πόρθμευμ᾽ ἀχέων</l>
     <l n="1526" corresp="urn:cts:greekLit:tlg0085.tlg005.perseus-grc2:1559">πέρι χεῖρε βαλοῦσα φιλήσει.</l>
 </sp>
-<pb n="221"/>
+<pb n="221" facs="https://babel.hathitrust.org/cgi/pt?id=hvd.hxjh9p&amp;seq=250"/>
 <milestone unit="card" n="1560" resp="Smyth"/><sp>
     <speaker>Ζυγὸς Ε</speaker>
 <milestone unit="lyric" n="ἀντ. θ'."/>
@@ -2475,7 +2474,7 @@
     <l n="1556" corresp="urn:cts:greekLit:tlg0085.tlg005.perseus-grc2:1588">τλήμων Θυέστης μοῖραν εὕρετ᾽ ἀσφαλῆ,</l>
     <l n="1557" corresp="urn:cts:greekLit:tlg0085.tlg005.perseus-grc2:1589">τὸ μὴ θανὼν πατρῷον αἱμάξαι πέδον.</l>
 </sp>
-<pb n="222"/>
+<pb n="222" facs="https://babel.hathitrust.org/cgi/pt?id=hvd.hxjh9p&amp;seq=251"/>
 <sp>
     <speaker>Αἴγισθος</speaker>
     <l n="1558" corresp="urn:cts:greekLit:tlg0085.tlg005.perseus-grc2:1590">ἀστοξένια δὲ τοῦδε δύςθεος πατὴρ</l>
@@ -2518,7 +2517,7 @@
     <l n="1588" corresp="urn:cts:greekLit:tlg0085.tlg005.perseus-grc2:1619">γνώσει γέρων ὢν ὡς διδάσκεσθαι βαρὺ</l>
     <l n="1589" corresp="urn:cts:greekLit:tlg0085.tlg005.perseus-grc2:1620">τὸ τηλικούτῳ σωφρονεῖν εἰρημένον.</l>
 </sp>
-<pb n="223"/>
+<pb n="223" facs="https://babel.hathitrust.org/cgi/pt?id=hvd.hxjh9p&amp;seq=252"/>
 <sp>
     <speaker>Αἴγισθος</speaker>
     <l n="1590" corresp="urn:cts:greekLit:tlg0085.tlg005.perseus-grc2:1621">δεσμὸς δὲ καὶ τὸ γῆρας αἵ τε νήστιδες</l>
@@ -2567,7 +2566,7 @@
     <l n="1617" corresp="urn:cts:greekLit:tlg0085.tlg005.perseus-grc2:1647">ὅπως κατελθὼν δεῦρο πρευμενεῖ τύχῃ</l>
     <l n="1618" corresp="urn:cts:greekLit:tlg0085.tlg005.perseus-grc2:1648">ἀμφοῖν γένηται τοῖνδε παγκρατὴς φονεύς;</l>
 </sp>
-<pb n="224"/>
+<pb n="224" facs="https://babel.hathitrust.org/cgi/pt?id=hvd.hxjh9p&amp;seq=253"/>
 <milestone unit="card" n="1649" resp="Smyth"/><sp>
     <speaker>Αἴγισθος</speaker>
     <l n="1619" corresp="urn:cts:greekLit:tlg0085.tlg005.perseus-grc2:1649">ἀλλ᾽ ἐπεὶ δοκεῖς τάδ᾽ ἔρδειν κοὐ λέγειν, γνώσει τάχα.</l>
@@ -2626,7 +2625,7 @@
     <speaker>Αἴγισθος</speaker>
     <l n="1639" corresp="urn:cts:greekLit:tlg0085.tlg005.perseus-grc2:1668">οἶδ᾽ ἐγὼ φεύγοντας ἄνδρας ἐλπίδας σιτουμένους.</l>
 </sp>
-<pb n="225"/>
+<pb n="225" facs="https://babel.hathitrust.org/cgi/pt?id=hvd.hxjh9p&amp;seq=254"/>
 <sp>
     <speaker>Χορὸς Πρεσβυτῶν</speaker>
     <l n="1640" corresp="urn:cts:greekLit:tlg0085.tlg005.perseus-grc2:1669">πρᾶσσε, πιαίνου, μιαίνων τὴν δίκην, ἐπεὶ πάρα.</l>
