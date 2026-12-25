@@ -58,7 +58,12 @@
     <encodingDesc>
       <projectDesc>
         <p>The English book, chapter, and section divisions mirror the citation hierarchy of the corresponding canonical Latin edition. Page boundaries and the translator's notes are retained from the complete 1889 volume.</p>
+        <p>This electronic text was produced from page images of the 1889 translation by Aubrey Stewart. Two language models, DeepSeek and Qwen 4, independently transcribed and structured the text. This procedure was modeled on double-keyboarding: the two outputs were compared automatically, and places where they differed were reviewed and corrected. The review included chapter and book divisions, paragraph boundaries, footnote markers and texts, quotations, verse lines, headings, and other structural features. Differences limited to insignificant punctuation or quotation-mark style were ignored.</p>
+        <p>Canonical section divisions were added in a separate stage. The reviewed English text was aligned independently by DeepSeek and Qwen 4 against the corresponding Latin text in <ref target="https://github.com/PerseusDL/canonical-latinLit">canonical-latinLit</ref>. The two proposed alignments were compared, and passages for which the models proposed different section boundaries were reviewed and corrected. Section boundaries were determined by correspondence of meaning rather than by proportional word counts. The resulting English divisions reproduce the book, chapter, and section citation structure of the canonical Latin edition while preserving the wording and sequence of the English translation.</p>
       </projectDesc>
+      <editorialDecl>
+        <p>The text therefore underwent two distinct rounds of model-assisted double-keyboarding: first for transcription and document structure, and subsequently for alignment with the canonical Latin section divisions. Human review concentrated on disagreements between the two independently generated versions and incorporated recorded manual corrections.</p>
+      </editorialDecl>
       <refsDecl n="CTS">
         <cRefPattern n="section" matchPattern="(\w+)\.(\w+)\.(\w+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1']/tei:div[@n='$2']/tei:div[@n='$3'])">
           <p>This pointer pattern extracts book, chapter, and section.</p>
