@@ -9,6 +9,7 @@ import re
 import subprocess
 
 from lxml import etree as ET
+from seneca_letters_verse import apply as apply_verse_overrides
 
 
 REPO = Path(__file__).resolve().parents[1]
@@ -268,12 +269,14 @@ def make_header():
         ET.SubElement(project, T + "p").text = paragraph
     editorial = ET.SubElement(encoding, T + "editorialDecl")
     ET.SubElement(editorial, T + "p").text = "The single CTS text follows the canonical Latin book, letter, and section hierarchy. Volume milestones mark the source-volume transition. Printed page breaks have volume-qualified numbers (for example, 2.44). Volume I breaks were matched to OCR from its local scan; Volumes II and III also link to the corresponding HathiTrust scan. Explanatory footnotes are embedded at their first alert and linked by ref targets."
+    ET.SubElement(editorial, T + "p").text = "Displayed quotations from poetry are encoded as quote elements with one l element per printed English line. A separate scan-based audit restored verse lineation flattened in the Volume I source and missed by the Volume III transcription. The canonical Perseus Latin and the two independent model transcriptions served as finding aids; the printed Gummere pages determined the English line breaks."
     # Preserve the tested CTS citation paths from Volume I.
     original = source_tree(VOLUMES[0][0], "1")
     for decl in original.xpath('//t:encodingDesc/t:refsDecl', namespaces=NS):
         encoding.append(deepcopy(decl))
     rev = ET.SubElement(header, T + "revisionDesc")
     ET.SubElement(rev, T + "change", when="2026-12-29").text = "Combined reviewed Volume I–III English texts into one CTS translation with section alignment and volume milestones."
+    ET.SubElement(rev, T + "change", when="2026-12-29").text = "Audited quoted poetry against the three printed volumes, canonical Latin, and independent model transcriptions; restored missed quote and verse-line markup."
     return header
 
 
@@ -314,6 +317,7 @@ def main():
                     ET.SubElement(books[book_n], T + "milestone", unit="volume", n=volume, corresp="#source-v" + volume)
                 books[book_n].append(letter)
 
+    verse_count = apply_verse_overrides(root)
     # Every volume-III alert must resolve, and all XML IDs must be unique.
     ids = [x.get(XML + "id") for x in root.xpath('//*[@xml:id]', namespaces={"xml": XML[1:-1]})]
     if len(ids) != len(set(ids)):
@@ -354,7 +358,7 @@ def main():
     for path, volume in VOLUMES[:2]:
         if path.exists():
             path.rename(DEPRECATED / path.name)
-    print(f"Built {OUT}: {len(books)} books, {len(letters)} letters, {len(sections)} sections; {volume1_pages} Volume I pages; {note_count} Volume III notes and {alert_keys} alert keys")
+    print(f"Built {OUT}: {len(books)} books, {len(letters)} letters, {len(sections)} sections; {volume1_pages} Volume I pages; {note_count} Volume III notes and {alert_keys} alert keys; {verse_count} verse overrides")
 
 
 if __name__ == "__main__":
