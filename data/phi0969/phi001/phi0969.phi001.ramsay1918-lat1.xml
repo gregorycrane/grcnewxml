@@ -1,0 +1,918 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="lat">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Persius, Satires: Ramsay 1918 printed Latin</title>
+        <author>Persius</author>
+      <editor>G. G. Ramsay</editor></titleStmt>
+      <editionStmt><edition n="ramsay1918-lat1">Reviewed transcription of the 1918 Loeb printing</edition></editionStmt><publicationStmt>
+        <publisher>Open Greek and Latin</publisher><date when="2026-12-30">2026-12-30</date><idno type="CTS-URN">urn:cts:latinLit:phi0969.phi001.ramsay1918-lat1</idno></publicationStmt>
+      <sourceDesc>
+        <bibl>G. G. Ramsay, Juvenal and Persius, Loeb Classical Library, 1918.<ref target="https://archive.org/details/juvenalpersiuswi00juveuoft">Facing-page scan</ref>
+      </bibl>
+        </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <projectDesc>
+        <p>The supplied scan is the textual witness. DeepSeek and Qwen 4 independently transcribed 191 facing spreads (153 Juvenal, 38 Persius). A local comparison saved 502 decisions across both works; the Qwen reading is the starting point and selected DeepSeek readings replace only their reviewed spans. The canonical Perseus Latin supplies citations and an audit reference; its wording is not substituted for the scan. Raised numbers in English are links to Latin verse lines. Footnote alerts link to one note body, including when several alerts cite the same note. English sentence alignment remains future work.</p>
+      </projectDesc>
+      <refsDecl n="CTS">
+            <cRefPattern n="line" matchPattern="(\d+).(\d+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1']/tei:l[@n='$2'])">
+                <p>This pattern extracts lines within poems</p>
+            </cRefPattern>
+            <cRefPattern n="poem" matchPattern="(\d+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])">
+                <p>This pattern extracts poem</p>
+            </cRefPattern>
+        </refsDecl>
+      <refsDecl xml:id="CTS">
+          <citeStructure match="/TEI/text/body" use="@xml:base">
+            <citeStructure use="@n" match="div[@type]" n="chunk">
+              <citeStructure unit="line" delim=":" match="l" use="@n"/>
+            </citeStructure>
+          </citeStructure>
+        </refsDecl>
+</encodingDesc>
+    <revisionDesc>
+      <change>Reviewed transcription assembled from saved decisions. Recorded Qwen API cost for persius: US$0.86; DeepSeek API cost was not recorded in the checkpoints.</change>
+    </revisionDesc>
+  </teiHeader>
+  <text>
+    <body n="urn:cts:latinLit:phi0969.phi001.ramsay1918-lat1" xml:base="urn:cts:latinLit:phi0969.phi001.ramsay1918-lat1" xml:lang="lat">
+      <div type="edition" n="urn:cts:latinLit:phi0969.phi001.ramsay1918-lat1">
+        <div type="textpart" subtype="prologue" n="pr">
+          <pb n="310" facs="https://archive.org/details/juvenalpersiuswi00juveuoft/page/n395/mode/1up"/>
+          <l n="1" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:pr.1" xml:id="persius-ramsay1918-lat-pr-1">Nec fonte labra prolui caballino</l>
+          <l n="2" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:pr.2" xml:id="persius-ramsay1918-lat-pr-2">nec in bicipiti somniasse Parnaso</l>
+          <l n="3" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:pr.3" xml:id="persius-ramsay1918-lat-pr-3">memini, ut repente sic poeta prodirem.</l>
+          <l n="4" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:pr.4" xml:id="persius-ramsay1918-lat-pr-4">Heliconidasque pallidamque Pirenen</l>
+          <l n="5" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:pr.5" xml:id="persius-ramsay1918-lat-pr-5">illis remitto, quorum imagines lambunt</l>
+          <l n="6" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:pr.6" xml:id="persius-ramsay1918-lat-pr-6">hederae sequaces: ipse semipaganus</l>
+          <l n="7" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:pr.7" xml:id="persius-ramsay1918-lat-pr-7">ad sacra vatum carmen adfero nostrum.</l>
+          <l n="8" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:pr.8" xml:id="persius-ramsay1918-lat-pr-8">quis expedivit psittaco suum chaere,</l>
+          <l n="9" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:pr.9" xml:id="persius-ramsay1918-lat-pr-9">picamque docuit verba nostra conari?</l>
+          <l n="10" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:pr.10" xml:id="persius-ramsay1918-lat-pr-10">magister artis ingenique largitor</l>
+          <l n="11" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:pr.11" xml:id="persius-ramsay1918-lat-pr-11">venter, negatas artifex sequi voces;</l>
+          <l n="12" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:pr.12" xml:id="persius-ramsay1918-lat-pr-12">quod si dolosi spes refulserit nummi,</l>
+          <l n="13" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:pr.13" xml:id="persius-ramsay1918-lat-pr-13">corvos poetas et poetridas picas</l>
+          <l n="14" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:pr.14" xml:id="persius-ramsay1918-lat-pr-14">cantare credas Pegaseium nectar.</l>
+        </div>
+        <div type="textpart" subtype="satire" n="1">
+          <pb n="316" facs="https://archive.org/details/juvenalpersiuswi00juveuoft/page/n401/mode/1up"/>
+          <l n="1" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:1.1" xml:id="persius-ramsay1918-lat-1-1">“O curas hominum, o quantum est in rebus inane!”</l>
+          <l n="2" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:1.2" xml:id="persius-ramsay1918-lat-1-2">"quis leget haec?" "min tu istud ais? nemo her- cule.” “nemo?”</l>
+          <l n="3" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:1.3" xml:id="persius-ramsay1918-lat-1-3">“vel duo vel nemo.” “turpe et miserabile!” “quare?</l>
+          <l n="4" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:1.4" xml:id="persius-ramsay1918-lat-1-4">ne mihi Polydamas et Troiades Labeonem</l>
+          <l n="5" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:1.5" xml:id="persius-ramsay1918-lat-1-5">praetulerint? nugae. non, si quid turbida Roma</l>
+          <l n="6" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:1.6" xml:id="persius-ramsay1918-lat-1-6">elevet, accedas examenque improbum in illa</l>
+          <l n="7" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:1.7" xml:id="persius-ramsay1918-lat-1-7">castiges trutina, nec te quaesiveris extra.</l>
+          <l n="8" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:1.8" xml:id="persius-ramsay1918-lat-1-8">nam Romae<ref type="footnote-alert" n="1" target="#persius-ramsay1918-lat-p0316-n1">¹</ref> quis non—ah, si fas dicere—sed fas</l>
+          <l n="9" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:1.9" xml:id="persius-ramsay1918-lat-1-9">tunc cum ad canitiem et nostrum istud vivere<ref type="footnote-alert" n="2" target="#persius-ramsay1918-lat-p0316-n2">²</ref> triste</l>
+          <l n="10" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:1.10" xml:id="persius-ramsay1918-lat-1-10">aspexi ac nucibus facimus quaecumque relictis,</l>
+          <l n="11" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:1.11" xml:id="persius-ramsay1918-lat-1-11">cum sapimus patruos; tunc tunc ignoscite; (nolo:</l>
+          <l n="12" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:1.12" xml:id="persius-ramsay1918-lat-1-12">quid faciam? sed sum petulanti splene) cachinno.</l>
+          <note type="footnote" place="bottom" n="1" xml:id="persius-ramsay1918-lat-p0316-n1" facs="https://archive.org/details/juvenalpersiuswi00juveuoft/page/n401/mode/1up">
+            <p>The MSS. read Romae est or Romaest for Romae, and ae for a or ah.</p>
+          </note>
+          <note type="footnote" place="bottom" n="2" xml:id="persius-ramsay1918-lat-p0316-n2" facs="https://archive.org/details/juvenalpersiuswi00juveuoft/page/n401/mode/1up">
+            <p>The use of the Infinitive as a Noun is a special characteristic of Persius. So scire tuum (l. 27), ridere meum (l. 122), pappare minutum (iii. 17), etc.</p>
+          </note>
+          <pb n="318" facs="https://archive.org/details/juvenalpersiuswi00juveuoft/page/n403/mode/1up"/>
+          <l n="13" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:1.13" xml:id="persius-ramsay1918-lat-1-13">“Scribimus inclusi, numeros ille, hic pede liber,</l>
+          <l n="14" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:1.14" xml:id="persius-ramsay1918-lat-1-14">grande aliquid, quod pulmo animae praelargus anhelet.</l>
+          <l n="15" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:1.15" xml:id="persius-ramsay1918-lat-1-15">scilicet haec populo pexusque togaque recenti</l>
+          <l n="16" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:1.16" xml:id="persius-ramsay1918-lat-1-16">et natalicia tandem cum sardonyche albus</l>
+          <l n="17" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:1.17" xml:id="persius-ramsay1918-lat-1-17">sede leges celsa, liquido cum plasmate guttur</l>
+          <l n="18" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:1.18" xml:id="persius-ramsay1918-lat-1-18">mobile conlueris, patranti fractus ocello.</l>
+          <l n="19" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:1.19" xml:id="persius-ramsay1918-lat-1-19">tunc neque more probo videas nec voce serena</l>
+          <l n="20" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:1.20" xml:id="persius-ramsay1918-lat-1-20">ingentis trepidare Titos, cum carmina lumbum</l>
+          <l n="21" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:1.21" xml:id="persius-ramsay1918-lat-1-21">intrant et tremulo scalpuntur ubi intima versu.</l>
+          <l n="22" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:1.22" xml:id="persius-ramsay1918-lat-1-22">tun, vetule, auriculis alienis colligis escas,</l>
+          <l n="23" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:1.23" xml:id="persius-ramsay1918-lat-1-23">auriculis,<ref type="footnote-alert" n="1" target="#persius-ramsay1918-lat-p0318-n1">¹</ref> quibus et dicas cute perditus ‘ohe’?”</l>
+          <l n="24" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:1.24" xml:id="persius-ramsay1918-lat-1-24">“quo didicisse, nisi hoc fermentum et quae semel intus</l>
+          <l n="25" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:1.25" xml:id="persius-ramsay1918-lat-1-25">innata est rupto iecore exierit caprificus?</l>
+          <l n="26" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:1.26" xml:id="persius-ramsay1918-lat-1-26">en pallor seniumque!” “o mores, usque adeone</l>
+          <l n="27" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:1.27" xml:id="persius-ramsay1918-lat-1-27">scire tuum nihil est, nisi te scire hoc sciat alter?”</l>
+          <l n="28" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:1.28" xml:id="persius-ramsay1918-lat-1-28">“at pulchrum est digito monstrari et dicier ‘hic est’;</l>
+          <l n="29" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:1.29" xml:id="persius-ramsay1918-lat-1-29">ten cirratorum centum dictata fuisse</l>
+          <l n="30" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:1.30" xml:id="persius-ramsay1918-lat-1-30">pro nihilo pendes?”<ref type="footnote-alert" n="2" target="#persius-ramsay1918-lat-p0318-n2">²</ref> “ecce inter pocula quaerunt</l>
+          <note type="footnote" place="bottom" n="1" xml:id="persius-ramsay1918-lat-p0318-n1" facs="https://archive.org/details/juvenalpersiuswi00juveuoft/page/n403/mode/1up">
+            <p>Professor Housman adopts Madvig’s conjecture of articulis for auriculis, and translates “What? catering at your age for others’ ears with cates which you, disabled with gout and dropsy, must forgo?” (Classical Quarterly, Jan. 1913, p. 14. Subsequent references to Professor Housman are to be found in this article.)</p>
+          </note>
+          <note type="footnote" place="bottom" n="2" xml:id="persius-ramsay1918-lat-p0318-n2" facs="https://archive.org/details/juvenalpersiuswi00juveuoft/page/n403/mode/1up">
+            <p>pendas aP².</p>
+          </note>
+          <pb n="320" facs="https://archive.org/details/juvenalpersiuswi00juveuoft/page/n405/mode/1up"/>
+          <l n="31" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:1.31" xml:id="persius-ramsay1918-lat-1-31">Romulidae saturi, quid dia poemata narrent;</l>
+          <l n="32" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:1.32" xml:id="persius-ramsay1918-lat-1-32">hic aliquis, cui circum umeros hyacinthina laena est,</l>
+          <l n="33" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:1.33" xml:id="persius-ramsay1918-lat-1-33">rancidulum quiddam balba de nare locutus</l>
+          <l n="34" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:1.34" xml:id="persius-ramsay1918-lat-1-34">Phyllidas, Hypsipylas, vatum et plorabile siquid,</l>
+          <l n="35" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:1.35" xml:id="persius-ramsay1918-lat-1-35">eliquat ac tenero subplantat verba palato.</l>
+          <l n="36" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:1.36" xml:id="persius-ramsay1918-lat-1-36">adsensere viri: nunc non cinis ille poetae</l>
+          <l n="37" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:1.37" xml:id="persius-ramsay1918-lat-1-37">felix? non levior cippus nunc inprimit ossa?</l>
+          <l n="38" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:1.38" xml:id="persius-ramsay1918-lat-1-38">laudant convivae: nunc non e manibus illis,</l>
+          <l n="39" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:1.39" xml:id="persius-ramsay1918-lat-1-39">nunc non e tumulo fortunataque favilla</l>
+          <l n="40" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:1.40" xml:id="persius-ramsay1918-lat-1-40">nascentur violae?” “rides,” ait, “et nimis uncis</l>
+          <l n="41" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:1.41" xml:id="persius-ramsay1918-lat-1-41">naribus indulges. an erit qui velle recuset</l>
+          <l n="42" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:1.42" xml:id="persius-ramsay1918-lat-1-42">os populi meruisse et cedro digna locutus</l>
+          <l n="43" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:1.43" xml:id="persius-ramsay1918-lat-1-43">linquere nec scombros metuentia carmina nec tus?”</l>
+          <l n="44" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:1.44" xml:id="persius-ramsay1918-lat-1-44">“Quisquis es, o modo quem ex adverso dicere feci,</l>
+          <l n="45" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:1.45" xml:id="persius-ramsay1918-lat-1-45">non ego cum scribo, si forte quid aptius exit,</l>
+          <l n="46" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:1.46" xml:id="persius-ramsay1918-lat-1-46">quando haec rara avis est, si quid tamen aptius exit,</l>
+          <l n="47" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:1.47" xml:id="persius-ramsay1918-lat-1-47">laudari metuam; neque enim mihi cornea fibra est.</l>
+          <l n="48" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:1.48" xml:id="persius-ramsay1918-lat-1-48">sed recti finemque extremumque esse recuso</l>
+          <l n="49" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:1.49" xml:id="persius-ramsay1918-lat-1-49">‘euge’ tuum et ‘belle.’ nam ‘belle’ hoc excute totum:</l>
+          <l n="50" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:1.50" xml:id="persius-ramsay1918-lat-1-50">quid non intus habet? non hic est Ilias Atti</l>
+          <l n="51" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:1.51" xml:id="persius-ramsay1918-lat-1-51">ebria veratro? non siqua elegidia crudi</l>
+          <l n="52" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:1.52" xml:id="persius-ramsay1918-lat-1-52">dictarunt proceres? non quidquid denique lectis</l>
+          <l n="53" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:1.53" xml:id="persius-ramsay1918-lat-1-53">scribitur in citreis? calidum scis ponere sumen,</l>
+          <l n="54" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:1.54" xml:id="persius-ramsay1918-lat-1-54">scis comitem horridulum trita donare lacerna,</l>
+          <pb n="322" facs="https://archive.org/details/juvenalpersiuswi00juveuoft/page/n407/mode/1up"/>
+          <l n="55" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:1.55" xml:id="persius-ramsay1918-lat-1-55">et ‘verum’ inquis ‘amo, verum mihi dicite de me.’</l>
+          <l n="56" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:1.56" xml:id="persius-ramsay1918-lat-1-56">qui pote? vis dicam? nugaris, cum tibi, calve,</l>
+          <l n="57" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:1.57" xml:id="persius-ramsay1918-lat-1-57">pinguis aqualiculus propenso<ref type="footnote-alert" n="1" target="#persius-ramsay1918-lat-p0322-n1">¹</ref> sesquipede extet.</l>
+          <l n="58" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:1.58" xml:id="persius-ramsay1918-lat-1-58">o Iane, a tergo quem nulla ciconia pinsit,</l>
+          <l n="59" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:1.59" xml:id="persius-ramsay1918-lat-1-59">nec manus auriculas imitari mobilis albas,</l>
+          <l n="60" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:1.60" xml:id="persius-ramsay1918-lat-1-60">nec linguae quantum sitiat canis Apula tantum!<ref type="footnote-alert" n="2" target="#persius-ramsay1918-lat-p0322-n2">²</ref></l>
+          <l n="61" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:1.61" xml:id="persius-ramsay1918-lat-1-61">vos, o patricius sanguis, quos vivere fas est</l>
+          <l n="62" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:1.62" xml:id="persius-ramsay1918-lat-1-62">occipiti caeco, posticae occurrite sannae.</l>
+          <l n="63" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:1.63" xml:id="persius-ramsay1918-lat-1-63">quis populi sermo est?” “quis enim, nisi carmina molli</l>
+          <l n="64" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:1.64" xml:id="persius-ramsay1918-lat-1-64">nunc demum numero fluere, ut per leve severos</l>
+          <l n="65" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:1.65" xml:id="persius-ramsay1918-lat-1-65">effundat iunctura ungues? scit tendere versum</l>
+          <l n="66" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:1.66" xml:id="persius-ramsay1918-lat-1-66">non secus ac si oculo rubricam derigat uno.</l>
+          <l n="67" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:1.67" xml:id="persius-ramsay1918-lat-1-67">sive opus in mores, in luxum, in prandia regum</l>
+          <l n="68" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:1.68" xml:id="persius-ramsay1918-lat-1-68">dicere, res grandes nostro dat Musa poetae.”</l>
+          <l n="69" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:1.69" xml:id="persius-ramsay1918-lat-1-69">“ecce modo heroas sensus adferre videmus<ref type="footnote-alert" n="3" target="#persius-ramsay1918-lat-p0322-n3">³</ref></l>
+          <l n="70" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:1.70" xml:id="persius-ramsay1918-lat-1-70">nugari solitos graece, nec ponere lucum</l>
+          <l n="71" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:1.71" xml:id="persius-ramsay1918-lat-1-71">artifices nec rus saturum laudare, ubi corbes</l>
+          <l n="72" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:1.72" xml:id="persius-ramsay1918-lat-1-72">et focus et porci et fumosa Palilia faeno,</l>
+          <l n="73" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:1.73" xml:id="persius-ramsay1918-lat-1-73">unde Remus sulcoque terens dentalia, Quinti.</l>
+          <note type="footnote" place="bottom" n="1" xml:id="persius-ramsay1918-lat-p0322-n1" facs="https://archive.org/details/juvenalpersiuswi00juveuoft/page/n407/mode/1up">
+            <p>propenso PA²L: protenso E: protento Prisc.</p>
+          </note>
+          <note type="footnote" place="bottom" n="2" xml:id="persius-ramsay1918-lat-p0322-n2" facs="https://archive.org/details/juvenalpersiuswi00juveuoft/page/n407/mode/1up">
+            <p>tantum L²: tante EPL¹.</p>
+          </note>
+          <note type="footnote" place="bottom" n="3" xml:id="persius-ramsay1918-lat-p0322-n3" facs="https://archive.org/details/juvenalpersiuswi00juveuoft/page/n407/mode/1up">
+            <p>videmus ABP²: docemus EP¹.</p>
+          </note>
+          <pb n="324" facs="https://archive.org/details/juvenalpersiuswi00juveuoft/page/n409/mode/1up"/>
+          <l n="74" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:1.74" xml:id="persius-ramsay1918-lat-1-74">cum<ref type="footnote-alert" n="1" target="#persius-ramsay1918-lat-p0324-n1">¹</ref> trepida ante boves dictatorem induit uxor</l>
+          <l n="75" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:1.75" xml:id="persius-ramsay1918-lat-1-75">et tua aratra domum lictor tulit: euge poeta!</l>
+          <l n="76" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:1.76" xml:id="persius-ramsay1918-lat-1-76">est nunc Brisaei quem venosus liber Acci,</l>
+          <l n="77" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:1.77" xml:id="persius-ramsay1918-lat-1-77">sunt quos Pacuviusque et verrucosa moretur</l>
+          <l n="78" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:1.78" xml:id="persius-ramsay1918-lat-1-78">Antiopa, aerumnis cor luctificabile fulta.</l>
+          <l n="79" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:1.79" xml:id="persius-ramsay1918-lat-1-79">hos pueris monitus patres infundere lippos</l>
+          <l n="80" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:1.80" xml:id="persius-ramsay1918-lat-1-80">cum videas, quaerisne unde haec sartago loquendi</l>
+          <l n="81" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:1.81" xml:id="persius-ramsay1918-lat-1-81">venerit in linguas, unde istud dedecus, in quo</l>
+          <l n="82" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:1.82" xml:id="persius-ramsay1918-lat-1-82">trossulus exultat tibi per subsellia levis?</l>
+          <l n="83" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:1.83" xml:id="persius-ramsay1918-lat-1-83">“Nilne pudet capiti non posse pericula cano</l>
+          <l n="84" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:1.84" xml:id="persius-ramsay1918-lat-1-84">pellere, quin tepidum hoc optes audire ‘decenter’?</l>
+          <l n="85" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:1.85" xml:id="persius-ramsay1918-lat-1-85">‘fur es,’ ait Pedio. Pedius quid? crimina rasis</l>
+          <l n="86" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:1.86" xml:id="persius-ramsay1918-lat-1-86">librat in antithetis, doctas posuisse figuras</l>
+          <l n="87" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:1.87" xml:id="persius-ramsay1918-lat-1-87">laudatur: ‘bellum hoc.’ hoc bellum? an, Romule, ceves?</l>
+          <l n="88" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:1.88" xml:id="persius-ramsay1918-lat-1-88">men moveat? quippe et, cantet si naufragus, assem</l>
+          <l n="89" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:1.89" xml:id="persius-ramsay1918-lat-1-89">protulerim? cantas, cum fracta te in trabe pictum</l>
+          <l n="90" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:1.90" xml:id="persius-ramsay1918-lat-1-90">ex umero portes? verum, nec nocte paratum,</l>
+          <l n="91" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:1.91" xml:id="persius-ramsay1918-lat-1-91">plorabit qui me volet incurvasse querella.”</l>
+          <l n="92" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:1.92" xml:id="persius-ramsay1918-lat-1-92">“Sed numeris decor est et iunctura addita crudis.</l>
+          <note type="footnote" place="bottom" n="1" xml:id="persius-ramsay1918-lat-p0324-n1" facs="https://archive.org/details/juvenalpersiuswi00juveuoft/page/n409/mode/1up">
+            <p>cum P¹: quem EaP²L.</p>
+          </note>
+          <pb n="326" facs="https://archive.org/details/juvenalpersiuswi00juveuoft/page/n411/mode/1up"/>
+          <l n="93" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:1.93" xml:id="persius-ramsay1918-lat-1-93">claudere sic versum didicit 'Berecyntius Attis,'</l>
+          <l n="94" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:1.94" xml:id="persius-ramsay1918-lat-1-94">et 'qui caeruleum dirimebat Nerea delphin';</l>
+          <l n="95" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:1.95" xml:id="persius-ramsay1918-lat-1-95">sic 'costam longo subduximus Appennino.'"</l>
+          <l n="96" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:1.96" xml:id="persius-ramsay1918-lat-1-96">"arma virum! nonne hoc spumosum et cortice pingui,</l>
+          <l n="97" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:1.97" xml:id="persius-ramsay1918-lat-1-97">ut ramale vetus vegrandi subere coctum?</l>
+          <l n="98" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:1.98" xml:id="persius-ramsay1918-lat-1-98">quidnam igitur tenerum et laxa cervice legendum?"</l>
+          <l n="99" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:1.99" xml:id="persius-ramsay1918-lat-1-99">"'torva Mimalloneis implerunt cornua bombis,'</l>
+          <l n="100" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:1.100" xml:id="persius-ramsay1918-lat-1-100">et 'raptum vitulo caput ablatura superbo</l>
+          <l n="101" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:1.101" xml:id="persius-ramsay1918-lat-1-101">Bassaris,' et 'lyncem Maenas flexura corymbis</l>
+          <l n="102" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:1.102" xml:id="persius-ramsay1918-lat-1-102">euhion ingeminat, reparabilis adsonat echo!'"</l>
+          <l n="103" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:1.103" xml:id="persius-ramsay1918-lat-1-103">"haec fierent, si testiculi vena ulla paterni</l>
+          <l n="104" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:1.104" xml:id="persius-ramsay1918-lat-1-104">viveret in nobis? summa delumbe saliva</l>
+          <l n="105" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:1.105" xml:id="persius-ramsay1918-lat-1-105">hoc natat in labris, et in udo est Maenas et Attis,</l>
+          <l n="106" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:1.106" xml:id="persius-ramsay1918-lat-1-106">nec pluteum caedit nec demorsos sapit unguis."</l>
+          <l n="107" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:1.107" xml:id="persius-ramsay1918-lat-1-107">"Sed quid opus teneras mordaci radere vero</l>
+          <l n="108" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:1.108" xml:id="persius-ramsay1918-lat-1-108">auriculas? vide sis ne maiorum tibi forte</l>
+          <l n="109" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:1.109" xml:id="persius-ramsay1918-lat-1-109">limina frigescant: sonat hic de nare canina</l>
+          <l n="110" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:1.110" xml:id="persius-ramsay1918-lat-1-110">littera." "per me equidem sint omnia protinus alba;</l>
+          <l n="111" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:1.111" xml:id="persius-ramsay1918-lat-1-111">nil moror: euge! omnes, omnes bene, mirae eritis res!</l>
+          <pb n="328" facs="https://archive.org/details/juvenalpersiuswi00juveuoft/page/n413/mode/1up"/>
+          <l n="112" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:1.112" xml:id="persius-ramsay1918-lat-1-112">hoc iuvat? ‘hic’ inquis ‘veto quisquam faxit oletum.</l>
+          <l n="113" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:1.113" xml:id="persius-ramsay1918-lat-1-113">pinge duos anguis: pueri, sacer est locus, extra</l>
+          <l n="114" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:1.114" xml:id="persius-ramsay1918-lat-1-114">meite: discedo. secuit Lucilius urbem,</l>
+          <l n="115" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:1.115" xml:id="persius-ramsay1918-lat-1-115">te Lupe, te Muci, et genuinum fregit in illis;</l>
+          <l n="116" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:1.116" xml:id="persius-ramsay1918-lat-1-116">omne vafer vitium ridenti Flaccus amico</l>
+          <l n="117" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:1.117" xml:id="persius-ramsay1918-lat-1-117">tangit et admissus circum praecordia ludit,</l>
+          <l n="118" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:1.118" xml:id="persius-ramsay1918-lat-1-118">callidus excusso populum suspendere naso:</l>
+          <l n="119" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:1.119" xml:id="persius-ramsay1918-lat-1-119">men<ref type="footnote-alert" n="1" target="#persius-ramsay1918-lat-p0328-n1">¹</ref> muttire nefas? nec clam? nec cum scrobe? nusquam?</l>
+          <l n="120" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:1.120" xml:id="persius-ramsay1918-lat-1-120">hic tamen infodiam. vidi, vidi ipse, libelle:</l>
+          <l n="121" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:1.121" xml:id="persius-ramsay1918-lat-1-121">auriculas asini quis non habet? hoc ego opertum,</l>
+          <l n="122" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:1.122" xml:id="persius-ramsay1918-lat-1-122">hoc ridere meum, tam nil, nullā tibi vendo</l>
+          <l n="123" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:1.123" xml:id="persius-ramsay1918-lat-1-123">Iliade. audaci quicumque adflate Cratino</l>
+          <l n="124" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:1.124" xml:id="persius-ramsay1918-lat-1-124">iratum Eupolidem praegrandi cum sene palles,</l>
+          <l n="125" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:1.125" xml:id="persius-ramsay1918-lat-1-125">aspice et haec, si forte aliquid decoctius audis.</l>
+          <l n="126" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:1.126" xml:id="persius-ramsay1918-lat-1-126">inde vaporata lector mihi ferveat aure,</l>
+          <l n="127" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:1.127" xml:id="persius-ramsay1918-lat-1-127">non hic qui in crepidas Graiorum ludere gestit</l>
+          <l n="128" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:1.128" xml:id="persius-ramsay1918-lat-1-128">sordidus et lusco qui possit dicere ‘lusce’</l>
+          <l n="129" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:1.129" xml:id="persius-ramsay1918-lat-1-129">sese<ref type="footnote-alert" n="2" target="#persius-ramsay1918-lat-p0328-n2">²</ref> aliquem credens, Italo quod honore supinus</l>
+          <l n="130" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:1.130" xml:id="persius-ramsay1918-lat-1-130">fregerit heminas Arreti aedilis iniquas,</l>
+          <note type="footnote" place="bottom" n="1" xml:id="persius-ramsay1918-lat-p0328-n1" facs="https://archive.org/details/juvenalpersiuswi00juveuoft/page/n413/mode/1up">
+            <p>men P²: me Büch.</p>
+          </note>
+          <note type="footnote" place="bottom" n="2" xml:id="persius-ramsay1918-lat-p0328-n2" facs="https://archive.org/details/juvenalpersiuswi00juveuoft/page/n413/mode/1up">
+            <p>sese aL: seque P.</p>
+          </note>
+          <pb n="330" facs="https://archive.org/details/juvenalpersiuswi00juveuoft/page/n415/mode/1up"/>
+          <l n="131" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:1.131" xml:id="persius-ramsay1918-lat-1-131">nec qui abaco numeros et secto in pulvere metas</l>
+          <l n="132" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:1.132" xml:id="persius-ramsay1918-lat-1-132">scit risisse vafer, multum gaudere paratus,</l>
+          <l n="133" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:1.133" xml:id="persius-ramsay1918-lat-1-133">si cynico barbam petulans nonaria vellat.</l>
+          <l n="134" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:1.134" xml:id="persius-ramsay1918-lat-1-134">his mane edictum, post prandia Calliroen do.”</l>
+        </div>
+        <div type="textpart" subtype="satire" n="2">
+          <pb n="334" facs="https://archive.org/details/juvenalpersiuswi00juveuoft/page/n419/mode/1up"/>
+          <l n="1" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:2.1" xml:id="persius-ramsay1918-lat-2-1">Hunc, Macrine, diem numera meliore lapillo,</l>
+          <l n="2" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:2.2" xml:id="persius-ramsay1918-lat-2-2">qui tibi labentis apponit candidus annos.</l>
+          <l n="3" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:2.3" xml:id="persius-ramsay1918-lat-2-3">funde merum Genio. non tu prece poscis emaci</l>
+          <l n="4" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:2.4" xml:id="persius-ramsay1918-lat-2-4">quae nisi seductis nequeas committere divis.</l>
+          <l n="5" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:2.5" xml:id="persius-ramsay1918-lat-2-5">at bona pars procerum tacita libabit<ref type="footnote-alert" n="1" target="#persius-ramsay1918-lat-p0334-n1">¹</ref> acerra;</l>
+          <l n="6" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:2.6" xml:id="persius-ramsay1918-lat-2-6">haut cuivis promptum est murmurque humilesque susurros</l>
+          <l n="7" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:2.7" xml:id="persius-ramsay1918-lat-2-7">tollere de templis et aperto vivere voto.</l>
+          <l n="8" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:2.8" xml:id="persius-ramsay1918-lat-2-8">“mens bona, fama, fides” haec clare et ut audiat hospes;</l>
+          <l n="9" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:2.9" xml:id="persius-ramsay1918-lat-2-9">illa sibi introrsum et sub lingua murmurat: “o si</l>
+          <l n="10" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:2.10" xml:id="persius-ramsay1918-lat-2-10">ebulliat patruus, praeclarum funus!” et “o si</l>
+          <l n="11" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:2.11" xml:id="persius-ramsay1918-lat-2-11">sub rastro crepet argenti mihi seria dextro</l>
+          <l n="12" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:2.12" xml:id="persius-ramsay1918-lat-2-12">Hercule! pupillumve utinam, quem proximus heres</l>
+          <l n="13" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:2.13" xml:id="persius-ramsay1918-lat-2-13">inpello, expungam! namque est<ref type="footnote-alert" n="2" target="#persius-ramsay1918-lat-p0334-n2">²</ref> scabiosus et acri</l>
+          <l n="14" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:2.14" xml:id="persius-ramsay1918-lat-2-14">bile tumet. Nerio iam tertia conditur<ref type="footnote-alert" n="3" target="#persius-ramsay1918-lat-p0334-n3">³</ref> uxor!”</l>
+          <l n="15" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:2.15" xml:id="persius-ramsay1918-lat-2-15">haec sancte ut poscas, Tiberino in gurgite mergis</l>
+          <l n="16" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:2.16" xml:id="persius-ramsay1918-lat-2-16">mane caput bis terque et noctem flumine purgas?</l>
+          <note type="footnote" place="bottom" n="1" xml:id="persius-ramsay1918-lat-p0334-n1" facs="https://archive.org/details/juvenalpersiuswi00juveuoft/page/n419/mode/1up">
+            <p>libavit P.</p>
+          </note>
+          <note type="footnote" place="bottom" n="2" xml:id="persius-ramsay1918-lat-p0334-n2" facs="https://archive.org/details/juvenalpersiuswi00juveuoft/page/n419/mode/1up">
+            <p>namque est P²: nam est P¹: nam et est aL.</p>
+          </note>
+          <note type="footnote" place="bottom" n="3" xml:id="persius-ramsay1918-lat-p0334-n3" facs="https://archive.org/details/juvenalpersiuswi00juveuoft/page/n419/mode/1up">
+            <p>ducitur Servius ap. Virg. Geo. iv. 256; vulgo conditur.</p>
+          </note>
+          <pb n="336" facs="https://archive.org/details/juvenalpersiuswi00juveuoft/page/n421/mode/1up"/>
+          <l n="17" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:2.17" xml:id="persius-ramsay1918-lat-2-17">Heus age, responde (minimum est quod scire laboro):</l>
+          <l n="18" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:2.18" xml:id="persius-ramsay1918-lat-2-18">de Iove quid sentis? estne ut praeponere cures</l>
+          <l n="19" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:2.19" xml:id="persius-ramsay1918-lat-2-19">hunc—“cuinam?” cuinam? vis Staio? an scilicet haeres?</l>
+          <l n="20" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:2.20" xml:id="persius-ramsay1918-lat-2-20">quis potior iudex puerisve quis aptior orbis?</l>
+          <l n="21" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:2.21" xml:id="persius-ramsay1918-lat-2-21">hoc igitur, quo tu Iovis aurem impellere temptas,</l>
+          <l n="22" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:2.22" xml:id="persius-ramsay1918-lat-2-22">dic agedum Staio: “pro Iuppiter! o bone,” clamet,</l>
+          <l n="23" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:2.23" xml:id="persius-ramsay1918-lat-2-23">“Iuppiter!” at sese non clamet Iuppiter ipse?</l>
+          <l n="24" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:2.24" xml:id="persius-ramsay1918-lat-2-24">ignovisse putas, quia, cum tonat, ocius ilex</l>
+          <l n="25" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:2.25" xml:id="persius-ramsay1918-lat-2-25">sulpure discutitur sacro quam tuque domusque?</l>
+          <l n="26" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:2.26" xml:id="persius-ramsay1918-lat-2-26">an quia non fibris ovium Ergennaque iubente</l>
+          <l n="27" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:2.27" xml:id="persius-ramsay1918-lat-2-27">triste iaces lucis evitandumque bidental,</l>
+          <l n="28" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:2.28" xml:id="persius-ramsay1918-lat-2-28">idcirco stolidam praebet tibi vellere barbam</l>
+          <l n="29" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:2.29" xml:id="persius-ramsay1918-lat-2-29">Iuppiter? aut quidnam est qua tu mercede deorum</l>
+          <l n="30" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:2.30" xml:id="persius-ramsay1918-lat-2-30">emeris auriculas? pulmone et lactibus unctis?</l>
+          <l n="31" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:2.31" xml:id="persius-ramsay1918-lat-2-31">Ecce avia aut metuens divum matertera cunis</l>
+          <l n="32" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:2.32" xml:id="persius-ramsay1918-lat-2-32">exemit puerum, frontemque atque uda labella</l>
+          <l n="33" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:2.33" xml:id="persius-ramsay1918-lat-2-33">infami digito et lustralibus ante salivis</l>
+          <l n="34" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:2.34" xml:id="persius-ramsay1918-lat-2-34">expiat, urentis oculos inhibere perita;</l>
+          <l n="35" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:2.35" xml:id="persius-ramsay1918-lat-2-35">tunc manibus quatit et spem macram supplice voto</l>
+          <pb n="338" facs="https://archive.org/details/juvenalpersiuswi00juveuoft/page/n423/mode/1up"/>
+          <l n="36" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:2.36" xml:id="persius-ramsay1918-lat-2-36">nunc Licini in campos, nunc Crassi mittit in aedis:</l>
+          <l n="37" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:2.37" xml:id="persius-ramsay1918-lat-2-37">“hunc optent generum rex et regina; puellae</l>
+          <l n="38" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:2.38" xml:id="persius-ramsay1918-lat-2-38">hunc rapiant; quidquid calcaverit hic, rosa fiat.”</l>
+          <l n="39" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:2.39" xml:id="persius-ramsay1918-lat-2-39">ast ego nutrici non mando vota; negato,</l>
+          <l n="40" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:2.40" xml:id="persius-ramsay1918-lat-2-40">Iuppiter, haec illi, quamvis te albata rogarit !<ref type="footnote-alert" n="1" target="#persius-ramsay1918-lat-p0338-n1">¹</ref></l>
+          <l n="41" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:2.41" xml:id="persius-ramsay1918-lat-2-41">Poscis opem nervis corpusque fidele senectae.</l>
+          <l n="42" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:2.42" xml:id="persius-ramsay1918-lat-2-42">esto, age; sed grandes patinae tuccetaque crassa</l>
+          <l n="43" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:2.43" xml:id="persius-ramsay1918-lat-2-43">adnuere his superos vetuere Iovemque morantur.</l>
+          <l n="44" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:2.44" xml:id="persius-ramsay1918-lat-2-44">Rem struere exoptas caeso bove Mercuriumque</l>
+          <l n="45" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:2.45" xml:id="persius-ramsay1918-lat-2-45">accersis fibra: “da fortunare penatis,</l>
+          <l n="46" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:2.46" xml:id="persius-ramsay1918-lat-2-46">da pecus et gregibus fetum !” quo pessime, pacto,</l>
+          <l n="47" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:2.47" xml:id="persius-ramsay1918-lat-2-47">tot tibi cum in flammis<ref type="footnote-alert" n="2" target="#persius-ramsay1918-lat-p0338-n2">²</ref> iunicum omenta liquescant?</l>
+          <l n="48" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:2.48" xml:id="persius-ramsay1918-lat-2-48">et tamen hic extis et opimo vincere ferto</l>
+          <l n="49" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:2.49" xml:id="persius-ramsay1918-lat-2-49">intendit: “iam crescit ager, iam crescit ovile,</l>
+          <l n="50" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:2.50" xml:id="persius-ramsay1918-lat-2-50">iam dabitur, iam iam”—donec deceptus et exspes</l>
+          <l n="51" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:2.51" xml:id="persius-ramsay1918-lat-2-51">nequiquam fundo suspiret nummus in imo.</l>
+          <l n="52" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:2.52" xml:id="persius-ramsay1918-lat-2-52">Si tibi crateras argenti incusaque pingui</l>
+          <l n="53" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:2.53" xml:id="persius-ramsay1918-lat-2-53">auro dona feram, sudes et pectore laevo</l>
+          <l n="54" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:2.54" xml:id="persius-ramsay1918-lat-2-54">excutiat guttas laetari praetrepidum cor.</l>
+          <l n="55" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:2.55" xml:id="persius-ramsay1918-lat-2-55">hinc illud subiit, auro sacras quod ovato</l>
+          <l n="56" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:2.56" xml:id="persius-ramsay1918-lat-2-56">perducis facies; nam fratres inter aenos</l>
+          <note type="footnote" place="bottom" n="1" xml:id="persius-ramsay1918-lat-p0338-n1" facs="https://archive.org/details/juvenalpersiuswi00juveuoft/page/n423/mode/1up">
+            <p>rogarit P : rogabit aL.</p>
+          </note>
+          <note type="footnote" place="bottom" n="2" xml:id="persius-ramsay1918-lat-p0338-n2" facs="https://archive.org/details/juvenalpersiuswi00juveuoft/page/n423/mode/1up">
+            <p>flammas aL.</p>
+          </note>
+          <pb n="340" facs="https://archive.org/details/juvenalpersiuswi00juveuoft/page/n425/mode/1up"/>
+          <l n="57" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:2.57" xml:id="persius-ramsay1918-lat-2-57">somnia pituita qui purgatissima mittunt</l>
+          <l n="58" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:2.58" xml:id="persius-ramsay1918-lat-2-58">praecipui sunto sitque illis aurea barba.</l>
+          <l n="59" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:2.59" xml:id="persius-ramsay1918-lat-2-59">aurum vasa Numae Saturniaque impulit aera</l>
+          <l n="60" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:2.60" xml:id="persius-ramsay1918-lat-2-60">Vestalesque urnas et Tuscum fictile mutat.</l>
+          <l n="61" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:2.61" xml:id="persius-ramsay1918-lat-2-61">O curvae in terris animae et caelestium inanis!</l>
+          <l n="62" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:2.62" xml:id="persius-ramsay1918-lat-2-62">quid iuvat hoc, templis nostros immittere mores</l>
+          <l n="63" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:2.63" xml:id="persius-ramsay1918-lat-2-63">et bona dis ex hac scelerata ducere pulpa?</l>
+          <l n="64" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:2.64" xml:id="persius-ramsay1918-lat-2-64">haec sibi corrupto casiam dissolvit olivo,</l>
+          <l n="65" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:2.65" xml:id="persius-ramsay1918-lat-2-65">et Calabrum coxit vitiato murice vellus;</l>
+          <l n="66" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:2.66" xml:id="persius-ramsay1918-lat-2-66">haec bacam conchae rasisse et stringere venas</l>
+          <l n="67" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:2.67" xml:id="persius-ramsay1918-lat-2-67">ferventis massae crudo de pulvere iussit.</l>
+          <l n="68" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:2.68" xml:id="persius-ramsay1918-lat-2-68">peccat et haec, peccat, vitio tamen utitur. at vos</l>
+          <l n="69" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:2.69" xml:id="persius-ramsay1918-lat-2-69">dicite, pontifices: in sancto quid facit aurum?</l>
+          <l n="70" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:2.70" xml:id="persius-ramsay1918-lat-2-70">nempe hoc quod Veneri donatae a virgine pupae.</l>
+          <l n="71" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:2.71" xml:id="persius-ramsay1918-lat-2-71">quin damus id superis, de magna quod dare lance</l>
+          <l n="72" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:2.72" xml:id="persius-ramsay1918-lat-2-72">non possit magni Messalae lippa propago:</l>
+          <l n="73" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:2.73" xml:id="persius-ramsay1918-lat-2-73">compositum ius fasque animo sanctosque recessus</l>
+          <l n="74" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:2.74" xml:id="persius-ramsay1918-lat-2-74">mentis et incoctum generoso pectus honesto.</l>
+          <l n="75" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:2.75" xml:id="persius-ramsay1918-lat-2-75">haec cedo ut admoveam templis, et farre litabo.</l>
+        </div>
+        <div type="textpart" subtype="satire" n="3">
+          <pb n="344" facs="https://archive.org/details/juvenalpersiuswi00juveuoft/page/n429/mode/1up"/>
+          <l n="1" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:3.1" xml:id="persius-ramsay1918-lat-3-1">“Nempe haec adsidue? iam clarum mane fenestras</l>
+          <l n="2" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:3.2" xml:id="persius-ramsay1918-lat-3-2">intrat et angustas extendit lumine rimas;</l>
+          <l n="3" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:3.3" xml:id="persius-ramsay1918-lat-3-3">stertimus, indomitum quod despumare Falernum</l>
+          <l n="4" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:3.4" xml:id="persius-ramsay1918-lat-3-4">sufficiat, quinta dum linea tangitur umbra.</l>
+          <l n="5" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:3.5" xml:id="persius-ramsay1918-lat-3-5">en quid agis? siccas insana canicula messes</l>
+          <l n="6" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:3.6" xml:id="persius-ramsay1918-lat-3-6">iam dudum coquit et patula pecus omne sub ulmo est”</l>
+          <l n="7" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:3.7" xml:id="persius-ramsay1918-lat-3-7">unus ait comitum. “verumne? itan? ocius adsit</l>
+          <l n="8" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:3.8" xml:id="persius-ramsay1918-lat-3-8">huc aliquis. nemon?” turgescit vitrea bilis:</l>
+          <l n="9" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:3.9" xml:id="persius-ramsay1918-lat-3-9">findor ut Arcadiae pecuaria rudere credas.</l>
+          <l n="10" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:3.10" xml:id="persius-ramsay1918-lat-3-10">iam liber et positis bicolor membrana capillis</l>
+          <l n="11" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:3.11" xml:id="persius-ramsay1918-lat-3-11">inque manus chartae nodosaque venit harundo;</l>
+          <l n="12" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:3.12" xml:id="persius-ramsay1918-lat-3-12">tunc querimur<ref type="footnote-alert" n="1" target="#persius-ramsay1918-lat-p0344-n1">¹</ref> crassus calamo quod pendeat umor,</l>
+          <l n="13" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:3.13" xml:id="persius-ramsay1918-lat-3-13">nigra set infusa vanescit<ref type="footnote-alert" n="2" target="#persius-ramsay1918-lat-p0344-n2">²</ref> sepia lympha;</l>
+          <l n="14" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:3.14" xml:id="persius-ramsay1918-lat-3-14">dilutas querimur geminet quod fistula guttas.</l>
+          <l n="15" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:3.15" xml:id="persius-ramsay1918-lat-3-15">O miser inque dies ultra miser, hucine rerum</l>
+          <l n="16" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:3.16" xml:id="persius-ramsay1918-lat-3-16">venimus? aut cur non potius teneroque columbo</l>
+          <l n="17" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:3.17" xml:id="persius-ramsay1918-lat-3-17">et similis regum pueris pappare minutum</l>
+          <l n="18" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:3.18" xml:id="persius-ramsay1918-lat-3-18">poscis et iratus mammae lallare recusas?</l>
+          <note type="footnote" place="bottom" n="1" xml:id="persius-ramsay1918-lat-p0344-n1" facs="https://archive.org/details/juvenalpersiuswi00juveuoft/page/n429/mode/1up">
+            <p>querimus a; queritur L: quaeritur P².</p>
+          </note>
+          <note type="footnote" place="bottom" n="2" xml:id="persius-ramsay1918-lat-p0344-n2" facs="https://archive.org/details/juvenalpersiuswi00juveuoft/page/n429/mode/1up">
+            <p>vanescat aL.</p>
+          </note>
+          <pb n="346" facs="https://archive.org/details/juvenalpersiuswi00juveuoft/page/n431/mode/1up"/>
+          <l n="19" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:3.19" xml:id="persius-ramsay1918-lat-3-19">“An tali studeam calamo?” cui verba? quid istas</l>
+          <l n="20" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:3.20" xml:id="persius-ramsay1918-lat-3-20">succinis ambages? tibi luditur. effluis amens,</l>
+          <l n="21" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:3.21" xml:id="persius-ramsay1918-lat-3-21">contemnere: sonat vitium percussa maligne</l>
+          <l n="22" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:3.22" xml:id="persius-ramsay1918-lat-3-22">respondet viridi non cocta fidelia limo.</l>
+          <l n="23" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:3.23" xml:id="persius-ramsay1918-lat-3-23">udum et molle lutum es, nunc nunc properandus et acri</l>
+          <l n="24" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:3.24" xml:id="persius-ramsay1918-lat-3-24">fingendus sine fine rota. sed rure paterno</l>
+          <l n="25" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:3.25" xml:id="persius-ramsay1918-lat-3-25">est tibi far modicum, purum et sine labe salinum</l>
+          <l n="26" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:3.26" xml:id="persius-ramsay1918-lat-3-26">(quid metuas?) cultrixque foci secura patella.</l>
+          <l n="27" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:3.27" xml:id="persius-ramsay1918-lat-3-27">hoc satis? an deceat pulmonem rumpere ventis,</l>
+          <l n="28" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:3.28" xml:id="persius-ramsay1918-lat-3-28">stemmate quod Tusco ramum millesime ducis</l>
+          <l n="29" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:3.29" xml:id="persius-ramsay1918-lat-3-29">censoremve tuum vel quod trabeate salutas?</l>
+          <l n="30" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:3.30" xml:id="persius-ramsay1918-lat-3-30">ad populum phaleras! ego te intus et in cute novi.</l>
+          <l n="31" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:3.31" xml:id="persius-ramsay1918-lat-3-31">non pudet ad morem discincti vivere Nattae?</l>
+          <l n="32" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:3.32" xml:id="persius-ramsay1918-lat-3-32">sed stupet hic vitio et fibris increvit opimum</l>
+          <l n="33" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:3.33" xml:id="persius-ramsay1918-lat-3-33">pingue, caret culpa, nescit quid perdat, et alto</l>
+          <l n="34" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:3.34" xml:id="persius-ramsay1918-lat-3-34">demersus summa rursus non bullit in unda.</l>
+          <l n="35" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:3.35" xml:id="persius-ramsay1918-lat-3-35">Magne pater divum, saevos punire tyrannos</l>
+          <l n="36" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:3.36" xml:id="persius-ramsay1918-lat-3-36">haut alia ratione velis, cum dira libido</l>
+          <l n="37" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:3.37" xml:id="persius-ramsay1918-lat-3-37">moverit ingenium ferventi tincta veneno:</l>
+          <l n="38" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:3.38" xml:id="persius-ramsay1918-lat-3-38">virtutem videant intabescantque relicta.</l>
+          <l n="39" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:3.39" xml:id="persius-ramsay1918-lat-3-39">anne magis Siculi gemuerunt aera iuvenci,</l>
+          <l n="40" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:3.40" xml:id="persius-ramsay1918-lat-3-40">et magis auratis pendens laquearibus ensis</l>
+          <pb n="348" facs="https://archive.org/details/juvenalpersiuswi00juveuoft/page/n433/mode/1up"/>
+          <l n="41" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:3.41" xml:id="persius-ramsay1918-lat-3-41">purpureas subter cervices terruit, “imus</l>
+          <l n="42" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:3.42" xml:id="persius-ramsay1918-lat-3-42">imus praecipites” quam si sibi dicat et intus</l>
+          <l n="43" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:3.43" xml:id="persius-ramsay1918-lat-3-43">palleat infelix quod proxima nesciat uxor?</l>
+          <l n="44" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:3.44" xml:id="persius-ramsay1918-lat-3-44">Saepe oculos, memini, tangebam parvus olivo,</l>
+          <l n="45" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:3.45" xml:id="persius-ramsay1918-lat-3-45">grandia si nollem morituri verba Catonis</l>
+          <l n="46" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:3.46" xml:id="persius-ramsay1918-lat-3-46">dicere<ref type="footnote-alert" n="1" target="#persius-ramsay1918-lat-p0348-n1">¹</ref> non sano multum laudanda magistro,</l>
+          <l n="47" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:3.47" xml:id="persius-ramsay1918-lat-3-47">quae pater adductis sudans audiret amicis.</l>
+          <l n="48" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:3.48" xml:id="persius-ramsay1918-lat-3-48">iure etenim id summum, quid dexter senio ferret</l>
+          <l n="49" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:3.49" xml:id="persius-ramsay1918-lat-3-49">scire erat in voto, damnosa canicula quantum</l>
+          <l n="50" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:3.50" xml:id="persius-ramsay1918-lat-3-50">raderet, angustae collo non fallier orcae,</l>
+          <l n="51" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:3.51" xml:id="persius-ramsay1918-lat-3-51">neu quis callidior buxum torquere flagello.</l>
+          <l n="52" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:3.52" xml:id="persius-ramsay1918-lat-3-52">Haut tibi inexpertum curvos deprendere mores,</l>
+          <l n="53" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:3.53" xml:id="persius-ramsay1918-lat-3-53">quaeque docet sapiens bracatis inlita Medis</l>
+          <l n="54" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:3.54" xml:id="persius-ramsay1918-lat-3-54">porticus, insomnis quibus et detonsa iuventus</l>
+          <l n="55" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:3.55" xml:id="persius-ramsay1918-lat-3-55">invigilat siliquis et grandi pasta polenta;</l>
+          <l n="56" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:3.56" xml:id="persius-ramsay1918-lat-3-56">et tibi, quae Samios diduxit<ref type="footnote-alert" n="2" target="#persius-ramsay1918-lat-p0348-n2">²</ref> littera ramos,</l>
+          <l n="57" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:3.57" xml:id="persius-ramsay1918-lat-3-57">surgentem dextro monstravit limite callem;<ref type="footnote-alert" n="3" target="#persius-ramsay1918-lat-p0348-n3">³</ref></l>
+          <l n="58" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:3.58" xml:id="persius-ramsay1918-lat-3-58">stertis adhuc? laxumque caput conpage soluta</l>
+          <note type="footnote" place="bottom" n="1" xml:id="persius-ramsay1918-lat-p0348-n1" facs="https://archive.org/details/juvenalpersiuswi00juveuoft/page/n433/mode/1up">
+            <p>dicere P: discere aL.</p>
+          </note>
+          <note type="footnote" place="bottom" n="2" xml:id="persius-ramsay1918-lat-p0348-n2" facs="https://archive.org/details/juvenalpersiuswi00juveuoft/page/n433/mode/1up">
+            <p>deduxit PaL.</p>
+          </note>
+          <note type="footnote" place="bottom" n="3" xml:id="persius-ramsay1918-lat-p0348-n3" facs="https://archive.org/details/juvenalpersiuswi00juveuoft/page/n433/mode/1up">
+            <p>callem P²LA²: collem P¹a.</p>
+          </note>
+          <pb n="350" facs="https://archive.org/details/juvenalpersiuswi00juveuoft/page/n435/mode/1up"/>
+          <l n="59" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:3.59" xml:id="persius-ramsay1918-lat-3-59">oscitat hesternum dissutis undique malis?</l>
+          <l n="60" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:3.60" xml:id="persius-ramsay1918-lat-3-60">est aliquid quo tendis, et in quod derigis<ref type="footnote-alert" n="1" target="#persius-ramsay1918-lat-p0350-n1">¹</ref> arcum?</l>
+          <l n="61" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:3.61" xml:id="persius-ramsay1918-lat-3-61">an passim sequeris corvos testaque lutoque,</l>
+          <l n="62" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:3.62" xml:id="persius-ramsay1918-lat-3-62">securus quo pes ferat, atque ex tempore vivis?</l>
+          <l n="63" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:3.63" xml:id="persius-ramsay1918-lat-3-63">Elleborum frustra, cum iam cutis aegra tumebit,</l>
+          <l n="64" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:3.64" xml:id="persius-ramsay1918-lat-3-64">poscentis videas: venienti occurrite morbo,</l>
+          <l n="65" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:3.65" xml:id="persius-ramsay1918-lat-3-65">et quid opus Cratero magnos promittere montis?</l>
+          <l n="66" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:3.66" xml:id="persius-ramsay1918-lat-3-66">discite et, o miseri, causas cognoscite rerum:</l>
+          <l n="67" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:3.67" xml:id="persius-ramsay1918-lat-3-67">quid sumus et quidnam victuri gignimur, ordo</l>
+          <l n="68" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:3.68" xml:id="persius-ramsay1918-lat-3-68">quis datus aut metae qua mollis flexus et unde,</l>
+          <l n="69" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:3.69" xml:id="persius-ramsay1918-lat-3-69">quis modus argento, quid fas optare, quid asper</l>
+          <l n="70" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:3.70" xml:id="persius-ramsay1918-lat-3-70">utile nummus habet, patriae carisque propinquis</l>
+          <l n="71" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:3.71" xml:id="persius-ramsay1918-lat-3-71">quantum elargiri deceat, quem te deus esse</l>
+          <l n="72" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:3.72" xml:id="persius-ramsay1918-lat-3-72">iussit et humana qua parte locatus es in re;</l>
+          <l n="73" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:3.73" xml:id="persius-ramsay1918-lat-3-73">disce, nec invideas quod multa fidelia putet</l>
+          <l n="74" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:3.74" xml:id="persius-ramsay1918-lat-3-74">in locuplete penu defensis pinguibus Vmbris,</l>
+          <l n="75" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:3.75" xml:id="persius-ramsay1918-lat-3-75">et piper et pernae, Marsi monumenta cluentis,<ref type="footnote-alert" n="2" target="#persius-ramsay1918-lat-p0350-n2">²</ref></l>
+          <l n="76" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:3.76" xml:id="persius-ramsay1918-lat-3-76">maenaque quod prima nondum defecerit orca.</l>
+          <l n="77" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:3.77" xml:id="persius-ramsay1918-lat-3-77">Hic aliquis de gente hircosa centurionum</l>
+          <l n="78" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:3.78" xml:id="persius-ramsay1918-lat-3-78">dicat: “quod sapio, satis est mihi. non ego curo</l>
+          <l n="79" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:3.79" xml:id="persius-ramsay1918-lat-3-79">esse quod Arcesilas aerumnosique Solones</l>
+          <note type="footnote" place="bottom" n="1" xml:id="persius-ramsay1918-lat-p0350-n1" facs="https://archive.org/details/juvenalpersiuswi00juveuoft/page/n435/mode/1up">
+            <p>derigis A²: dirigis P²: dirigas P.</p>
+          </note>
+          <note type="footnote" place="bottom" n="2" xml:id="persius-ramsay1918-lat-p0350-n2" facs="https://archive.org/details/juvenalpersiuswi00juveuoft/page/n435/mode/1up">
+            <p>eluentis P¹: clientis P²L.</p>
+          </note>
+          <pb n="352" facs="https://archive.org/details/juvenalpersiuswi00juveuoft/page/n437/mode/1up"/>
+          <l n="80" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:3.80" xml:id="persius-ramsay1918-lat-3-80">obstipo capite et figentes lumine terram,</l>
+          <l n="81" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:3.81" xml:id="persius-ramsay1918-lat-3-81">murmura cum secum et rabiosa silentia rodunt</l>
+          <l n="82" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:3.82" xml:id="persius-ramsay1918-lat-3-82">atque exporrecto trutinantur verba labello,</l>
+          <l n="83" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:3.83" xml:id="persius-ramsay1918-lat-3-83">aegroti veteris meditantes somnia, gigni</l>
+          <l n="84" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:3.84" xml:id="persius-ramsay1918-lat-3-84">de nihilo nihilum, in nihilum nil posse reverti.</l>
+          <l n="85" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:3.85" xml:id="persius-ramsay1918-lat-3-85">hoc est quod palles? cur quis non prandeat hoc est?”</l>
+          <l n="86" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:3.86" xml:id="persius-ramsay1918-lat-3-86">his populus ridet, multumque torosa iuventus</l>
+          <l n="87" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:3.87" xml:id="persius-ramsay1918-lat-3-87">ingeminat tremulos naso crispante cachinnos.</l>
+          <l n="88" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:3.88" xml:id="persius-ramsay1918-lat-3-88">“Inspice, nescio quid trepidat mihi pectus et aegris</l>
+          <l n="89" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:3.89" xml:id="persius-ramsay1918-lat-3-89">faucibus exsuperat gravis halitus, inspice sodes”</l>
+          <l n="90" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:3.90" xml:id="persius-ramsay1918-lat-3-90">qui dicit medico, iussus requiescere, postquam</l>
+          <l n="91" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:3.91" xml:id="persius-ramsay1918-lat-3-91">tertia conpositas vidit nox currere venas,</l>
+          <l n="92" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:3.92" xml:id="persius-ramsay1918-lat-3-92">de maiore domo modice sitiente lagoena</l>
+          <l n="93" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:3.93" xml:id="persius-ramsay1918-lat-3-93">lenia loturo sibi Surrentina rogavit.<ref type="footnote-alert" n="1" target="#persius-ramsay1918-lat-p0352-n1">¹</ref></l>
+          <l n="94" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:3.94" xml:id="persius-ramsay1918-lat-3-94">“heus bone, tu palles.” “nihil est.” “videas tamen istuc,</l>
+          <l n="95" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:3.95" xml:id="persius-ramsay1918-lat-3-95">quidquid id est: surgit tacite tibi lutea pellis.”</l>
+          <l n="96" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:3.96" xml:id="persius-ramsay1918-lat-3-96">“at tu deterius palles. ne sis mihi tutor.</l>
+          <l n="97" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:3.97" xml:id="persius-ramsay1918-lat-3-97">iam pridem hunc sepeli: tu restas.” “perge, tacebo.”</l>
+          <l n="98" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:3.98" xml:id="persius-ramsay1918-lat-3-98">turgidus hic epulis atque albo ventre lavatur,</l>
+          <l n="99" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:3.99" xml:id="persius-ramsay1918-lat-3-99">gutture sulpureas lente exhalante mefites.</l>
+          <l n="100" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:3.100" xml:id="persius-ramsay1918-lat-3-100">sed tremor inter vina subit calidumque trientem<ref type="footnote-alert" n="2" target="#persius-ramsay1918-lat-p0352-n2">²</ref></l>
+          <l n="101" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:3.101" xml:id="persius-ramsay1918-lat-3-101">excutit e manibus, dentes crepuere retecti,</l>
+          <l n="102" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:3.102" xml:id="persius-ramsay1918-lat-3-102">uncta cadunt laxis tunc pulmentaria labris.</l>
+          <l n="103" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:3.103" xml:id="persius-ramsay1918-lat-3-103">hinc tuba, candelae, tandemque beatulus alto</l>
+          <note type="footnote" place="bottom" n="1" xml:id="persius-ramsay1918-lat-p0352-n1" facs="https://archive.org/details/juvenalpersiuswi00juveuoft/page/n437/mode/1up">
+            <p>rogavit P : rogabit P¹ : rogabis aL.</p>
+          </note>
+          <note type="footnote" place="bottom" n="2" xml:id="persius-ramsay1918-lat-p0352-n2" facs="https://archive.org/details/juvenalpersiuswi00juveuoft/page/n437/mode/1up">
+            <p>triental φ.</p>
+          </note>
+          <pb n="354" facs="https://archive.org/details/juvenalpersiuswi00juveuoft/page/n439/mode/1up"/>
+          <l n="104" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:3.104" xml:id="persius-ramsay1918-lat-3-104">conpositus lecto crassisque lutatus amomis</l>
+          <l n="105" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:3.105" xml:id="persius-ramsay1918-lat-3-105">in portam rigidas calces extendit.  at illum</l>
+          <l n="106" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:3.106" xml:id="persius-ramsay1918-lat-3-106">hesterni capite induto subiere Quirites.</l>
+          <l n="107" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:3.107" xml:id="persius-ramsay1918-lat-3-107">“Tange, miser, venas et pone in pectore dextram.</l>
+          <l n="108" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:3.108" xml:id="persius-ramsay1918-lat-3-108">nil calet hic.  summosque pedes attinge manusque :</l>
+          <l n="109" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:3.109" xml:id="persius-ramsay1918-lat-3-109">non frigent.”  visa est si forte pecunia sive</l>
+          <l n="110" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:3.110" xml:id="persius-ramsay1918-lat-3-110">candida vicini subrisit molle puella,</l>
+          <l n="111" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:3.111" xml:id="persius-ramsay1918-lat-3-111">cor tibi rite salit?  positum est algente catino</l>
+          <l n="112" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:3.112" xml:id="persius-ramsay1918-lat-3-112">durum olus et populi cribro decussa farina :</l>
+          <l n="113" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:3.113" xml:id="persius-ramsay1918-lat-3-113">temptemus fauces; tenero latet ulcus in ore</l>
+          <l n="114" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:3.114" xml:id="persius-ramsay1918-lat-3-114">putre, quod haut deceat plebeia radere beta.</l>
+          <l n="115" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:3.115" xml:id="persius-ramsay1918-lat-3-115">alges, cum excussit membris timor albus aristas;</l>
+          <l n="116" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:3.116" xml:id="persius-ramsay1918-lat-3-116">nunc face supposita fervescit sanguis et ira</l>
+          <l n="117" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:3.117" xml:id="persius-ramsay1918-lat-3-117">scintillant oculi, dicisque facisque quod ipse</l>
+          <l n="118" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:3.118" xml:id="persius-ramsay1918-lat-3-118">non sani esse hominis non sanus iuret Orestes.</l>
+        </div>
+        <div type="textpart" subtype="satire" n="4">
+          <pb n="358" facs="https://archive.org/details/juvenalpersiuswi00juveuoft/page/n443/mode/1up"/>
+          <l n="1" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:4.1" xml:id="persius-ramsay1918-lat-4-1">“Rem populi tractas?” barbatum haec crede magistrum</l>
+          <l n="2" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:4.2" xml:id="persius-ramsay1918-lat-4-2">dicere, sorbitio tollit quem dira cicutae.</l>
+          <l n="3" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:4.3" xml:id="persius-ramsay1918-lat-4-3">quo fretus? dic hoc, magni pupille Pericli.</l>
+          <l n="4" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:4.4" xml:id="persius-ramsay1918-lat-4-4">scilicet ingenium et rerum prudentia velox</l>
+          <l n="5" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:4.5" xml:id="persius-ramsay1918-lat-4-5">ante pilos venit, dicenda tacendave calles.</l>
+          <l n="6" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:4.6" xml:id="persius-ramsay1918-lat-4-6">ergo ubi commota fervet plebecula bile,</l>
+          <l n="7" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:4.7" xml:id="persius-ramsay1918-lat-4-7">fert animus calidae fecisse silentia turbae</l>
+          <l n="8" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:4.8" xml:id="persius-ramsay1918-lat-4-8">maiestate manus. quid deinde loquere? “Quirites,</l>
+          <l n="9" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:4.9" xml:id="persius-ramsay1918-lat-4-9">hoc puta<ref type="footnote-alert" n="1" target="#persius-ramsay1918-lat-p0358-n1">¹</ref> non iustum est; illud male, rectius illud.”</l>
+          <l n="10" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:4.10" xml:id="persius-ramsay1918-lat-4-10">scis etenim iustum gemina suspendere lance</l>
+          <l n="11" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:4.11" xml:id="persius-ramsay1918-lat-4-11">ancipitis librae, rectum discernis ubi inter</l>
+          <l n="12" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:4.12" xml:id="persius-ramsay1918-lat-4-12">curva subit vel cum fallit pede regula varo,</l>
+          <l n="13" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:4.13" xml:id="persius-ramsay1918-lat-4-13">et potis es nigrum vitio praefigere theta.</l>
+          <l n="14" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:4.14" xml:id="persius-ramsay1918-lat-4-14">quin tu igitur, summa nequiquam pelle decorus,</l>
+          <l n="15" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:4.15" xml:id="persius-ramsay1918-lat-4-15">ante diem blando caudam iactare popello</l>
+          <l n="16" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:4.16" xml:id="persius-ramsay1918-lat-4-16">desinis, Anticyras melior sorbere meracas?</l>
+          <note type="footnote" place="bottom" n="1" xml:id="persius-ramsay1918-lat-p0358-n1" facs="https://archive.org/details/juvenalpersiuswi00juveuoft/page/n443/mode/1up">
+            <p>puto P²A²L.</p>
+          </note>
+          <pb n="360" facs="https://archive.org/details/juvenalpersiuswi00juveuoft/page/n445/mode/1up"/>
+          <l n="17" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:4.17" xml:id="persius-ramsay1918-lat-4-17">Quae tibi summa boni est? uncta vixisse patella</l>
+          <l n="18" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:4.18" xml:id="persius-ramsay1918-lat-4-18">semper et adsiduo curata cuticula sole?</l>
+          <l n="19" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:4.19" xml:id="persius-ramsay1918-lat-4-19">expecta, haut aliud respondeat haec anus. i nunc,</l>
+          <l n="20" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:4.20" xml:id="persius-ramsay1918-lat-4-20">“Dinomaches ego sum,” suffla, “sum candidus.” esto,</l>
+          <l n="21" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:4.21" xml:id="persius-ramsay1918-lat-4-21">dum ne deterius sapiat pannucia Baucis,</l>
+          <l n="22" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:4.22" xml:id="persius-ramsay1918-lat-4-22">cum bene discincto cantaverit ocima vernae.</l>
+          <l n="23" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:4.23" xml:id="persius-ramsay1918-lat-4-23">Vt nemo in sese temptat descendere, nemo,</l>
+          <l n="24" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:4.24" xml:id="persius-ramsay1918-lat-4-24">sed praecedenti<ref type="footnote-alert" n="1" target="#persius-ramsay1918-lat-p0360-n1">¹</ref> spectatur mantica tergo!</l>
+          <l n="25" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:4.25" xml:id="persius-ramsay1918-lat-4-25">quaesieris “nostin Vettidi praedia?” “cuius?”</l>
+          <l n="26" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:4.26" xml:id="persius-ramsay1918-lat-4-26">“dives arat Curibus quantum non miluus errat.”</l>
+          <l n="27" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:4.27" xml:id="persius-ramsay1918-lat-4-27">“hunc ais, hunc dis iratis genioque sinistro,</l>
+          <l n="28" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:4.28" xml:id="persius-ramsay1918-lat-4-28">qui, quandoque iugum pertusa ad compita figit,</l>
+          <l n="29" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:4.29" xml:id="persius-ramsay1918-lat-4-29">seriolae veterem metuens deradere limum,</l>
+          <l n="30" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:4.30" xml:id="persius-ramsay1918-lat-4-30">ingemit ‘hoc bene sit’ tunicatum cum sale mordens</l>
+          <l n="31" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:4.31" xml:id="persius-ramsay1918-lat-4-31">caepe, et farrata<ref type="footnote-alert" n="2" target="#persius-ramsay1918-lat-p0360-n2">²</ref> pueris plaudentibus olla<ref type="footnote-alert" n="2" target="#persius-ramsay1918-lat-p0360-n2">²</ref></l>
+          <l n="32" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:4.32" xml:id="persius-ramsay1918-lat-4-32">pannosam faecem morientis sorbet aceti?”</l>
+          <l n="33" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:4.33" xml:id="persius-ramsay1918-lat-4-33">at si unctus cesses et figas in cute solem,</l>
+          <l n="34" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:4.34" xml:id="persius-ramsay1918-lat-4-34">est prope te ignotus, cubito qui tangat et acre</l>
+          <l n="35" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:4.35" xml:id="persius-ramsay1918-lat-4-35">despuat: “hi mores! penemque arcanaque lumbi</l>
+          <l n="36" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:4.36" xml:id="persius-ramsay1918-lat-4-36">runcantem populo marcentis pandere vulvas!</l>
+          <l n="37" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:4.37" xml:id="persius-ramsay1918-lat-4-37">tunc cum maxillis balanatum gausape pectas,</l>
+          <l n="38" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:4.38" xml:id="persius-ramsay1918-lat-4-38">inguinibus quare detonsus gurgulio extat?</l>
+          <l n="39" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:4.39" xml:id="persius-ramsay1918-lat-4-39">quinque palaestritae licet haec plantaria vellant</l>
+          <l n="40" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:4.40" xml:id="persius-ramsay1918-lat-4-40">elixasque nates labefactent forcipe adunca,</l>
+          <l n="41" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:4.41" xml:id="persius-ramsay1918-lat-4-41">non tamen ista filix ullo mansuescit aratro.”</l>
+          <l n="42" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:4.42" xml:id="persius-ramsay1918-lat-4-42">Caedimus inque vicem praebemus crura sagittis.</l>
+          <l n="43" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:4.43" xml:id="persius-ramsay1918-lat-4-43">vivitur hoc pacto, sic novimus. ilia subter</l>
+          <note type="footnote" place="bottom" n="1" xml:id="persius-ramsay1918-lat-p0360-n1" facs="https://archive.org/details/juvenalpersiuswi00juveuoft/page/n445/mode/1up">
+            <p>praecedentis L.</p>
+          </note>
+          <note type="footnote" place="bottom" n="2" xml:id="persius-ramsay1918-lat-p0360-n2" facs="https://archive.org/details/juvenalpersiuswi00juveuoft/page/n445/mode/1up">
+            <p>farrata olle PA²: farratam ollam L.</p>
+          </note>
+          <pb n="362" facs="https://archive.org/details/juvenalpersiuswi00juveuoft/page/n447/mode/1up"/>
+          <l n="44" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:4.44" xml:id="persius-ramsay1918-lat-4-44">caecum vulnus habes, sed lato balteus auro</l>
+          <l n="45" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:4.45" xml:id="persius-ramsay1918-lat-4-45">praetegit. ut mavis, da verba et decipe nervos,</l>
+          <l n="46" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:4.46" xml:id="persius-ramsay1918-lat-4-46">si potes. “Egregium cum me vicinia dicat,</l>
+          <l n="47" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:4.47" xml:id="persius-ramsay1918-lat-4-47">non credam?” viso si palles, inprobe, nummo,</l>
+          <l n="48" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:4.48" xml:id="persius-ramsay1918-lat-4-48">si facis in penem quidquid tibi venit, amarum</l>
+          <l n="49" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:4.49" xml:id="persius-ramsay1918-lat-4-49">si puteal multa cautus vibice flagellas,</l>
+          <l n="50" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:4.50" xml:id="persius-ramsay1918-lat-4-50">nequiquam populo bibulas donaveris aures.</l>
+          <l n="51" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:4.51" xml:id="persius-ramsay1918-lat-4-51">respue quod non es, tollat sua munera cerdo;</l>
+          <l n="52" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:4.52" xml:id="persius-ramsay1918-lat-4-52">tecum habita: noris quam sit tibi curta supellex.</l>
+        </div>
+        <div type="textpart" subtype="satire" n="5">
+          <pb n="368" facs="https://archive.org/details/juvenalpersiuswi00juveuoft/page/n453/mode/1up"/>
+          <l n="1" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:5.1" xml:id="persius-ramsay1918-lat-5-1">Vatibus hic mos est, centum sibi poscere voces,</l>
+          <l n="2" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:5.2" xml:id="persius-ramsay1918-lat-5-2">centum ora et linguas optare in carmina centum,</l>
+          <l n="3" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:5.3" xml:id="persius-ramsay1918-lat-5-3">fabula seu maesto ponatur hianda tragoedo,</l>
+          <l n="4" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:5.4" xml:id="persius-ramsay1918-lat-5-4">vulnera seu Parthi ducentis ab inguine ferrum.</l>
+          <l n="5" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:5.5" xml:id="persius-ramsay1918-lat-5-5">“Quorsum haec? aut quantas robusti carminis offas</l>
+          <l n="6" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:5.6" xml:id="persius-ramsay1918-lat-5-6">ingeris, ut par sit centeno gutture niti?</l>
+          <l n="7" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:5.7" xml:id="persius-ramsay1918-lat-5-7">grande locuturi nebulas Helicone legunto,</l>
+          <l n="8" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:5.8" xml:id="persius-ramsay1918-lat-5-8">si quibus aut Prognes aut si quibus olla Thyestae</l>
+          <l n="9" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:5.9" xml:id="persius-ramsay1918-lat-5-9">fervebit saepe insulso cenanda Glyconi.</l>
+          <l n="10" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:5.10" xml:id="persius-ramsay1918-lat-5-10">tu neque anhelanti, coquitur dum massa camino,</l>
+          <l n="11" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:5.11" xml:id="persius-ramsay1918-lat-5-11">folle premis ventos, nec clauso murmure raucus</l>
+          <l n="12" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:5.12" xml:id="persius-ramsay1918-lat-5-12">nescio quid tecum grave cornicaris inepte,</l>
+          <l n="13" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:5.13" xml:id="persius-ramsay1918-lat-5-13">nec scloppo tumidas intendis rumpere buccas.</l>
+          <pb n="370" facs="https://archive.org/details/juvenalpersiuswi00juveuoft/page/n455/mode/1up"/>
+          <l n="14" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:5.14" xml:id="persius-ramsay1918-lat-5-14">verba togae sequeris iunctura callidus acri,</l>
+          <l n="15" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:5.15" xml:id="persius-ramsay1918-lat-5-15">ore teres modico, pallentis radere mores</l>
+          <l n="16" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:5.16" xml:id="persius-ramsay1918-lat-5-16">doctus et ingenuo culpam defigere ludo.</l>
+          <l n="17" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:5.17" xml:id="persius-ramsay1918-lat-5-17">hinc trahe quae dicis<ref type="footnote-alert" n="1" target="#persius-ramsay1918-lat-p0370-n1">¹</ref> mensasque relinque Mycenis</l>
+          <l n="18" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:5.18" xml:id="persius-ramsay1918-lat-5-18">cum capite et pedibus plebeiaque prandia noris.”</l>
+          <l n="19" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:5.19" xml:id="persius-ramsay1918-lat-5-19">Non equidem hoc studeo, pullatis<ref type="footnote-alert" n="2" target="#persius-ramsay1918-lat-p0370-n2">²</ref> ut mihi nugis</l>
+          <l n="20" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:5.20" xml:id="persius-ramsay1918-lat-5-20">pagina turgescat dare pondus idonea fumo.</l>
+          <l n="21" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:5.21" xml:id="persius-ramsay1918-lat-5-21">secrete<ref type="footnote-alert" n="3" target="#persius-ramsay1918-lat-p0370-n3">³</ref> loquimur. tibi nunc hortante Camena</l>
+          <l n="22" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:5.22" xml:id="persius-ramsay1918-lat-5-22">excutienda damus praecordia, quantaque nostrae</l>
+          <l n="23" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:5.23" xml:id="persius-ramsay1918-lat-5-23">pars tua sit, Cornute, animae, tibi, dulcis amice,</l>
+          <l n="24" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:5.24" xml:id="persius-ramsay1918-lat-5-24">ostendisse iuvat. pulsa dinoscere cautus</l>
+          <l n="25" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:5.25" xml:id="persius-ramsay1918-lat-5-25">quid solidum crepet et pictae tectoria linguae.</l>
+          <l n="26" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:5.26" xml:id="persius-ramsay1918-lat-5-26">hic ego centenas ausim deposcere fauces,</l>
+          <l n="27" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:5.27" xml:id="persius-ramsay1918-lat-5-27">ut quantum mihi te sinuoso in pectore fixi,</l>
+          <l n="28" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:5.28" xml:id="persius-ramsay1918-lat-5-28">voce traham pura, totumque hoc verba resignent</l>
+          <l n="29" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:5.29" xml:id="persius-ramsay1918-lat-5-29">quod latet arcana non enarrabile fibra.</l>
+          <l n="30" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:5.30" xml:id="persius-ramsay1918-lat-5-30">Cum primum pavido custos mihi purpura cessit</l>
+          <l n="31" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:5.31" xml:id="persius-ramsay1918-lat-5-31">bullaque subcinctis Laribus donata pependit,</l>
+          <l n="32" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:5.32" xml:id="persius-ramsay1918-lat-5-32">cum blandi comites totaque impune Subura</l>
+          <l n="33" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:5.33" xml:id="persius-ramsay1918-lat-5-33">permisit sparsisse oculos iam candidus umbo,</l>
+          <l n="34" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:5.34" xml:id="persius-ramsay1918-lat-5-34">cumque iter ambiguum est et vitae nescius error</l>
+          <note type="footnote" place="bottom" n="1" xml:id="persius-ramsay1918-lat-p0370-n1" facs="https://archive.org/details/juvenalpersiuswi00juveuoft/page/n455/mode/1up">
+            <p>dicas L.</p>
+          </note>
+          <note type="footnote" place="bottom" n="2" xml:id="persius-ramsay1918-lat-p0370-n2" facs="https://archive.org/details/juvenalpersiuswi00juveuoft/page/n455/mode/1up">
+            <p>Some MSS. have bullatis.</p>
+          </note>
+          <note type="footnote" place="bottom" n="3" xml:id="persius-ramsay1918-lat-p0370-n3" facs="https://archive.org/details/juvenalpersiuswi00juveuoft/page/n455/mode/1up">
+            <p>secreti LA².</p>
+          </note>
+          <pb n="372" facs="https://archive.org/details/juvenalpersiuswi00juveuoft/page/n457/mode/1up"/>
+          <l n="35" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:5.35" xml:id="persius-ramsay1918-lat-5-35">diducit<ref type="footnote-alert" n="1" target="#persius-ramsay1918-lat-p0372-n1">¹</ref> trepidas ramosa in compita mentes,</l>
+          <l n="36" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:5.36" xml:id="persius-ramsay1918-lat-5-36">me tibi supposui. teneros tu suscipis annos</l>
+          <l n="37" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:5.37" xml:id="persius-ramsay1918-lat-5-37">Socratico, Cornute, sinu. tunc fallere sollers</l>
+          <l n="38" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:5.38" xml:id="persius-ramsay1918-lat-5-38">adposita intortos extendit regula mores</l>
+          <l n="39" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:5.39" xml:id="persius-ramsay1918-lat-5-39">et premitur ratione animus vincique laborat</l>
+          <l n="40" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:5.40" xml:id="persius-ramsay1918-lat-5-40">artificemque tuo ducit sub pollice vultum.</l>
+          <l n="41" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:5.41" xml:id="persius-ramsay1918-lat-5-41">tecum etenim longos memini consumere soles</l>
+          <l n="42" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:5.42" xml:id="persius-ramsay1918-lat-5-42">et tecum primas epulis decerpere noctes.</l>
+          <l n="43" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:5.43" xml:id="persius-ramsay1918-lat-5-43">unum opus, et requiem pariter disponimus ambo,</l>
+          <l n="44" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:5.44" xml:id="persius-ramsay1918-lat-5-44">atque verecunda laxamus seria mensa.</l>
+          <l n="45" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:5.45" xml:id="persius-ramsay1918-lat-5-45">non equidem hoc dubites, amborum foedere certo</l>
+          <l n="46" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:5.46" xml:id="persius-ramsay1918-lat-5-46">consentire dies et ab uno sidere duci.</l>
+          <l n="47" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:5.47" xml:id="persius-ramsay1918-lat-5-47">nostra vel aequali suspendit tempora Libra</l>
+          <l n="48" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:5.48" xml:id="persius-ramsay1918-lat-5-48">Parca tenax veri, seu nata fidelibus hora</l>
+          <l n="49" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:5.49" xml:id="persius-ramsay1918-lat-5-49">dividit in Geminos concordia fata duorum,</l>
+          <l n="50" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:5.50" xml:id="persius-ramsay1918-lat-5-50">Saturnumque gravem nostro Iove frangimus una,</l>
+          <l n="51" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:5.51" xml:id="persius-ramsay1918-lat-5-51">nescio quod certe est quod me tibi temperat astrum.</l>
+          <note type="footnote" place="bottom" n="1" xml:id="persius-ramsay1918-lat-p0372-n1" facs="https://archive.org/details/juvenalpersiuswi00juveuoft/page/n457/mode/1up">
+            <p>diducit A² and others : deducit Pa Büch. 1893, Owen.</p>
+          </note>
+          <pb n="374" facs="https://archive.org/details/juvenalpersiuswi00juveuoft/page/n459/mode/1up"/>
+          <l n="52" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:5.52" xml:id="persius-ramsay1918-lat-5-52">Mille hominum species et rerum discolor usus;</l>
+          <l n="53" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:5.53" xml:id="persius-ramsay1918-lat-5-53">velle suum cuique est, nec voto vivitur uno.</l>
+          <l n="54" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:5.54" xml:id="persius-ramsay1918-lat-5-54">mercibus hic Italis mutat sub sole recenti</l>
+          <l n="55" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:5.55" xml:id="persius-ramsay1918-lat-5-55">rugosum piper et pallentis grana cumini,</l>
+          <l n="56" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:5.56" xml:id="persius-ramsay1918-lat-5-56">hic satur inriguo mavult turgescere somno,</l>
+          <l n="57" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:5.57" xml:id="persius-ramsay1918-lat-5-57">hic campo indulget, hunc alea decoquit, ille</l>
+          <l n="58" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:5.58" xml:id="persius-ramsay1918-lat-5-58">in venerem putris; set cum lapidosa cheragra</l>
+          <l n="59" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:5.59" xml:id="persius-ramsay1918-lat-5-59">fecerit<ref type="footnote-alert" n="1" target="#persius-ramsay1918-lat-p0374-n1">¹</ref> articulos veteris ramalia fagi,</l>
+          <l n="60" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:5.60" xml:id="persius-ramsay1918-lat-5-60">tunc crassos transisse dies lucemque palustrem</l>
+          <l n="61" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:5.61" xml:id="persius-ramsay1918-lat-5-61">et sibi iam seri vitam<ref type="footnote-alert" n="2" target="#persius-ramsay1918-lat-p0374-n2">²</ref> ingemuere relictam.<ref type="footnote-alert" n="2" target="#persius-ramsay1918-lat-p0374-n2">²</ref></l>
+          <l n="62" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:5.62" xml:id="persius-ramsay1918-lat-5-62">At te nocturnis iuvat inpallescere chartis;</l>
+          <l n="63" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:5.63" xml:id="persius-ramsay1918-lat-5-63">cultor enim iuvenum purgatas inseris aures</l>
+          <l n="64" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:5.64" xml:id="persius-ramsay1918-lat-5-64">fruge Cleanthea. petite hinc puerique senesque</l>
+          <l n="65" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:5.65" xml:id="persius-ramsay1918-lat-5-65">finem animo certum miserisque viatica canis.</l>
+          <l n="66" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:5.66" xml:id="persius-ramsay1918-lat-5-66">“cras hoc fiet.” idem cras fiet.<ref type="footnote-alert" n="3" target="#persius-ramsay1918-lat-p0374-n3">³</ref> “quid? quasi magnum</l>
+          <l n="67" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:5.67" xml:id="persius-ramsay1918-lat-5-67">nempe diem donas?” sed cum lux altera venit,</l>
+          <l n="68" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:5.68" xml:id="persius-ramsay1918-lat-5-68">iam cras hesternum consumpsimus; ecce aliud cras</l>
+          <l n="69" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:5.69" xml:id="persius-ramsay1918-lat-5-69">egerit hos annos et semper paulum erit ultra.</l>
+          <l n="70" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:5.70" xml:id="persius-ramsay1918-lat-5-70">nam quamvis prope te, quamvis temone sub uno</l>
+          <note type="footnote" place="bottom" n="1" xml:id="persius-ramsay1918-lat-p0374-n1" facs="https://archive.org/details/juvenalpersiuswi00juveuoft/page/n459/mode/1up">
+            <p>fecerit a Büch: fregerit PL Sch. Owen.</p>
+          </note>
+          <note type="footnote" place="bottom" n="2" xml:id="persius-ramsay1918-lat-p0374-n2" facs="https://archive.org/details/juvenalpersiuswi00juveuoft/page/n459/mode/1up">
+            <p>vitam relictam aL Büch. 1893, Owen: vita relicta P (see iii. 38), Büch. 1910.<pb n="374" facs="https://archive.org/details/juvenalpersiuswi00juveuoft/page/n459/mode/1up"/> vitam relictum aL Büch. 1893, Owen: vita relicta P (see iii. 38), Büch. 1910.<pb n="374" facs="https://archive.org/details/juvenalpersiuswi00juveuoft/page/n459/mode/1up"/> i.e. the life of virtue which they have abandoned. Professor Housman takes this somewhat differently: “they mourn that life is a thing which they have left untouched” (l.c. p. 21). For the general meaning, cf. iii. 38: virtutem videant intabescantque relicta.</p>
+          </note>
+          <note type="footnote" place="bottom" n="3" xml:id="persius-ramsay1918-lat-p0374-n3" facs="https://archive.org/details/juvenalpersiuswi00juveuoft/page/n459/mode/1up">
+            <p>cras fiat a. So Housm.</p>
+          </note>
+          <pb n="376" facs="https://archive.org/details/juvenalpersiuswi00juveuoft/page/n461/mode/1up"/>
+          <l n="71" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:5.71" xml:id="persius-ramsay1918-lat-5-71">vertentem sese frustra sectabere canthum,</l>
+          <l n="72" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:5.72" xml:id="persius-ramsay1918-lat-5-72">cum rota posterior curras et in axe secundo.</l>
+          <l n="73" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:5.73" xml:id="persius-ramsay1918-lat-5-73">Libertate opus est. non hac, ut quisque Velina</l>
+          <l n="74" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:5.74" xml:id="persius-ramsay1918-lat-5-74">Publius emeruit, scabiosum tesserula far</l>
+          <l n="75" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:5.75" xml:id="persius-ramsay1918-lat-5-75">possidet. heu steriles veri, quibus una Quiritem</l>
+          <l n="76" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:5.76" xml:id="persius-ramsay1918-lat-5-76">vertigo facit. hic Dama est non tresis agaso,</l>
+          <l n="77" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:5.77" xml:id="persius-ramsay1918-lat-5-77">vappa lippus et in tenui farragine mendax;</l>
+          <l n="78" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:5.78" xml:id="persius-ramsay1918-lat-5-78">verterit hunc dominus, momento turbinis exit</l>
+          <l n="79" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:5.79" xml:id="persius-ramsay1918-lat-5-79">Marcus Dama: papae, Marco spondente recusas</l>
+          <l n="80" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:5.80" xml:id="persius-ramsay1918-lat-5-80">credere tu nummos? Marco sub iudice palles?</l>
+          <l n="81" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:5.81" xml:id="persius-ramsay1918-lat-5-81">Marcus dixit, ita est. adsigna, Marce, tabellas.</l>
+          <l n="82" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:5.82" xml:id="persius-ramsay1918-lat-5-82">haec mera libertas, hoc nobis pillea donant.</l>
+          <l n="83" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:5.83" xml:id="persius-ramsay1918-lat-5-83">“An quisquam est alius liber, nisi ducere vitam</l>
+          <l n="84" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:5.84" xml:id="persius-ramsay1918-lat-5-84">cui licet ut libuit? licet ut volo vivere: non sum</l>
+          <l n="85" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:5.85" xml:id="persius-ramsay1918-lat-5-85">liberior Bruto?” “mendose colligis,” inquit</l>
+          <l n="86" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:5.86" xml:id="persius-ramsay1918-lat-5-86">stoicus hic aurem mordaci lotus aceto:</l>
+          <l n="87" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:5.87" xml:id="persius-ramsay1918-lat-5-87">“hoc reliqum accipio, ‘licet’ illud et ‘ut volo’ tolle.”</l>
+          <pb n="378" facs="https://archive.org/details/juvenalpersiuswi00juveuoft/page/n463/mode/1up"/>
+          <l n="88" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:5.88" xml:id="persius-ramsay1918-lat-5-88">“Vindicta postquam meus a praetore recessi,</l>
+          <l n="89" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:5.89" xml:id="persius-ramsay1918-lat-5-89">cur mihi non liceat, iussit quodcumque voluntas,</l>
+          <l n="90" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:5.90" xml:id="persius-ramsay1918-lat-5-90">excepto siquid Masuri rubrica vetavit?”</l>
+          <l n="91" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:5.91" xml:id="persius-ramsay1918-lat-5-91">Disce, sed ira cadat naso rugosaque sanna,</l>
+          <l n="92" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:5.92" xml:id="persius-ramsay1918-lat-5-92">dum veteres avias tibi de pulmone revello.</l>
+          <l n="93" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:5.93" xml:id="persius-ramsay1918-lat-5-93">non praetoris erat stultis dare tenvia rerum</l>
+          <l n="94" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:5.94" xml:id="persius-ramsay1918-lat-5-94">officia, atque usum rapidae permittere vitae;</l>
+          <l n="95" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:5.95" xml:id="persius-ramsay1918-lat-5-95">sambucam citius caloni aptaveris alto.</l>
+          <l n="96" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:5.96" xml:id="persius-ramsay1918-lat-5-96">stat contra ratio et secretam garrit in aurem,</l>
+          <l n="97" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:5.97" xml:id="persius-ramsay1918-lat-5-97">ne liceat facere id quod quis vitiabit<ref type="footnote-alert" n="1" target="#persius-ramsay1918-lat-p0378-n1">¹</ref> agendo.</l>
+          <l n="98" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:5.98" xml:id="persius-ramsay1918-lat-5-98">publica lex hominum naturaque continet hoc fas,</l>
+          <l n="99" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:5.99" xml:id="persius-ramsay1918-lat-5-99">ut teneat vetitos inscitia debilis actus.</l>
+          <l n="100" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:5.100" xml:id="persius-ramsay1918-lat-5-100">diluis elleborum certo conpescere puncto</l>
+          <l n="101" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:5.101" xml:id="persius-ramsay1918-lat-5-101">nescius examen: vetat hoc natura medendi.</l>
+          <l n="102" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:5.102" xml:id="persius-ramsay1918-lat-5-102">navem si poscat sibi peronatus arator</l>
+          <l n="103" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:5.103" xml:id="persius-ramsay1918-lat-5-103">Luciferi rudis, exclamet<ref type="footnote-alert" n="2" target="#persius-ramsay1918-lat-p0378-n2">²</ref> Melicerta perisse</l>
+          <l n="104" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:5.104" xml:id="persius-ramsay1918-lat-5-104">frontem de rebus. Tibi recto vivere talo</l>
+          <l n="105" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:5.105" xml:id="persius-ramsay1918-lat-5-105">ars dedit et veri<ref type="footnote-alert" n="3" target="#persius-ramsay1918-lat-p0378-n3">³</ref> speciem<ref type="footnote-alert" n="4" target="#persius-ramsay1918-lat-p0378-n4">⁴</ref> dinoscere calles,</l>
+          <l n="106" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:5.106" xml:id="persius-ramsay1918-lat-5-106">nequa subaerato mendosum tinniat auro?</l>
+          <note type="footnote" place="bottom" n="1" xml:id="persius-ramsay1918-lat-p0378-n1" facs="https://archive.org/details/juvenalpersiuswi00juveuoft/page/n463/mode/1up">
+            <p>vitiabit L² Sch. : vitiavit PaL¹.</p>
+          </note>
+          <note type="footnote" place="bottom" n="2" xml:id="persius-ramsay1918-lat-p0378-n2" facs="https://archive.org/details/juvenalpersiuswi00juveuoft/page/n463/mode/1up">
+            <p>exclamat P.</p>
+          </note>
+          <note type="footnote" place="bottom" n="3" xml:id="persius-ramsay1918-lat-p0378-n3" facs="https://archive.org/details/juvenalpersiuswi00juveuoft/page/n463/mode/1up">
+            <p>veri aL Prisc. : veris P Büch. Owen.</p>
+          </note>
+          <note type="footnote" place="bottom" n="4" xml:id="persius-ramsay1918-lat-p0378-n4" facs="https://archive.org/details/juvenalpersiuswi00juveuoft/page/n463/mode/1up">
+            <p>speciem P Prisc. : specimen aL.</p>
+          </note>
+          <pb n="380" facs="https://archive.org/details/juvenalpersiuswi00juveuoft/page/n465/mode/1up"/>
+          <l n="107" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:5.107" xml:id="persius-ramsay1918-lat-5-107">quaeque sequenda forent quaeque evitanda vicissim,</l>
+          <l n="108" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:5.108" xml:id="persius-ramsay1918-lat-5-108">illa prius creta, mox haec carbone notasti?</l>
+          <l n="109" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:5.109" xml:id="persius-ramsay1918-lat-5-109">es modicus voti, presso lare, dulcis amicis?</l>
+          <l n="110" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:5.110" xml:id="persius-ramsay1918-lat-5-110">iam nunc adstringas, iam nunc granaria laxes,</l>
+          <l n="111" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:5.111" xml:id="persius-ramsay1918-lat-5-111">inque luto fixum possis transcendere nummum</l>
+          <l n="112" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:5.112" xml:id="persius-ramsay1918-lat-5-112">nec gluttu<ref type="footnote-alert" n="1" target="#persius-ramsay1918-lat-p0380-n1">¹</ref> sorbere salivam Mercurialem?</l>
+          <l n="113" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:5.113" xml:id="persius-ramsay1918-lat-5-113">“haec mea sunt, teneo” cum vere dixeris, esto</l>
+          <l n="114" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:5.114" xml:id="persius-ramsay1918-lat-5-114">liberque ac sapiens praetoribus ac Iove dextro.</l>
+          <l n="115" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:5.115" xml:id="persius-ramsay1918-lat-5-115">sin tu, cum fueris nostrae paulo ante farinae,</l>
+          <l n="116" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:5.116" xml:id="persius-ramsay1918-lat-5-116">pelliculam veterem retines et fronte politus</l>
+          <l n="117" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:5.117" xml:id="persius-ramsay1918-lat-5-117">astutam vapido servas in pectore volpem,</l>
+          <l n="118" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:5.118" xml:id="persius-ramsay1918-lat-5-118">quae dederam supra relego<ref type="footnote-alert" n="2" target="#persius-ramsay1918-lat-p0380-n2">²</ref> funemque reduco:</l>
+          <l n="119" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:5.119" xml:id="persius-ramsay1918-lat-5-119">nil tibi concessit ratio; digitum exere, peccas,</l>
+          <l n="120" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:5.120" xml:id="persius-ramsay1918-lat-5-120">et quid tam parvum est? sed nullo ture litabis,</l>
+          <l n="121" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:5.121" xml:id="persius-ramsay1918-lat-5-121">haereat in stultis brevis ut semuncia recti.</l>
+          <l n="122" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:5.122" xml:id="persius-ramsay1918-lat-5-122">haec miscere nefas; nec, cum sis cetera fossor,</l>
+          <l n="123" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:5.123" xml:id="persius-ramsay1918-lat-5-123">tris tantum ad numeros satyrum moveare Bathylli.</l>
+          <l n="124" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:5.124" xml:id="persius-ramsay1918-lat-5-124">“Liber ego.” unde datum hoc sumis,<ref type="footnote-alert" n="3" target="#persius-ramsay1918-lat-p0380-n3">³</ref> tot subdite rebus?</l>
+          <l n="125" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:5.125" xml:id="persius-ramsay1918-lat-5-125">an dominum ignoras nisi quem vindicta relaxat?</l>
+          <note type="footnote" place="bottom" n="1" xml:id="persius-ramsay1918-lat-p0380-n1" facs="https://archive.org/details/juvenalpersiuswi00juveuoft/page/n465/mode/1up">
+            <p>gluttu P: glutto aL.</p>
+          </note>
+          <note type="footnote" place="bottom" n="2" xml:id="persius-ramsay1918-lat-p0380-n2" facs="https://archive.org/details/juvenalpersiuswi00juveuoft/page/n465/mode/1up">
+            <p>Some MSS. have repeto.</p>
+          </note>
+          <note type="footnote" place="bottom" n="3" xml:id="persius-ramsay1918-lat-p0380-n3" facs="https://archive.org/details/juvenalpersiuswi00juveuoft/page/n465/mode/1up">
+            <p>sumis PL²: sentis aL¹ (cf. Hor. Sat. II. ii. 31).</p>
+          </note>
+          <pb n="382" facs="https://archive.org/details/juvenalpersiuswi00juveuoft/page/n467/mode/1up"/>
+          <l n="126" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:5.126" xml:id="persius-ramsay1918-lat-5-126">“i puer et strigiles Crispini ad balnea defer!”</l>
+          <l n="127" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:5.127" xml:id="persius-ramsay1918-lat-5-127">si increpuit, “cessas nugator?” servitium acre</l>
+          <l n="128" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:5.128" xml:id="persius-ramsay1918-lat-5-128">te nihil inpellit, nec quicquam extrinsecus intrat</l>
+          <l n="129" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:5.129" xml:id="persius-ramsay1918-lat-5-129">quod nervos agitet; sed si intus et in iecore aegro</l>
+          <l n="130" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:5.130" xml:id="persius-ramsay1918-lat-5-130">nascuntur domini, qui tu inpunitior exis</l>
+          <l n="131" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:5.131" xml:id="persius-ramsay1918-lat-5-131">atque hic, quem ad strigiles scutica et metus egit erilis?</l>
+          <l n="132" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:5.132" xml:id="persius-ramsay1918-lat-5-132">Mane piger stertis. “surge,” inquit Avaritia, “heia</l>
+          <l n="133" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:5.133" xml:id="persius-ramsay1918-lat-5-133">surge.” negas. instat: “surge,” inquit. “non queo.” “surge.”</l>
+          <l n="134" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:5.134" xml:id="persius-ramsay1918-lat-5-134">“et quid agam?” “rogas? en saperdas advehe Ponto,</l>
+          <l n="135" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:5.135" xml:id="persius-ramsay1918-lat-5-135">castoreum, stuppas, hebenum, tus, lubrica Coa;</l>
+          <l n="136" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:5.136" xml:id="persius-ramsay1918-lat-5-136">tolle recens primus piper ex<ref type="footnote-alert" n="1" target="#persius-ramsay1918-lat-p0382-n1">¹</ref> sitiente camelo;</l>
+          <l n="137" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:5.137" xml:id="persius-ramsay1918-lat-5-137">verte aliquid; iura.” “sed Iuppiter audiet.” “eheu,</l>
+          <l n="138" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:5.138" xml:id="persius-ramsay1918-lat-5-138">baro,<ref type="footnote-alert" n="2" target="#persius-ramsay1918-lat-p0382-n2">²</ref> regustatum digito terebrare salinum</l>
+          <l n="139" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:5.139" xml:id="persius-ramsay1918-lat-5-139">contentus perages, si vivere cum Iove tendis.”</l>
+          <l n="140" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:5.140" xml:id="persius-ramsay1918-lat-5-140">Iam pueris pellem succinctus et oenophorum aptas;</l>
+          <l n="141" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:5.141" xml:id="persius-ramsay1918-lat-5-141">“ocius ad navem!” nihil obstat quin trabe vasta</l>
+          <l n="142" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:5.142" xml:id="persius-ramsay1918-lat-5-142">Aegaeum rapias, ni sollers Luxuria ante</l>
+          <l n="143" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:5.143" xml:id="persius-ramsay1918-lat-5-143">seductum moneat: “quo deinde, insane, ruis, quo?</l>
+          <l n="144" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:5.144" xml:id="persius-ramsay1918-lat-5-144">quid tibi vis? calido sub pectore mascula bilis</l>
+          <note type="footnote" place="bottom" n="1" xml:id="persius-ramsay1918-lat-p0382-n1" facs="https://archive.org/details/juvenalpersiuswi00juveuoft/page/n467/mode/1up">
+            <p>e φ: et PaL; and so Housm.</p>
+          </note>
+          <note type="footnote" place="bottom" n="2" xml:id="persius-ramsay1918-lat-p0382-n2" facs="https://archive.org/details/juvenalpersiuswi00juveuoft/page/n467/mode/1up">
+            <p>baro P¹a: varo P²A²L.</p>
+          </note>
+          <pb n="384" facs="https://archive.org/details/juvenalpersiuswi00juveuoft/page/n469/mode/1up"/>
+          <l n="145" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:5.145" xml:id="persius-ramsay1918-lat-5-145">intumuit, quam non extinxerit urna cicutae?</l>
+          <l n="146" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:5.146" xml:id="persius-ramsay1918-lat-5-146">tu mare transilias? tibi torta cannabe fulto</l>
+          <l n="147" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:5.147" xml:id="persius-ramsay1918-lat-5-147">cena sit in transtro Veientanumque rubellum</l>
+          <l n="148" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:5.148" xml:id="persius-ramsay1918-lat-5-148">exhalet<ref type="footnote-alert" n="1" target="#persius-ramsay1918-lat-p0384-n1">¹</ref> vapida laesum pice sessilis obba?</l>
+          <l n="149" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:5.149" xml:id="persius-ramsay1918-lat-5-149">quid petis? ut nummi, quos hic quincunce modesto</l>
+          <l n="150" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:5.150" xml:id="persius-ramsay1918-lat-5-150">nutrieras, peragant<ref type="footnote-alert" n="2" target="#persius-ramsay1918-lat-p0384-n2">²</ref> avidos sudore deunces?</l>
+          <l n="151" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:5.151" xml:id="persius-ramsay1918-lat-5-151">indulge genio, carpamus dulcia, nostrum est</l>
+          <l n="152" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:5.152" xml:id="persius-ramsay1918-lat-5-152">quod vivis, cinis et manes et fabula fies.</l>
+          <l n="153" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:5.153" xml:id="persius-ramsay1918-lat-5-153">vive memor leti, fugit hora, hoc quod loquor inde est.”</l>
+          <l n="154" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:5.154" xml:id="persius-ramsay1918-lat-5-154">En quid agis? duplici in diversum scinderis hamo.</l>
+          <l n="155" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:5.155" xml:id="persius-ramsay1918-lat-5-155">huncine an hunc sequeris? subeas alternus oportet</l>
+          <l n="156" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:5.156" xml:id="persius-ramsay1918-lat-5-156">ancipiti obsequio dominos, alternus oberres.</l>
+          <l n="157" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:5.157" xml:id="persius-ramsay1918-lat-5-157">nec tu cum obstiteris semel instantique negaris</l>
+          <l n="158" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:5.158" xml:id="persius-ramsay1918-lat-5-158">parere imperio, “rupi iam vincula” dicas;</l>
+          <l n="159" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:5.159" xml:id="persius-ramsay1918-lat-5-159">nam et luctata canis nodum abripit, at tamen illi,</l>
+          <l n="160" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:5.160" xml:id="persius-ramsay1918-lat-5-160">cum fugit, a collo trahitur pars longa catenae.</l>
+          <l n="161" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:5.161" xml:id="persius-ramsay1918-lat-5-161">“Dave, cito, hoc credas iubeo, finire dolores</l>
+          <l n="162" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:5.162" xml:id="persius-ramsay1918-lat-5-162">praeteritos meditor”: crudum Chaerestratus unguem</l>
+          <l n="163" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:5.163" xml:id="persius-ramsay1918-lat-5-163">adrodens ait haec. “an siccis dedecus obstem</l>
+          <l n="164" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:5.164" xml:id="persius-ramsay1918-lat-5-164">cognatis? an rem patriam rumore sinistro</l>
+          <note type="footnote" place="bottom" n="1" xml:id="persius-ramsay1918-lat-p0384-n1" facs="https://archive.org/details/juvenalpersiuswi00juveuoft/page/n469/mode/1up">
+            <p>exalet P¹: exalat P².</p>
+          </note>
+          <note type="footnote" place="bottom" n="2" xml:id="persius-ramsay1918-lat-p0384-n2" facs="https://archive.org/details/juvenalpersiuswi00juveuoft/page/n469/mode/1up">
+            <p>pergant a.</p>
+          </note>
+          <pb n="386" facs="https://archive.org/details/juvenalpersiuswi00juveuoft/page/n471/mode/1up"/>
+          <l n="165" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:5.165" xml:id="persius-ramsay1918-lat-5-165">limen ad obscaenum frangam, dum Chrysidis udas</l>
+          <l n="166" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:5.166" xml:id="persius-ramsay1918-lat-5-166">ebrius ante fores extincta cum face canto?”</l>
+          <l n="167" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:5.167" xml:id="persius-ramsay1918-lat-5-167">“euge puer, sapias, dis depellentibus agnam</l>
+          <l n="168" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:5.168" xml:id="persius-ramsay1918-lat-5-168">percute.” “sed censen, plorabit, Dave, relicta?”</l>
+          <l n="169" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:5.169" xml:id="persius-ramsay1918-lat-5-169">“nugaris; solea, puer, obiurgabere rubra,</l>
+          <l n="170" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:5.170" xml:id="persius-ramsay1918-lat-5-170">ne trepidare velis atque artos rodere casses!</l>
+          <l n="171" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:5.171" xml:id="persius-ramsay1918-lat-5-171">nunc ferus et violens; at si vocet, haut mora, dicas</l>
+          <l n="172" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:5.172" xml:id="persius-ramsay1918-lat-5-172">‘quidnam igitur faciam? nec nunc, cum arcessat<ref type="footnote-alert" n="1" target="#persius-ramsay1918-lat-p0386-n1">¹</ref> et ultro</l>
+          <l n="173" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:5.173" xml:id="persius-ramsay1918-lat-5-173">supplicet, accedam?’ si totus et integer illinc</l>
+          <l n="174" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:5.174" xml:id="persius-ramsay1918-lat-5-174">exieras,<ref type="footnote-alert" n="2" target="#persius-ramsay1918-lat-p0386-n2">²</ref> nec nunc.” hic hic quod quaerimus, hic est,</l>
+          <l n="175" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:5.175" xml:id="persius-ramsay1918-lat-5-175">non in festuca, lictor quam iactat ineptus.</l>
+          <l n="176" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:5.176" xml:id="persius-ramsay1918-lat-5-176">Ius habet ille sui, palpo quem ducit hiantem</l>
+          <l n="177" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:5.177" xml:id="persius-ramsay1918-lat-5-177">cretata ambitio? vigila et cicer ingere large</l>
+          <l n="178" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:5.178" xml:id="persius-ramsay1918-lat-5-178">rixanti populo, nostra ut Floralia possint</l>
+          <l n="179" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:5.179" xml:id="persius-ramsay1918-lat-5-179">aprici meminisse senes! quid pulchrius? at cum</l>
+          <l n="180" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:5.180" xml:id="persius-ramsay1918-lat-5-180">Herodis venere dies unctaque fenestra</l>
+          <l n="181" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:5.181" xml:id="persius-ramsay1918-lat-5-181">dispositae pinguem nebulam vomuere lucernae</l>
+          <l n="182" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:5.182" xml:id="persius-ramsay1918-lat-5-182">portantes violas rubrumque amplexa catinum</l>
+          <note type="footnote" place="bottom" n="1" xml:id="persius-ramsay1918-lat-p0386-n1" facs="https://archive.org/details/juvenalpersiuswi00juveuoft/page/n471/mode/1up">
+            <p>accessor a: accersor L.</p>
+          </note>
+          <note type="footnote" place="bottom" n="2" xml:id="persius-ramsay1918-lat-p0386-n2" facs="https://archive.org/details/juvenalpersiuswi00juveuoft/page/n471/mode/1up">
+            <p>exieris L¹.</p>
+          </note>
+          <pb n="388" facs="https://archive.org/details/juvenalpersiuswi00juveuoft/page/n473/mode/1up"/>
+          <l n="183" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:5.183" xml:id="persius-ramsay1918-lat-5-183">cauda natat thynni, tumet alba fidelia vino,</l>
+          <l n="184" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:5.184" xml:id="persius-ramsay1918-lat-5-184">labra moves tacitus recutitaque sabbata palles.</l>
+          <l n="185" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:5.185" xml:id="persius-ramsay1918-lat-5-185">tum nigri lemures ovoque pericula rupto,</l>
+          <l n="186" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:5.186" xml:id="persius-ramsay1918-lat-5-186">tum grandes galli et cum sistro lusca sacerdos</l>
+          <l n="187" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:5.187" xml:id="persius-ramsay1918-lat-5-187">incussere deos inflantis corpora, si non</l>
+          <l n="188" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:5.188" xml:id="persius-ramsay1918-lat-5-188">praedictum ter mane caput gustaveris alli.</l>
+          <l n="189" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:5.189" xml:id="persius-ramsay1918-lat-5-189">Dixeris haec inter varicosos centuriones,</l>
+          <l n="190" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:5.190" xml:id="persius-ramsay1918-lat-5-190">continuo crassum ridet Pulfenius ingens</l>
+          <l n="191" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:5.191" xml:id="persius-ramsay1918-lat-5-191">et centum Graecos curto centusse licetur.</l>
+        </div>
+        <div type="textpart" subtype="satire" n="6">
+          <pb n="392" facs="https://archive.org/details/juvenalpersiuswi00juveuoft/page/n477/mode/1up"/>
+          <l n="1" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:6.1" xml:id="persius-ramsay1918-lat-6-1">Admovit iam bruma foco te, Basse, Sabino?</l>
+          <l n="2" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:6.2" xml:id="persius-ramsay1918-lat-6-2">iamne lyra et tetrico vivunt tibi pectine chordae?</l>
+          <l n="3" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:6.3" xml:id="persius-ramsay1918-lat-6-3">mire opifex numeris veterum primordia vocum</l>
+          <l n="4" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:6.4" xml:id="persius-ramsay1918-lat-6-4">atque marem strepitum fidis intendisse Latinae,</l>
+          <l n="5" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:6.5" xml:id="persius-ramsay1918-lat-6-5">mox iuvenes agitare iocos et pollice honesto</l>
+          <l n="6" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:6.6" xml:id="persius-ramsay1918-lat-6-6">egregius<ref type="footnote-alert" n="1" target="#persius-ramsay1918-lat-p0392-n1">¹</ref> lusisse senex.<ref type="footnote-alert" n="2" target="#persius-ramsay1918-lat-p0392-n2">²</ref> mihi nunc Ligus ora</l>
+          <l n="7" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:6.7" xml:id="persius-ramsay1918-lat-6-7">intepet hibernatque<ref type="footnote-alert" n="3" target="#persius-ramsay1918-lat-p0392-n3">³</ref> meum mare, qua latus ingens</l>
+          <l n="8" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:6.8" xml:id="persius-ramsay1918-lat-6-8">dant scopuli et multa litus se valle receptat.</l>
+          <l n="9" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:6.9" xml:id="persius-ramsay1918-lat-6-9">“Lunai portum, est operae, cognoscite, cives”:</l>
+          <l n="10" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:6.10" xml:id="persius-ramsay1918-lat-6-10">cor iubet hoc Enni, postquam destertuit esse</l>
+          <l n="11" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:6.11" xml:id="persius-ramsay1918-lat-6-11">Maeonides, quintus pavone ex Pythagoreo.</l>
+          <note type="footnote" place="bottom" n="1" xml:id="persius-ramsay1918-lat-p0392-n1" facs="https://archive.org/details/juvenalpersiuswi00juveuoft/page/n477/mode/1up">
+            <p>aegregius a: aegraecius P¹: aegregios P²L.</p>
+          </note>
+          <note type="footnote" place="bottom" n="2" xml:id="persius-ramsay1918-lat-p0392-n2" facs="https://archive.org/details/juvenalpersiuswi00juveuoft/page/n477/mode/1up">
+            <p>senes P²L.</p>
+          </note>
+          <note type="footnote" place="bottom" n="3" xml:id="persius-ramsay1918-lat-p0392-n3" facs="https://archive.org/details/juvenalpersiuswi00juveuoft/page/n477/mode/1up">
+            <p>Housm. suggests mite tepet vernatque (l.c. pp. 26–7).</p>
+          </note>
+          <pb n="394" facs="https://archive.org/details/juvenalpersiuswi00juveuoft/page/n479/mode/1up"/>
+          <l n="12" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:6.12" xml:id="persius-ramsay1918-lat-6-12">Hic ego securus volgi et quid praeparet auster</l>
+          <l n="13" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:6.13" xml:id="persius-ramsay1918-lat-6-13">infelix pecori securus et angulus ille</l>
+          <l n="14" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:6.14" xml:id="persius-ramsay1918-lat-6-14">vicini nostro quia pinguior; et si adeo omnes</l>
+          <l n="15" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:6.15" xml:id="persius-ramsay1918-lat-6-15">ditescant orti peioribus, usque recusem</l>
+          <l n="16" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:6.16" xml:id="persius-ramsay1918-lat-6-16">curvus ob id minui senio aut cenare sine uncto</l>
+          <l n="17" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:6.17" xml:id="persius-ramsay1918-lat-6-17">et signum in vapida naso tetigisse lagoena.</l>
+          <l n="18" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:6.18" xml:id="persius-ramsay1918-lat-6-18">discrepet his alius. geminos, horoscope, varo</l>
+          <l n="19" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:6.19" xml:id="persius-ramsay1918-lat-6-19">producis genio: solis natalibus est qui</l>
+          <l n="20" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:6.20" xml:id="persius-ramsay1918-lat-6-20">tinguat olus siccum muria vafer in calice empta,</l>
+          <l n="21" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:6.21" xml:id="persius-ramsay1918-lat-6-21">ipse sacrum inrorans patinae piper; hic bona dente</l>
+          <l n="22" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:6.22" xml:id="persius-ramsay1918-lat-6-22">grandia magnanimus peragit puer. utar ego, utar,</l>
+          <l n="23" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:6.23" xml:id="persius-ramsay1918-lat-6-23">nec rhombos ideo libertis ponere lautus,</l>
+          <l n="24" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:6.24" xml:id="persius-ramsay1918-lat-6-24">nec tenuis sollers turdarum<ref type="footnote-alert" n="1" target="#persius-ramsay1918-lat-p0394-n1">¹</ref> nosse salivas.</l>
+          <l n="25" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:6.25" xml:id="persius-ramsay1918-lat-6-25">Messe tenus propria vive et granaria, fas est,</l>
+          <l n="26" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:6.26" xml:id="persius-ramsay1918-lat-6-26">emole. quid metuas? occa, et seges altera in herba est.</l>
+          <l n="27" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:6.27" xml:id="persius-ramsay1918-lat-6-27">at vocat officium, trabe rupta Bruttia saxa</l>
+          <l n="28" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:6.28" xml:id="persius-ramsay1918-lat-6-28">prendit amicus inops remque omnem surdaque vota</l>
+          <l n="29" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:6.29" xml:id="persius-ramsay1918-lat-6-29">condidit Ionio, iacet ipse in litore et una</l>
+          <l n="30" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:6.30" xml:id="persius-ramsay1918-lat-6-30">ingentes de puppe dei iamque obvia mergis</l>
+          <l n="31" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:6.31" xml:id="persius-ramsay1918-lat-6-31">costa ratis lacerae: nunc et de caespite vivo</l>
+          <l n="32" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:6.32" xml:id="persius-ramsay1918-lat-6-32">frange aliquid, largire inopi, ne pictus oberret</l>
+          <l n="33" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:6.33" xml:id="persius-ramsay1918-lat-6-33">caerulea in tabula. sed cenam funeris heres</l>
+          <l n="34" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:6.34" xml:id="persius-ramsay1918-lat-6-34">negleget iratus, quod rem curtaveris; urnae</l>
+          <l n="35" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:6.35" xml:id="persius-ramsay1918-lat-6-35">ossa inodora dabit, seu spirent cinnama surdum</l>
+          <note type="footnote" place="bottom" n="1" xml:id="persius-ramsay1918-lat-p0394-n1" facs="https://archive.org/details/juvenalpersiuswi00juveuoft/page/n479/mode/1up">
+            <p>turdarum P¹Sch.: turdorum aP²L.</p>
+          </note>
+          <pb n="396" facs="https://archive.org/details/juvenalpersiuswi00juveuoft/page/n481/mode/1up"/>
+          <l n="36" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:6.36" xml:id="persius-ramsay1918-lat-6-36">seu ceraso peccent casiae, nescire paratus:</l>
+          <l n="37" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:6.37" xml:id="persius-ramsay1918-lat-6-37">“tune bona incolumis minuas?” et Bestius urguet</l>
+          <l n="38" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:6.38" xml:id="persius-ramsay1918-lat-6-38">doctores Graios: “ita fit; postquam sapere urbi</l>
+          <l n="39" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:6.39" xml:id="persius-ramsay1918-lat-6-39">cum pipere et palmis venit nostrum hoc maris expers,</l>
+          <l n="40" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:6.40" xml:id="persius-ramsay1918-lat-6-40">faenisecae crasso vitiarunt unguine pultes.”</l>
+          <l n="41" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:6.41" xml:id="persius-ramsay1918-lat-6-41">haec cinere ulterior metuas? at tu, meus heres</l>
+          <l n="42" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:6.42" xml:id="persius-ramsay1918-lat-6-42">quisquis eris, paulum a turba seductior audi.</l>
+          <l n="43" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:6.43" xml:id="persius-ramsay1918-lat-6-43">O bone, num ignoras? missa est a Caesare laurus</l>
+          <l n="44" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:6.44" xml:id="persius-ramsay1918-lat-6-44">insignem ob cladem Germanae pubis, et aris</l>
+          <l n="45" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:6.45" xml:id="persius-ramsay1918-lat-6-45">frigidus excutitur cinis ac iam postibus arma,</l>
+          <l n="46" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:6.46" xml:id="persius-ramsay1918-lat-6-46">iam chlamydas regum, iam lutea gausapa captis</l>
+          <l n="47" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:6.47" xml:id="persius-ramsay1918-lat-6-47">essedaque ingentesque locat Caesonia Rhenos.</l>
+          <l n="48" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:6.48" xml:id="persius-ramsay1918-lat-6-48">dis igitur genioque ducis centum paria ob res</l>
+          <l n="49" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:6.49" xml:id="persius-ramsay1918-lat-6-49">egregie gestas induco. quis vetat? aude.</l>
+          <l n="50" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:6.50" xml:id="persius-ramsay1918-lat-6-50">vae, nisi conives! oleum artocreasque popello</l>
+          <l n="51" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:6.51" xml:id="persius-ramsay1918-lat-6-51">largior. an prohibes? dic clare “non adeo,” inquis,</l>
+          <pb n="398" facs="https://archive.org/details/juvenalpersiuswi00juveuoft/page/n483/mode/1up"/>
+          <l n="52" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:6.52" xml:id="persius-ramsay1918-lat-6-52">“exossatus ager iuxta est.” age, si mihi nulla</l>
+          <l n="53" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:6.53" xml:id="persius-ramsay1918-lat-6-53">iam reliqua ex amitis, patruelis nulla, proneptis</l>
+          <l n="54" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:6.54" xml:id="persius-ramsay1918-lat-6-54">nulla manet patrui, sterilis matertera vixit,</l>
+          <l n="55" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:6.55" xml:id="persius-ramsay1918-lat-6-55">deque avia nihilum superest, accedo Bovillas</l>
+          <l n="56" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:6.56" xml:id="persius-ramsay1918-lat-6-56">clivumque ad Virbi, praesto est mihi Manius heres.</l>
+          <l n="57" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:6.57" xml:id="persius-ramsay1918-lat-6-57">“progenies terrae?” quaere ex me quis mihi quartus</l>
+          <l n="58" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:6.58" xml:id="persius-ramsay1918-lat-6-58">sit pater: haut prompte, dicam tamen; adde etiam unum,</l>
+          <l n="59" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:6.59" xml:id="persius-ramsay1918-lat-6-59">unum etiam: terrae est iam filius, et mihi ritu</l>
+          <l n="60" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:6.60" xml:id="persius-ramsay1918-lat-6-60">Manius hic generis prope maior avunculus exit.</l>
+          <l n="61" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:6.61" xml:id="persius-ramsay1918-lat-6-61">qui prior es, cur me in decursu lampada poscis?</l>
+          <l n="62" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:6.62" xml:id="persius-ramsay1918-lat-6-62">sum tibi Mercurius, venio deus huc ego ut ille</l>
+          <l n="63" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:6.63" xml:id="persius-ramsay1918-lat-6-63">pingitur. an renuis? vis tu gaudere relictis?</l>
+          <l n="64" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:6.64" xml:id="persius-ramsay1918-lat-6-64">“dest aliquid summae.” minui mihi, sed tibi totum est</l>
+          <l n="65" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:6.65" xml:id="persius-ramsay1918-lat-6-65">quidquid id est. ubi sit, fuge quaerere, quod mihi quondam</l>
+          <pb n="400" facs="https://archive.org/details/juvenalpersiuswi00juveuoft/page/n485/mode/1up"/>
+          <l n="66" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:6.66" xml:id="persius-ramsay1918-lat-6-66">legarat Tadius, neu dicta repone<ref type="footnote-alert" n="1" target="#persius-ramsay1918-lat-p0400-n1">¹</ref> paterna,</l>
+          <l n="67" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:6.67" xml:id="persius-ramsay1918-lat-6-67">“faenoris accedat merces, hinc exime sumptus.”</l>
+          <l n="68" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:6.68" xml:id="persius-ramsay1918-lat-6-68">“quid reliqum est?” reliqum? nunc nunc inpensius ungue,</l>
+          <l n="69" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:6.69" xml:id="persius-ramsay1918-lat-6-69">ungue, puer, caules! mihi festa luce coquatur</l>
+          <l n="70" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:6.70" xml:id="persius-ramsay1918-lat-6-70">urtica et fissa fumosum sinciput aure,</l>
+          <l n="71" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:6.71" xml:id="persius-ramsay1918-lat-6-71">ut tuus iste nepos olim satur anseris extis,</l>
+          <l n="72" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:6.72" xml:id="persius-ramsay1918-lat-6-72">cum morosa vago singultiet inguine vena,</l>
+          <l n="73" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:6.73" xml:id="persius-ramsay1918-lat-6-73">patriciae inmeiat vulvae? mihi trama figurae</l>
+          <l n="74" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:6.74" xml:id="persius-ramsay1918-lat-6-74">sit reliqua, ast illi tremat omento popa venter?</l>
+          <l n="75" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:6.75" xml:id="persius-ramsay1918-lat-6-75">Vende animam lucro, mercare atque excute sollers</l>
+          <l n="76" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:6.76" xml:id="persius-ramsay1918-lat-6-76">omne latus mundi, ne sit praestantior alter</l>
+          <l n="77" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:6.77" xml:id="persius-ramsay1918-lat-6-77">Cappadocas rigida pinguis plausisse catasta,</l>
+          <l n="78" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:6.78" xml:id="persius-ramsay1918-lat-6-78">rem duplica. “feci; iam triplex, iam mihi quarto,</l>
+          <l n="79" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:6.79" xml:id="persius-ramsay1918-lat-6-79">iam decies redit in rugam.” depunge ubi sistam:</l>
+          <l n="80" corresp="urn:cts:latinLit:phi0969.phi001.perseus-lat2:6.80" xml:id="persius-ramsay1918-lat-6-80">inventus, Chrysippe, tui finitor acervi.</l>
+          <note type="footnote" place="bottom" n="1" xml:id="persius-ramsay1918-lat-p0400-n1" facs="https://archive.org/details/juvenalpersiuswi00juveuoft/page/n485/mode/1up">
+            <p>repone L and old edd. Büch. has neu dicta “pone paterna . . . sumptus.” “quid reliqum est?” Housm. suggests neu dic ita, “pone paterna . . . reliqum est.” reliqum? and explains, “Do not say ‘state what you inherited, add interest, subtract expenditure, and see how much is left.’ Left, quotha?” (l.c. p. 31). ita then means “as follows.” Büch. takes pone to mean “invest.”</p>
+          </note>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>
